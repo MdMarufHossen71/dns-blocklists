@@ -47,12 +47,12 @@ from the current published build and change as upstream lists change.
 
 | Profile | Risk | Sources | AdGuard entries | Formats |
 | --- | --- | ---: | ---: | --- |
-| **Lite** | low | HaGeZi Normal, AdGuard Popup Hosts, NoCoin | 190,801 | all six |
-| **Balanced** *(default)* | low | HaGeZi Pro, Phishing URL Blocklist, URLhaus, Scam Blocklist, NoCoin | 258,563 | all six |
-| **Pro** | medium | HaGeZi Pro++, phishing, URLhaus, scam, malware and anti-malware feeds | 304,741 | all six |
-| **Ultimate** | high | HaGeZi Ultimate + Threat Intelligence Feeds + broad security feeds | 1,218,167 | AdGuard, domains |
-| **Security** | high | Security-only feeds, designed to run alongside another profile | 985,525 | AdGuard, domains |
-| **Everything** | high | Every enabled general, security and regional source (33 sources) | 2,114,213 | AdGuard, domains |
+| **Lite** | low | HaGeZi Normal, AdGuard Popup Hosts, NoCoin | 184,786 | all six |
+| **Balanced** *(default)* | low | HaGeZi Pro, Phishing URL Blocklist, URLhaus, Scam Blocklist, NoCoin | 260,122 | all six |
+| **Pro** | medium | HaGeZi Pro++, phishing, URLhaus, scam, malware and anti-malware feeds | 301,267 | all six |
+| **Ultimate** | high | HaGeZi Ultimate + Threat Intelligence Feeds + broad security feeds | 1,426,563 | AdGuard, domains |
+| **Security** | high | Security-only feeds, designed to run alongside another profile | 1,211,188 | AdGuard, domains |
+| **Everything** | high | Every enabled general, security and regional source (33 sources) | 2,316,971 | AdGuard, domains |
 
 **Exclusive tiers are never stacked.** HaGeZi Normal/Pro/Pro++/Ultimate, OISD
 Small/Big and 1Hosts Lite/Xtra are alternative tiers. Each profile uses exactly
