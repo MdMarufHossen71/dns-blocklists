@@ -2,8 +2,8 @@
 # dns-blocklists — Other regions (regional)
 # Format: Domains
 # Profile: regional-other-regions
-# Generated: 2026-11-26 05:24 UTC
-# Entries: 2072 domain rules
+# Generated: 2026-11-27 02:57 UTC
+# Entries: 2075 domain rules
 # Exceptions applied: 26
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1067,6 +1067,7 @@ keepaneyeadmk.hit.gemius.pl
 keepaneyegdemk.hit.gemius.pl
 keepaneyemk.adocean.pl
 keliones.lt
+kilkaya.com
 kinaiwebaruhaz.hu
 kingmoney.io
 kiosked.com
@@ -1752,6 +1753,7 @@ te1.ir
 telemetric.dk
 telemetry.bambuser.io
 telemetry.seenthis.io
+thomann.clickfire.de
 ti.tradetracker.net
 tinancefa.org
 tm.tradetracker.net
@@ -2013,6 +2015,7 @@ websocket.sobhtazeh.news
 websocket.varandaz.com
 webstats.100procent.com
 widget.block4d.com
+widget.clickfire.io
 widget.lifeinside.io
 widget.monocular-agency.com
 widget.tippebannere.no
