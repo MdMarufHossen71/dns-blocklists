@@ -7,10 +7,13 @@ import os
 import platform
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 SCHEMA_VERSION = 1
+
+# ``datetime.UTC`` was added in Python 3.11; keep Python 3.10 support.
+UTC = timezone.utc
 
 
 @dataclass

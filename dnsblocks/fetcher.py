@@ -16,7 +16,7 @@ import shutil
 import time
 from collections.abc import Iterable
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -25,6 +25,10 @@ import requests
 from .config import BuildConfig, Source
 
 LOG = logging.getLogger(__name__)
+
+# ``datetime.UTC`` was added in Python 3.11. The project supports 3.10, so use
+# the equivalent timezone object under a stable local name.
+UTC = timezone.utc
 
 CHUNK_SIZE = 256 * 1024
 MAX_REDIRECTS = 5
