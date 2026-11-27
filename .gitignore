@@ -1,0 +1,30 @@
+# Byte code and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+build/
+dist.egg-info/
+
+# Build and fetch caches (never committed)
+.cache/
+.build/
+*.download
+*.lastgood
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local overrides (documented; do not commit personal data)
+config/local-allowlist.txt
+config/local-denylist.txt

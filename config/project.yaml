@@ -1,0 +1,47 @@
+# Project configuration for dns-blocklists.
+#
+# This file is intentionally free of secrets. The owner/repository values can be
+# overridden with the DNSBLOCKS_OWNER and DNSBLOCKS_REPO environment variables
+# (the GitHub Actions workflows derive them from GITHUB_REPOSITORY).
+
+project:
+  name: dns-blocklists
+  title: dns-blocklists — curated DNS blocklists
+  owner: MdMarufHossen71          # overridable; used only for public URLs
+  repo: dns-blocklists            # overridable
+  default_branch: main
+  description: >-
+    Carefully curated, normalized and validated DNS blocklists for AdGuard Home,
+    Pi-hole, dnsmasq and other DNS filtering systems.
+  license: GPL-3.0-only
+  license_url: https://github.com/MdMarufHossen71/dns-blocklists/blob/main/LICENSE
+  contact_url: https://github.com/MdMarufHossen71/dns-blocklists/issues
+  user_agent: dns-blocklists/1.0 (+https://github.com/MdMarufHossen71/dns-blocklists)
+
+build:
+  max_workers: 6
+  connect_timeout_seconds: 15
+  read_timeout_seconds: 120
+  retries: 3
+  retry_backoff_seconds: 3
+  request_delay_seconds: 0.35
+  max_download_mb: 200
+  default_max_staleness_days: 14
+  suspicious_shrink_ratio: 0.5
+  min_profile_entries: 1000
+  max_profile_drop_percent: 40
+  cache_dir: .cache
+  output_dir: dist
+  reports_dir: reports
+  # Keep wildcard/suffix rules (for example HaGeZi abused-TLD rules) in the
+  # AdGuard output where their semantics can be preserved. They are never
+  # converted into incorrect flat domain rules.
+  preserve_wildcard_rules: true
+  check_licenses: true
+
+urls:
+  # {owner}, {repo}, {branch}, {path} are substituted.
+  github: https://github.com/{owner}/{repo}
+  raw: https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{path}
+  jsdelivr: https://cdn.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}
+  issue_new: https://github.com/{owner}/{repo}/issues/new

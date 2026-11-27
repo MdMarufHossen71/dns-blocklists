@@ -1,0 +1,312 @@
+# dns-blocklists
+
+Curated, normalized and validated DNS blocklists for **AdGuard Home / AdGuard DNS,
+Pi-hole, dnsmasq, Unbound/BIND RPZ and hosts files**.
+
+This repository does not publish a random concatenation of lists. Each upstream
+source is registered once, audited for licensing and redistribution, downloaded
+with integrity checks, parsed according to its actual syntax, normalized, and
+compiled into deterministic outputs with attribution and a disclaimer in every
+file header.
+
+> **Blocklists can cause false positives.** No list can guarantee that it blocks
+> only unwanted domains. Test on a few clients first and keep an easy way to
+> disable blocking. This project makes no claim of zero false positives; the
+> generated review report is a starting point for human review, not a safety
+> guarantee.
+
+## Quick start (recommended: Balanced)
+
+Add one URL as a DNS blocklist. Do not add every format at once: they cover the
+same sources, but AdGuard can preserve per-domain exceptions that flat formats
+apply by removing the covered subtree.
+
+| Platform | URL |
+| --- | --- |
+| AdGuard Home / AdGuard DNS | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/balanced.txt` |
+| Pi-hole (domain list) | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/balanced.txt` |
+| dnsmasq | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/balanced.txt` |
+| hosts file | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/balanced.txt` |
+| RPZ (`.zone`) | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/balanced.zone` |
+
+The same files are available through jsDelivr, which is usually faster and is
+cached at the edge:
+
+```text
+https://cdn.jsdelivr.net/gh/MdMarufHossen71/dns-blocklists@main/dist/adguard/balanced.txt
+```
+
+`@main` is intentional: it always resolves to the latest published build. Pin a
+commit hash instead if you need an immutable list.
+
+## Profiles
+
+All profiles are generated in AdGuard and plain-domain formats. Lite, Balanced
+and Pro also have hosts, Pi-hole, dnsmasq and RPZ versions. Entry counts below are
+from the current published build and change as upstream lists change.
+
+| Profile | Risk | Sources | AdGuard entries | Formats |
+| --- | --- | ---: | ---: | --- |
+| **Lite** | low | HaGeZi Normal, AdGuard Popup Hosts, NoCoin | 190,801 | all six |
+| **Balanced** *(default)* | low | HaGeZi Pro, Phishing URL Blocklist, URLhaus, Scam Blocklist, NoCoin | 258,563 | all six |
+| **Pro** | medium | HaGeZi Pro++, phishing, URLhaus, scam, malware and anti-malware feeds | 304,741 | all six |
+| **Ultimate** | high | HaGeZi Ultimate + Threat Intelligence Feeds + broad security feeds | 1,218,167 | AdGuard, domains |
+| **Security** | high | Security-only feeds, designed to run alongside another profile | 985,525 | AdGuard, domains |
+| **Everything** | high | Every enabled general, security and regional source (33 sources) | 2,114,213 | AdGuard, domains |
+
+**Exclusive tiers are never stacked.** HaGeZi Normal/Pro/Pro++/Ultimate, OISD
+Small/Big and 1Hosts Lite/Xtra are alternative tiers. Each profile uses exactly
+one member of each group, and Everything automatically picks the broadest member.
+
+**Specialised categories are opt-in and are not included in any main profile or
+in Everything.** They are published as `specialized-*.txt` files:
+
+| Output | What it blocks | Risk |
+| --- | --- | --- |
+| `specialized-gambling` | Gambling and betting | high |
+| `specialized-dating` | Dating sites | medium |
+| `specialized-piracy` | Piracy / copyright infringement | medium |
+| `specialized-tracking` | Third-party tracking and telemetry | medium |
+| `specialized-smart-tv` | Smart-TV telemetry and interface ads | medium |
+| `specialized-gaming` | Game-console telemetry and ads | medium |
+| `specialized-social-google` | Broad Google-service blocking | high |
+| `specialized-native-trackers` | Apple, Samsung, Xiaomi, OPPO/Realme, Huawei, Vivo, LG webOS, Windows/Office | high |
+| `specialized-native-*` | Per-vendor native tracker lists | high |
+| `specialized-notifications` | Web push notification abuse | medium |
+| `specialized-url-shorteners` | URL shorteners (breaks shortened links) | high |
+| `specialized-doh-vpn-bypass` | DoH, VPN, Tor and proxy bypass services | high |
+| `specialized-dyndns` | Dynamic DNS providers abused for phishing | medium |
+| `specialized-abused-tlds` | Abused TLD suffix rules, AdGuard only | high |
+
+Regional outputs are separate as well: `regional-china`, `regional-korea`,
+`regional-indonesia`, `regional-turkey`, `regional-vietnam` and
+`regional-other-regions`. They are available in AdGuard and domains formats.
+
+An `adult-nsfw` specialised output is intentionally **not generated**: no
+vetted, license-compatible upstream source was supplied or verified. It is
+listed as disabled rather than filled with invented data.
+
+## Formats
+
+| Format | Extension | Profiles | Notes |
+| --- | --- | --- | --- |
+| `adguard` | `.txt` | all six | AdGuard Home/DNS syntax. Preserves wildcard suffix rules and `$denyallow` exceptions. |
+| `domains` | `.txt` | all six | One bare domain per line. Suitable for Pi-hole, AdGuard custom rules and generic consumers. |
+| `hosts` | `.txt` | lite, balanced, pro | `0.0.0.0 domain` (IPv4 sinkhole). Not a replacement for a full hosts file. |
+| `pihole` | `.txt` | lite, balanced, pro | Plain domain list, same content as `domains`. |
+| `dnsmasq` | `.txt` | lite, balanced, pro | `local=/domain/`, valid for dnsmasq 2.86+ and common older builds. |
+| `rpz` | `.zone` | lite, balanced, pro | Valid RPZ zone file with a generated SOA serial. |
+
+Flat formats cannot represent wildcard rules such as `*.zip`. Those rules stay
+in AdGuard output; the flat files omit them and report the number in their
+header, stats and manifest. Never reinterpret a suffix wildcard as an exact
+domain block.
+
+Every generated file starts with a header containing the build timestamp, entry
+count, project license, upstream attribution and license names, and a
+false-positive disclaimer. `dist/SHA256SUMS` and `dist/manifest.json` contain
+checksums and build metadata.
+
+## Installation
+
+### AdGuard Home / AdGuard DNS
+
+1. Open **Filters → DNS blocklists**.
+2. Choose **Add blocklist → Add custom list**.
+3. Paste the raw `adguard/<profile>.txt` URL.
+4. Refresh the list and verify the entry count.
+
+### Pi-hole
+
+1. Open **Settings → Lists** (Pi-hole v6) or **Adlists** (v5).
+2. Add the `pihole/<profile>.txt` raw URL.
+3. Run `pihole -g` or use **Tools → Update gravity**.
+
+Pi-hole expects plain domains, which is exactly what the `pihole` format emits.
+
+### dnsmasq
+
+Download the `dnsmasq/<profile>.txt` file and reference it from your dnsmasq
+configuration:
+
+```conf
+conf-file=/etc/dnsmasq.d/dns-blocklists-balanced.conf
+```
+
+Each rule uses `local=/example.com/`, which makes dnsmasq answer NXDOMAIN for
+the domain and its subdomains. Restart dnsmasq after replacing the file.
+
+### Unbound or BIND RPZ
+
+Use `rpz/<profile>.zone` as an RPZ zone. The file is a normal zone with an SOA
+and relative owner names. For BIND, point a `response-policy` zone at it; for
+Unbound, enable the `respip` module and configure an `rpz:` clause. The serial is
+derived from the build timestamp, so a new build is a valid zone transfer.
+
+### Hosts file
+
+The `hosts` format is IPv4-only and is meant to be appended to an existing hosts
+file or consumed by a hosts-based blocker. Do not replace your system hosts file
+with it; you would lose `localhost` and other required entries.
+
+## Repository layout
+
+```text
+config/                 source registry, profiles, allow/deny lists, protected names
+dnsblocks/              Python build engine and CLI
+tests/                  unit and offline integration tests
+dist/                   generated lists, manifest.json, SHA256SUMS, generated README
+reports/                stats, source health, provenance, overlap, conflicts, FP review
+.github/workflows/      tests and scheduled/manual publishing
+.cache/                 last-known-good source cache (not committed)
+.build/                 staging directory (not committed)
+```
+
+## Build locally
+
+Requires Python 3.10+ (CI uses 3.12).
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\Activate.ps1
+source .venv/bin/activate
+pip install -e ".[dev]"
+
+python -m dnsblocks build --profile balanced
+python -m dnsblocks build --all
+```
+
+Useful variants:
+
+```bash
+# Build one profile in selected formats
+python -m dnsblocks build --profile pro --format adguard --format domains
+
+# Build from the last-known-good cache without network access
+python -m dnsblocks build --all --offline
+
+# Build a custom combination without adding it to the repository registry outputs
+python -m dnsblocks build --mode custom \
+  --source hagezi_pro --source phishing_filter \
+  --name my-personal-list --format adguard --format domains
+
+# Stage into .build/ without publishing dist/, reports/ or the source cache
+python -m dnsblocks build --all --dry-run
+```
+
+`--allow-shrink` bypasses the output-drop guard. Only use it after reviewing an
+intentional upstream reduction; it is never enabled in the scheduled workflow.
+
+### Commands
+
+| Command | Purpose |
+| --- | --- |
+| `dnsblocks build --all` | Build all profiles, specialised and regional outputs |
+| `dnsblocks build --profile <name> [--format <fmt>]` | Build one or more named profiles |
+| `dnsblocks build --mode custom --source <id>` | Build an ad-hoc selection |
+| `dnsblocks validate --require-dist` | Validate config, reports, checksums, headers, counts and rules |
+| `dnsblocks health` | Check upstream URLs and write `reports/source-health.json` |
+| `dnsblocks stats [--json]` | Show the current build statistics |
+| `dnsblocks compare-sources --all` | Compare cached sources for duplicate/overlap |
+| `dnsblocks --help` | Full CLI help |
+
+Exit codes: `0` success, `1` build/validation/health failure, `2` configuration
+or usage error, `130` interrupted.
+
+## What the engine guarantees
+
+- **One registry entry per upstream source**, with license, license URL,
+  copyright, attribution, format, category, region, risk, enabled state,
+  redistribution status, update frequency and minimum size.
+- **Licence gate**: an enabled, redistributable source must have a verified
+  license. Non-commercial and unknown sources stay disabled and are never
+  published.
+- **Format detection per source**, not per line guessing during compilation.
+  Unsupported options and non-DNS rules are counted, never turned into blocks.
+- **IDNA/Unicode normalization**, lowercasing, trailing-dot handling and
+  rejection of malformed hostnames, IP literals and single-label names.
+- **Protected local names** (for example `localhost`, local suffixes and
+  configured private domains) are removed before output and re-checked before
+  publishing.
+- **Allowlist beats blocklist**, denylist beats allowlist, source-scoped
+  exceptions apply only to their source, and conflicts are reported.
+- **Wildcard rules are preserved only where semantics can be preserved**
+  (AdGuard). Flat formats omit them rather than emit incorrect exact blocks.
+- **Empty, corrupt, HTML-error, undersized and unexpectedly shrunken sources
+  fail the build**; the previous `dist/` and cache stay untouched.
+- **Last-known-good cache**: fresh data is promoted only after all guards pass.
+- **Deterministic output**: sorted LF lines; identical content reuses the prior
+  build timestamp; output is staged in `.build/` and swapped atomically.
+- **No invented sources or URLs**. A source that cannot be verified is listed as
+  disabled instead of being replaced with a guessed endpoint.
+
+These are engineering safeguards, not a promise that every blocked domain is
+unwanted. Please report false positives using the issue template.
+
+## Reports
+
+Every successful build writes:
+
+| File | Contents |
+| --- | --- |
+| `reports/stats.json` | Build counts, formats, hashes, source usage, guard results |
+| `reports/sources.json` | Per-source fetch/parse status, counts, license and attribution |
+| `reports/source-health.json` | Availability and cache age |
+| `reports/provenance.json` | Which sources contributed to each output, with counts |
+| `reports/overlap.json` | Source-level overlap and duplicate statistics |
+| `reports/conflicts.json` | Allow/block conflicts found during compilation |
+| `reports/false-positive-candidates.json` | Domains needing human review against a popular-domain seed |
+| `reports/false-positive-candidates.md` | Human-readable review list |
+| `reports/build-report.md` | Summary, guards, warnings and license notes |
+
+A failed build writes `reports/build-failure.md` and
+`reports/failed-sources.json` **instead of** replacing the published `dist/`.
+
+## Sources and licensing
+
+The registry contains **66 audited sources: 59 enabled and 7 disabled**. Fifty-six
+enabled sources appear in at least one output; the remaining enabled entries are
+the two lower tiers of exclusive groups (intentionally unused because a broader
+tier represents the group) and the opt-in HaGeZi referral allowlist.
+
+The project is licensed **GPL-3.0-only**. Upstream data remains under its own
+license; the compiled files retain attribution and the upstream license names in
+their headers. See [SOURCES.md](SOURCES.md) for the complete audit, including:
+
+- sources disabled for non-commercial or unknown terms;
+- custom-permission sources and the exact permission basis;
+- dual-licensed and share-alike data (AdRules, ABPindo, HageZi, etc.);
+- endpoint corrections and unreachable sources;
+- sources that cannot be represented as DNS domain lists (regex-only rules).
+
+If you redistribute these compiled lists, review the upstream terms in
+SOURCES.md first. Attribution alone does not override a non-commercial or
+share-alike condition.
+
+## Automation
+
+- **Tests** (`.github/workflows/test.yml`) run on pushes and pull requests:
+  Ruff lint/format checks plus the full pytest suite, including an offline
+  end-to-end build.
+- **Updates** (`.github/workflows/update.yml`) run on a schedule and manually.
+  The workflow fetches upstream data, runs the build and `validate`, and
+  commits `dist/` and `reports/` **only when the generated files changed**.
+  A failure, failed source or validation error stops the job before any commit.
+
+Scheduled builds require the repository's `GITHUB_TOKEN` to have write
+permission (the workflow declares `contents: write`). If branch protection
+blocks direct pushes, allow the workflow bot or use a pull-request workflow.
+
+## Contributing and security
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or changing a source.
+- Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+- Report a false positive at
+  `https://github.com/MdMarufHossen71/dns-blocklists/issues/new/choose`.
+
+## Disclaimer
+
+The lists are provided **as is**, without warranty of any kind. They may block
+legitimate domains, break applications, payments, authentication, updates or
+devices, and they may miss unwanted domains. You are responsible for testing and
+for complying with every upstream license. See [LICENSE](LICENSE).

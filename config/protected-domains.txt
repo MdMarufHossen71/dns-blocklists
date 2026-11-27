@@ -1,0 +1,50 @@
+# Protected domains and suffixes.
+#
+# These are never blocked, even by a denylist entry, a specialised list or a
+# source-level allow/deny rule. Patterns use a leading "*." for a suffix:
+#   localhost        exact domain
+#   *.local          every domain ending in .local
+#
+# Protecting local infrastructure is a hard safety rule, not a preference.
+
+# Loopback and local hostnames
+localhost
+localhost.localdomain
+local
+broadcasthost
+ip6-localhost
+ip6-loopback
+ip6-allnodes
+ip6-allrouters
+ip6-localnet
+ip6-mcastprefix
+
+# Multicast/reserved names used by operating systems
+*.local
+*.localdomain
+*.localhost
+
+# Private network and reserved special-use names
+*.lan
+*.home.arpa
+*.home
+*.internal
+*.intranet
+*.private
+*.corp
+*.test
+*.invalid
+*.example
+*.onion
+*.alt
+
+# Reverse DNS infrastructure
+arpa
+in-addr.arpa
+ip6.arpa
+
+# Documentation/reserved example domains
+example
+example.com
+example.net
+example.org

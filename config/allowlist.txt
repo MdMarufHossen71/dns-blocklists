@@ -1,0 +1,24 @@
+# Project-wide allowlist (exceptions).
+#
+# Rules here take precedence over ordinary block rules. A domain allows that
+# domain and all of its subdomains. Source-level exceptions belong in
+# config/source-exceptions.yaml, not here.
+#
+# Syntax:
+#   example.com              allow example.com and *.example.com
+#   *.example.com            same as above
+#   @@||example.com^         AdGuard syntax, also accepted
+#
+# Every addition must be justified by a reviewed false-positive report or a
+# documented compatibility reason. Popularity alone is NOT a justification.
+# Keep the reason/date comment with each entry so decisions remain auditable.
+#
+# Reviewed entries -----------------------------------------------------------
+# Connectivity probes are never advertising or tracking and blocking them
+# causes spurious "no internet" warnings on devices. Reviewed 2026-11-26.
+captive.apple.com
+connectivitycheck.gstatic.com
+detectportal.firefox.com
+connectivity-check.ubuntu.com
+msftconnecttest.com
+www.msftconnecttest.com

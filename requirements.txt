@@ -1,0 +1,8 @@
+requests>=2.31,<3
+PyYAML>=6.0,<7
+idna>=3.4,<4
+
+# Development / test extras
+pytest>=8,<10
+pytest-cov>=5,<8
+ruff>=0.6,<1

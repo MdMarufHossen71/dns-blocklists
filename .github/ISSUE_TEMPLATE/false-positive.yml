@@ -1,0 +1,99 @@
+name: False positive
+description: Report a legitimate domain that is blocked by one of the lists.
+title: "[False positive]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping reduce breakage. Please search existing issues first and
+        include the exact domain. Do **not** include passwords, tokens or personal data.
+
+  - type: input
+    id: domain
+    attributes:
+      label: Blocked domain
+      description: The exact hostname that should not be blocked.
+      placeholder: example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: output
+    attributes:
+      label: List / profile
+      description: Which generated output caused the block? If unsure, select "Not sure".
+      options:
+        - Balanced
+        - Lite
+        - Pro
+        - Ultimate
+        - Security
+        - Everything
+        - Specialised output (name it below)
+        - Regional output (name it below)
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: output_name
+    attributes:
+      label: Exact output name
+      description: If you selected specialised or regional, give the output ID, for example specialized-tracking or regional-china.
+      placeholder: specialized-tracking
+    validations:
+      required: false
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format used
+      options:
+        - AdGuard
+        - domains
+        - hosts
+        - Pi-hole
+        - dnsmasq
+        - RPZ
+        - Multiple formats
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: What breaks?
+      description: Describe the application, website or device affected and the error you see.
+      placeholder: The site fails to load images from this domain after enabling the list.
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Upstream source (if known)
+      description: The source ID or name from SOURCES.md, if you identified it.
+      placeholder: hagezi_pro
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Optional DNS lookup, screenshot description or resolver log excerpt. Defang malicious links and remove personal data.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for this domain.
+          required: true
+        - label: This is a legitimate domain, not a phishing/malware domain I want to keep blocked.
+          required: true
+        - label: I understand that no blocklist can guarantee zero false positives.
+          required: true

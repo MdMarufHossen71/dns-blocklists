@@ -1,0 +1,86 @@
+name: Update blocklists
+
+on:
+  schedule:
+    # Daily at 03:23 UTC. GitHub may delay scheduled jobs during high load.
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: "Bypass the output-drop guard (only after manual review)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-blocklists
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Build, validate and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Restore last-known-good source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/sources
+          # The run id makes each save a new cache entry; restore-keys picks the
+          # newest previous entry. This keeps a last-known-good copy available
+          # without making the cache immutable across builds.
+          key: dns-sources-${{ github.run_id }}
+          restore-keys: |
+            dns-sources-
+
+      - name: Install project
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Verify engine before publishing
+        run: |
+          python -m ruff format --check .
+          python -m ruff check .
+          python -m pytest
+
+      - name: Build all blocklists
+        shell: bash
+        env:
+          ALLOW_SHRINK: ${{ inputs.allow_shrink || 'false' }}
+        run: |
+          set -euo pipefail
+          if [ "${ALLOW_SHRINK:-false}" = "true" ]; then
+            python -m dnsblocks build --all --allow-shrink
+          else
+            python -m dnsblocks build --all
+          fi
+
+      - name: Validate generated output
+        run: python -m dnsblocks validate --require-dist --strict
+
+      - name: Publish only changed generated files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist reports
+          if git diff --cached --quiet; then
+            echo "No generated changes to publish."
+            exit 0
+          fi
+          git commit -m "Update blocklists $(date -u +%Y-%m-%d)"
+          git push

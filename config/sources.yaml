@@ -1,0 +1,1540 @@
+# Upstream source registry.
+#
+# Every upstream source is represented exactly once. URLs are verified by the
+# `dnsblocks health` and `dnsblocks validate` commands before being used.
+#
+# redistribution:
+#   allowed                 - explicit license/permission permits redistribution
+#   restricted-noncommercial - redistribution is limited to non-commercial use
+#   unknown                 - no clear license; excluded from published output
+#   unverified              - source or terms could not be verified; excluded
+#
+# role:
+#   blocklist - domains are blocking rules (default)
+#   allowlist - domains are exception rules only
+#
+# format is the declared upstream syntax, never guessed during a build:
+#   adblock | hosts | domains | rpz | dnsmasq
+#
+# exclusive_group + group_rank enforce "pick one" for alternative tiers.
+
+sources:
+  # ---------------------------------------------------------------------------
+  # General purpose
+  # ---------------------------------------------------------------------------
+  - id: adguard_dns_filter
+    name: AdGuard DNS Filter
+    url: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+    homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
+    license: GPL-3.0-only
+    license_url: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
+    copyright: AdGuard Software Ltd. and contributors
+    attribution: AdGuard DNS filter, © AdGuard Software Ltd.
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 10000
+    max_staleness_days: 14
+    notes: A large general aggregator; intentionally kept out of the curated profiles to avoid stacking full aggregators.
+
+  - id: adguard_popup_hosts
+    name: AdGuard DNS Popup Hosts Filter
+    url: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/adguard_popup_filter.txt
+    homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
+    license: GPL-3.0-only
+    license_url: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
+    copyright: AdGuard Software Ltd. and contributors
+    attribution: AdGuard DNS Popup Hosts filter, © AdGuard Software Ltd.
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 14
+    notes: Small, focused popup-domain list used by Lite.
+
+  - id: awavenue
+    name: AWAvenue Ads Rule
+    url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
+    homepage: https://awavenue.top/
+    license: GPL-3.0-only
+    license_url: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
+    copyright: AWAvenue contributors
+    attribution: AWAvenue Ads Rule, © AWAvenue contributors
+    format: adblock
+    category: general
+    region: china
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 30
+    notes: Chinese general-purpose rules; available to custom and Everything modes.
+
+  - id: peter_lowe
+    name: Peter Lowe's Ad and Tracking Server List
+    url: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext
+    homepage: https://pgl.yoyo.org/adservers/
+    license: Custom-permission
+    license_url: https://pgl.yoyo.org/adservers/
+    copyright: Peter Lowe
+    attribution: Peter Lowe's Ad and tracking server list, by Peter Lowe
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 500
+    max_staleness_days: 30
+    notes: >-
+      No formal OSI license is declared. The author explicitly permits combining
+      the list with other lists and publishing it on the web; attribution is
+      retained. Excluded from curated profiles to keep the number of independent
+      aggregators low.
+
+  - id: onehosts_lite
+    name: 1Hosts Lite
+    url: https://cdn.jsdelivr.net/gh/badmojr/1Hosts@master/Lite/adblock.txt
+    homepage: https://badmojr.github.io/1Hosts/
+    license: MPL-2.0
+    license_url: https://github.com/badmojr/1Hosts/blob/master/LICENSE
+    copyright: badmojr and 1Hosts contributors
+    attribution: 1Hosts (Lite), © badmojr and contributors
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    exclusive_group: onehosts
+    group_rank: 1
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 30
+    notes: Alternative tier to 1Hosts Xtra. Only one 1Hosts tier may be selected per profile.
+
+  - id: onehosts_xtra
+    name: 1Hosts Xtra
+    url: https://cdn.jsdelivr.net/gh/badmojr/1Hosts@master/Xtra/adblock.txt
+    homepage: https://badmojr.github.io/1Hosts/
+    license: MPL-2.0
+    license_url: https://github.com/badmojr/1Hosts/blob/master/LICENSE
+    copyright: badmojr and 1Hosts contributors
+    attribution: 1Hosts (Xtra), © badmojr and contributors
+    format: adblock
+    category: general
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    exclusive_group: onehosts
+    group_rank: 2
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 30
+    notes: Aggressive tier; duplicate of Lite plus additional rules. Never combine both.
+
+  - id: dan_pollock
+    name: Dan Pollock's List
+    url: https://someonewhocares.org/hosts/zero/hosts
+    homepage: https://someonewhocares.org/hosts/
+    license: Custom-noncommercial
+    license_url: https://someonewhocares.org/hosts/zero/
+    copyright: Dan Pollock
+    attribution: Dan Pollock's hosts file
+    format: hosts
+    category: general
+    region: global
+    risk: low
+    enabled: false
+    role: blocklist
+    redistribution: restricted-noncommercial
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 30
+    notes: >-
+      The file states that copying and distribution are allowed for
+      non-commercial uses only. It is not redistributed in this project's
+      GPL-licensed outputs; kept in the registry for transparency.
+
+  - id: hagezi_normal
+    name: HaGeZi Normal
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DNS blocklists, © HaGeZi
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    exclusive_group: hagezi_multi
+    group_rank: 1
+    critical: true
+    min_entries: 10000
+    max_staleness_days: 7
+    notes: Primary HaGeZi tier for Lite. Only one HaGeZi multi tier may be used per profile.
+
+  - id: hagezi_pro
+    name: HaGeZi Pro
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DNS blocklists, © HaGeZi
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    exclusive_group: hagezi_multi
+    group_rank: 2
+    critical: true
+    min_entries: 10000
+    max_staleness_days: 7
+    notes: Primary HaGeZi tier for the recommended Balanced profile.
+
+  - id: hagezi_pro_plus
+    name: HaGeZi Pro++
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DNS blocklists, © HaGeZi
+    format: adblock
+    category: general
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    exclusive_group: hagezi_multi
+    group_rank: 3
+    critical: true
+    min_entries: 10000
+    max_staleness_days: 7
+    notes: Primary HaGeZi tier for Pro.
+
+  - id: hagezi_ultimate
+    name: HaGeZi Ultimate
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DNS blocklists, © HaGeZi
+    format: adblock
+    category: general
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    exclusive_group: hagezi_multi
+    group_rank: 4
+    critical: true
+    min_entries: 10000
+    max_staleness_days: 7
+    notes: Most aggressive HaGeZi multi tier; higher chance of breakage.
+
+  - id: oisd_small
+    name: OISD Small
+    url: https://small.oisd.nl/
+    homepage: https://oisd.nl/
+    license: GPL-3.0-only
+    license_url: https://github.com/sjhgvr/oisd/blob/main/LICENSE
+    copyright: Stephan van Ruth and OISD contributors
+    attribution: OISD (small), by Stephan van Ruth
+    format: adblock
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    exclusive_group: oisd
+    group_rank: 1
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 14
+    notes: Alternative tier to OISD Big. Not used in curated profiles.
+
+  - id: oisd_big
+    name: OISD Big
+    url: https://big.oisd.nl/
+    homepage: https://oisd.nl/
+    license: GPL-3.0-only
+    license_url: https://github.com/sjhgvr/oisd/blob/main/LICENSE
+    copyright: Stephan van Ruth and OISD contributors
+    attribution: OISD (big), by Stephan van Ruth
+    format: adblock
+    category: general
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    exclusive_group: oisd
+    group_rank: 2
+    critical: false
+    min_entries: 10000
+    max_staleness_days: 14
+    notes: Large aggregator. Chosen as the OISD tier in Everything mode; never combined with OISD Small.
+
+  - id: shadowwhisperer_tracking
+    name: ShadowWhisperer's Tracking List
+    url: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
+    homepage: https://github.com/ShadowWhisperer/BlockLists
+    license: Unlicense
+    license_url: https://github.com/ShadowWhisperer/BlockLists/blob/master/LICENSE
+    copyright: ShadowWhisperer
+    attribution: ShadowWhisperer's BlockLists
+    format: domains
+    category: general
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: [tracking]
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 30
+    notes: Large tracking/telemetry list. Available through the opt-in tracking output and custom selections; not part of the main profiles or Everything.
+
+  - id: steven_black
+    name: Steven Black's Unified Hosts List
+    url: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+    homepage: https://github.com/StevenBlack/hosts
+    license: MIT
+    license_url: https://github.com/StevenBlack/hosts/blob/master/LICENSE
+    copyright: Steven Black and contributors
+    attribution: Steven Black's unified hosts file
+    format: hosts
+    category: general
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 14
+    notes: Well-known aggregator. Available to custom and Everything modes; not stacked in curated profiles.
+
+  # ---------------------------------------------------------------------------
+  # Regional
+  # ---------------------------------------------------------------------------
+  - id: adrules_china
+    name: AdRules DNS List (China)
+    url: https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt
+    homepage: https://github.com/Cats-Team/AdRules
+    license: 0BSD
+    license_url: https://github.com/Cats-Team/AdRules/blob/script/LICENSE
+    copyright: Cats-Team and upstream authors
+    attribution: AdRules, powered by Cats-Team and upstream authors
+    format: adblock
+    category: regional
+    region: china
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 14
+    notes: >-
+      Repository code is 0BSD, but the published list states that it inherits
+      upstream licenses (GPL-3.0, CC-BY-SA-4.0 and others). Attribution and
+      share-alike terms for those upstreams are retained in SOURCES.md.
+
+  - id: anti_ad_china
+    name: anti-AD (China)
+    url: https://anti-ad.net/adguard.txt
+    homepage: https://anti-ad.net/
+    license: MIT
+    license_url: https://github.com/privacy-protection-tools/anti-AD/blob/master/LICENSE
+    copyright: gently and anti-AD contributors
+    attribution: anti-AD, © gently and contributors
+    format: adblock
+    category: regional
+    region: china
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 14
+    notes: Chinese regional list with a small number of source-level allow rules.
+
+  - id: hufilter
+    name: Hufilter (Hungary)
+    url: https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-dns.txt
+    homepage: https://hufilter.hu/
+    license: CC-BY-4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    copyright: Hufilter contributors
+    attribution: Hufilter, © Hufilter contributors
+    format: domains
+    category: regional
+    region: hungary
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 30
+    notes: The maintained DNS edition is intentionally compact.
+
+  - id: abpindo
+    name: ABPindo (Indonesia)
+    url: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/aghome.txt
+    homepage: https://github.com/ABPindo/indonesianadblockrules
+    license: GPL-3.0-or-later OR CC-BY-SA-3.0
+    license_url: https://github.com/ABPindo/indonesianadblockrules/blob/master/LICENSE
+    copyright: ABPindo contributors
+    attribution: ABPindo, © ABPindo contributors
+    format: adblock
+    category: regional
+    region: indonesia
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 30
+    notes: Dual-licensed GPL-3.0+ / CC-BY-SA-3.0; the AdGuard Home subset is small.
+
+  - id: persianblocker
+    name: PersianBlocker (Iran)
+    url: https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/main/PersianBlockerHosts.txt
+    homepage: https://github.com/PersianBlocker/PersianBlocker
+    license: AGPL-3.0-only
+    license_url: https://github.com/PersianBlocker/PersianBlocker/blob/main/LICENSE
+    copyright: MasterKia and PersianBlocker contributors
+    attribution: PersianBlocker, © MasterKia and contributors
+    format: domains
+    category: regional
+    region: iran
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 30
+    notes: AGPL-3.0 source. Wildcard rules in this list are rejected, never rewritten into incorrect flat rules.
+
+  - id: easylist_hebrew
+    name: EasyList Hebrew (Israel)
+    url: https://raw.githubusercontent.com/easylist/EasyListHebrew/master/hosts.txt
+    homepage: https://github.com/easylist/EasyListHebrew
+    license: Unknown
+    license_url: https://github.com/easylist/EasyListHebrew
+    copyright: EasyList Hebrew contributors
+    attribution: EasyList Hebrew
+    format: hosts
+    category: regional
+    region: israel
+    risk: low
+    enabled: false
+    role: blocklist
+    redistribution: unknown
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 30
+    notes: No license file or explicit redistribution grant could be found. Excluded from published outputs pending clarification from the maintainers.
+
+  - id: filterslist_ko
+    name: filterslist-KO (Korea)
+    url: https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard.txt
+    homepage: https://github.com/FilteringDev/filterslists-KO
+    license: GPL-3.0-only
+    license_url: https://github.com/FilteringDev/filterslists-KO/blob/master/LICENSE
+    copyright: FilteringDev and List-KR contributors
+    attribution: filterslists-KO, © FilteringDev and contributors
+    format: adblock
+    category: regional
+    region: korea
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 200
+    max_staleness_days: 14
+    notes: >-
+      Uses the maintained built AdGuard distribution (the repository source is
+      include-based and cannot be consumed directly). Cosmetic and regex rules
+      are rejected; only DNS/network rules are retained.
+
+  - id: youslist
+    name: YousList (Korea)
+    url: https://raw.githubusercontent.com/yous/YousList/master/hosts.txt
+    homepage: https://github.com/yous/YousList
+    license: CC-BY-4.0
+    license_url: https://github.com/yous/YousList#license
+    copyright: Yous and YousList contributors
+    attribution: YousList, © Yous and contributors
+    format: hosts
+    category: regional
+    region: korea
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: monthly
+    specialized: []
+    critical: false
+    min_entries: 50
+    max_staleness_days: 30
+    notes: License is declared in the repository README as CC-BY-4.0.
+
+  - id: easylist_lithuania
+    name: EasyList Lithuania
+    url: https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/master/EasyListLithuaniaHosts.txt
+    homepage: https://github.com/EasyList-Lithuania/easylist_lithuania
+    license: GPL-3.0-only
+    license_url: https://github.com/EasyList-Lithuania/easylist_lithuania/blob/master/LICENSE
+    copyright: EasyList Lithuania contributors
+    attribution: EasyList Lithuania
+    format: hosts
+    category: regional
+    region: lithuania
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: monthly
+    specialized: []
+    critical: false
+    min_entries: 10
+    max_staleness_days: 30
+    notes: Alpha-stage, small DNS-oriented hosts list.
+
+  - id: macedonian
+    name: Macedonian Pi-hole Blocklist
+    url: https://raw.githubusercontent.com/cchevy/macedonian-pi-hole-blocklist/master/hosts.txt
+    homepage: https://github.com/cchevy/macedonian-pi-hole-blocklist
+    license: Custom-permission
+    license_url: https://github.com/cchevy/macedonian-pi-hole-blocklist
+    copyright: cchevy and contributors
+    attribution: Macedonian Pi-hole Blocklist, by cchevy
+    format: domains
+    category: regional
+    region: macedonia
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: irregular
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 60
+    notes: >-
+      The originally documented hostlist.txt path now returns HTTP 404; the
+      maintained path is hosts.txt. The README grants permission to freely use,
+      copy and redistribute the list in any manner.
+
+  - id: dandelion_nordic
+    name: Dandelion Sprout Nordic Filters
+    url: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuardHome.txt
+    homepage: https://github.com/DandelionSprout/adfilt
+    license: Dandelicence-1.4
+    license_url: https://github.com/DandelionSprout/Dandelicence/blob/master/LICENSE.md
+    copyright: Dandelion Sprout and contributors
+    attribution: Dandelion Sprout's Nordic Filters
+    format: adblock
+    category: regional
+    region: nordic
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 50
+    max_staleness_days: 30
+    notes: The Dandelicence permits redistribution and commercial use with attribution and license retention.
+
+  - id: cert_polska
+    name: CERT Polska Malicious Domains
+    url: https://hole.cert.pl/domains/v2/domains_adblock.txt
+    homepage: https://hole.cert.pl/
+    license: Unknown
+    license_url: https://hole.cert.pl/
+    copyright: NASK / CERT Polska
+    attribution: CERT Polska (NASK) malicious domain feed
+    format: adblock
+    category: security
+    region: poland
+    risk: medium
+    enabled: false
+    role: blocklist
+    redistribution: unverified
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 7
+    notes: >-
+      The endpoint repeatedly timed out during the source audit and no explicit
+      redistribution license was found. Disabled until both availability and
+      terms can be verified.
+
+  - id: polish_pihole
+    name: Polish Pi-hole Filters
+    url: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt
+    homepage: https://github.com/MajkiIT/polish-ads-filter
+    license: CC-BY-NC-SA-4.0
+    license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    copyright: Certyficate IT and contributors
+    attribution: Polish filters for Pi-hole, © Certyficate IT
+    format: hosts
+    category: regional
+    region: poland
+    risk: low
+    enabled: false
+    role: blocklist
+    redistribution: restricted-noncommercial
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 30
+    notes: Non-commercial license is incompatible with the GPL-3.0 redistribution of the compiled outputs; kept in the registry only.
+
+  - id: frellwit_swedish
+    name: Frellwit's Swedish Hosts File
+    url: https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt
+    homepage: https://github.com/lassekongo83/Frellwits-filter-lists
+    license: GPL-3.0-only
+    license_url: https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE
+    copyright: lassekongo83 and contributors
+    attribution: Frellwit's Swedish Hosts File
+    format: hosts
+    category: regional
+    region: sweden
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 30
+    notes: Uses hosts format with a small number of IPv6/localhost bootstrap lines.
+
+  - id: turk_adlist
+    name: turk-adlist
+    url: https://raw.githubusercontent.com/bkrucarci/turk-adlist/master/hosts
+    homepage: https://github.com/bkrucarci/turk-adlist
+    license: CC-BY-SA-3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    copyright: bkrucarci and contributors
+    attribution: turk-adlist, © bkrucarci
+    format: hosts
+    category: regional
+    region: turkey
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: irregular
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 60
+    notes: Last upstream update is old (2023); staleness is reported.
+
+  - id: turkish_ad_hosts
+    name: Turkish Ad Hosts
+    url: https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt
+    homepage: https://github.com/symbuzzer/Turkish-Ad-Hosts
+    license: GPL-3.0-only
+    license_url: https://github.com/symbuzzer/Turkish-Ad-Hosts/blob/main/LICENSE
+    copyright: symbuzzer and contributors
+    attribution: Turkish-Ad-Hosts, © symbuzzer
+    format: adblock
+    category: regional
+    region: turkey
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 30
+    notes: AdGuard-compiled Turkish list.
+
+  - id: abpvn
+    name: ABPVN (Vietnam)
+    url: https://abpvn.com/android/abpvn.txt
+    homepage: https://abpvn.com/
+    license: GPL-3.0-only
+    license_url: https://github.com/abpvn/abpvn/blob/master/LICENSE
+    copyright: ABPVN contributors
+    attribution: ABPVN, © ABPVN contributors
+    format: hosts
+    category: regional
+    region: vietnam
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 30
+    notes: >-
+      The feed header says "License: ABPVN"; the generator repository is GPL-3.0.
+
+  # ---------------------------------------------------------------------------
+  # Security and malware
+  # ---------------------------------------------------------------------------
+  - id: phishing_filter
+    name: Phishing URL Blocklist (AdGuard Home)
+    url: https://malware-filter.gitlab.io/malware-filter/phishing-filter-agh.txt
+    homepage: https://gitlab.com/malware-filter/phishing-filter
+    license: MIT
+    license_url: https://gitlab.com/malware-filter/phishing-filter#license
+    copyright: malware-filter contributors
+    attribution: Phishing URL Blocklist by malware-filter
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    critical: true
+    min_entries: 1000
+    max_staleness_days: 3
+    notes: Derived from OpenPhish, PhishTank and IPThreat. High-churn feed.
+
+  - id: dandelion_antimalware
+    name: Dandelion Sprout Anti-Malware
+    url: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt
+    homepage: https://github.com/DandelionSprout/adfilt
+    license: Dandelicence-1.4
+    license_url: https://github.com/DandelionSprout/Dandelicence/blob/master/LICENSE.md
+    copyright: Dandelion Sprout and contributors
+    attribution: Dandelion Sprout's Anti-Malware List
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 7
+    notes: Contains AdGuard-specific wildcard/regex rules; only safely representable rules are retained.
+
+  - id: hagezi_badware_hoster
+    name: HaGeZi Badware Hoster
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/hoster.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Badware Hoster, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 7
+    notes: Blocks whole hosting providers; deliberately aggressive and only used in Security/Ultimate.
+
+  - id: hagezi_dns_rebind
+    name: HaGeZi DNS Rebind Protection
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adguard/dns-rebind-protection.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DNS Rebind Protection, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: high
+    enabled: false
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 1
+    max_staleness_days: 7
+    notes: >-
+      The list is implemented with regular expressions that match DNS answers.
+      Domain-set compilers cannot preserve those semantics, so it is not used.
+      Users who need rebind protection should apply the upstream list directly
+      in a DNS server that supports its regex syntax.
+
+  - id: hagezi_dyndns
+    name: HaGeZi DynDNS
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DynDNS, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: [dyndns]
+    critical: false
+    min_entries: 100
+    max_staleness_days: 7
+    notes: Blocks dynamic DNS providers abused for phishing; opt-in only because it can break remote access.
+
+  - id: hagezi_doh_vpn_bypass
+    name: HaGeZi DoH/VPN/TOR/Proxy Bypass
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's DoH/VPN/TOR/Proxy Bypass, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [doh-vpn-bypass]
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 7
+    notes: Blocks circumvention services; opt-in and expected to break VPN/DoH use.
+
+  - id: hagezi_spam_tlds
+    name: HaGeZi World's Most Abused TLDs
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's World's Most Abused TLDs, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [abused-tlds]
+    allow_tld_suffix: true
+    critical: false
+    min_entries: 50
+    max_staleness_days: 7
+    notes: >-
+      Consists of wildcard TLD rules with $denyallow exceptions. Rules are
+      preserved only in the AdGuard output; flat formats omit them with an
+      explicit report. Never included in a main profile.
+
+  - id: hagezi_tif
+    name: HaGeZi Threat Intelligence Feeds
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Threat Intelligence Feeds, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    critical: false
+    min_entries: 10000
+    max_staleness_days: 3
+    notes: Very large threat-intelligence feed. Used by Security, Ultimate and Everything.
+
+  - id: hagezi_urlshortener
+    name: HaGeZi URL Shortener Blocklist
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/urlshortener.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's URL Shortener Blocklist, © HaGeZi
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: [url-shorteners]
+    critical: false
+    min_entries: 500
+    max_staleness_days: 7
+    notes: Breaks link shorteners by design; opt-in only.
+
+  - id: nocoin
+    name: NoCoin
+    url: https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
+    homepage: https://github.com/hoshsadiq/adblock-nocoin-list
+    license: MIT
+    license_url: https://mit-license.org/
+    copyright: hoshsadiq and contributors
+    attribution: NoCoin Filter List, © hoshsadiq
+    format: hosts
+    category: security
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: monthly
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 30
+    notes: Cryptominer domains; low false-positive rate and included in Lite, Balanced, Pro, Ultimate and Security.
+
+  - id: phishing_army
+    name: Phishing Army
+    url: https://phishing.army/download/phishing_army_blocklist_extended.txt
+    homepage: https://phishing.army/
+    license: Custom-open-access
+    license_url: https://phishing.army/license/
+    copyright: Andrea Draghetti and Phishing Army contributors
+    attribution: Phishing Army, by Andrea Draghetti
+    format: domains
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 3
+    shrink_ratio: 0.3
+    notes: >-
+      The project grants open access to its generated feeds but cannot grant
+      rights over its independent upstream providers. Upstream attribution is
+      listed in SOURCES.md; commercial users must review those terms.
+
+  - id: scamblocklist
+    name: Scam Blocklist by DurableNapkin
+    url: https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt
+    homepage: https://github.com/durablenapkin/scamblocklist
+    license: MIT
+    license_url: https://mit-license.org/
+    copyright: DurableNapkin and contributors
+    attribution: Scam Blocklist, © DurableNapkin
+    format: adblock
+    category: security
+    region: global
+    risk: low
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 7
+    notes: Scam/fraud domains, low false-positive rate.
+
+  - id: shadowwhisperer_malware
+    name: ShadowWhisperer's Malware List
+    url: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware
+    homepage: https://github.com/ShadowWhisperer/BlockLists
+    license: Unlicense
+    license_url: https://github.com/ShadowWhisperer/BlockLists/blob/master/LICENSE
+    copyright: ShadowWhisperer
+    attribution: ShadowWhisperer's Malware List
+    format: domains
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 14
+    notes: Malware, PUP, hijacker and phishing domains.
+
+  - id: stalkerware
+    name: Stalkerware Indicators
+    url: https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts
+    homepage: https://github.com/AssoEchap/stalkerware-indicators
+    license: CC-BY-4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    copyright: Echap and contributors
+    attribution: Stalkerware Indicators, © Echap contributors
+    format: domains
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: []
+    critical: false
+    min_entries: 50
+    max_staleness_days: 30
+    notes: C2 domains of stalkerware; generated/hosts is a domains-only file.
+
+  - id: hacked_malware_sites
+    name: The Big List of Hacked Malware Web Sites
+    url: https://raw.githubusercontent.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/master/hosts
+    homepage: https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites
+    license: MIT
+    license_url: https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/blob/master/LICENSE.md
+    copyright: Mitchell Krog
+    attribution: The Big List of Hacked Malware Web Sites, © Mitchell Krog
+    format: hosts
+    category: security
+    region: global
+    risk: medium
+    enabled: false
+    role: blocklist
+    redistribution: restricted-noncommercial
+    update_frequency: irregular
+    specialized: []
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 90
+    notes: >-
+      The repository has an MIT LICENSE.md, but the distributed hosts file header
+      restricts copying and distribution to non-commercial uses. The more
+      specific restriction is honoured, so the source is not redistributed.
+
+  - id: ublock_badware
+    name: uBlock Origin Badware Risks
+    url: https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt
+    homepage: https://github.com/uBlockOrigin/uAssets
+    license: GPL-3.0-only
+    license_url: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
+    copyright: uBlock Origin contributors
+    attribution: uBlock Origin Badware Risks filter, © uBlock Origin contributors
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: []
+    critical: false
+    min_entries: 100
+    max_staleness_days: 7
+    notes: Browser-oriented filter. URL-specific, cosmetic and regex rules are rejected.
+
+  - id: urlhaus
+    name: URLhaus Malicious URL Blocklist (AdGuard Home)
+    url: https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt
+    homepage: https://gitlab.com/malware-filter/urlhaus-filter
+    license: MIT
+    license_url: https://gitlab.com/malware-filter/urlhaus-filter#license
+    copyright: malware-filter contributors and abuse.ch
+    attribution: URLhaus Malicious URL Blocklist by malware-filter
+    format: adblock
+    category: security
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: hourly
+    specialized: []
+    critical: true
+    min_entries: 1000
+    max_staleness_days: 3
+    notes: Derived from the URLhaus dataset. IP-literal entries are removed because they are not domains.
+
+  # ---------------------------------------------------------------------------
+  # Specialized / opt-in
+  # ---------------------------------------------------------------------------
+  - id: dandelion_notifications
+    name: Dandelion Sprout Anti Push Notifications
+    url: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdGuard%20Home%20Compilation%20List/AdGuardHomeCompilationList-Notifications.txt
+    homepage: https://github.com/DandelionSprout/adfilt
+    license: Dandelicence-1.4
+    license_url: https://github.com/DandelionSprout/Dandelicence/blob/master/LICENSE.md
+    copyright: Dandelion Sprout and contributors
+    attribution: Dandelion Sprout's Web Push Notifications list
+    format: adblock
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: [notifications]
+    critical: false
+    min_entries: 50
+    max_staleness_days: 30
+    notes: May break legitimate web push notifications.
+
+  - id: dandelion_game_console
+    name: Dandelion Sprout Game Console Adblock List
+    url: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/GameConsoleAdblockList.txt
+    homepage: https://github.com/DandelionSprout/adfilt
+    license: Dandelicence-1.4
+    license_url: https://github.com/DandelionSprout/Dandelicence/blob/master/LICENSE.md
+    copyright: Dandelion Sprout and contributors
+    attribution: Dandelion Sprout's Game Console Adblock List
+    format: adblock
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: [gaming]
+    critical: false
+    min_entries: 5
+    max_staleness_days: 30
+    notes: Small, console-specific list.
+
+  - id: hagezi_referral_whitelist
+    name: HaGeZi Referral Allowlist
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/whitelist-referral.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Allowlist Referral, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: allowlist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [referral-allowlist]
+    critical: false
+    min_entries: 50
+    max_staleness_days: 7
+    notes: >-
+      Verified to contain only @@ exception rules. It is never selected
+      automatically; selecting it explicitly via --mode custom adds its entries
+      as allow rules, which will unblock affiliate/referral tracking.
+
+  - id: hagezi_anti_piracy
+    name: HaGeZi Anti-Piracy
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/anti.piracy.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Anti-Piracy, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [piracy]
+    critical: false
+    min_entries: 1000
+    max_staleness_days: 14
+    notes: Opt-in only.
+
+  - id: hagezi_native_apple
+    name: HaGeZi Apple Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.apple.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Apple Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-apple]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break iCloud, App Store or device features.
+
+  - id: hagezi_gambling
+    name: HaGeZi Gambling
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Gambling, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [gambling]
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 14
+    notes: Very large; strictly opt-in.
+
+  - id: hagezi_native_huawei
+    name: HaGeZi Huawei Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.huawei.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Huawei Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-huawei]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break Huawei device features and updates.
+
+  - id: hagezi_native_lgwebos
+    name: HaGeZi LG webOS Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.lgwebos.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's LG webOS Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-lg-webos]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break LG TV apps and updates.
+
+  - id: hagezi_native_oppo_realme
+    name: HaGeZi OPPO and Realme Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.oppo-realme.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's OPPO and Realme Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-oppo-realme]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break OPPO/Realme device features.
+
+  - id: hagezi_native_samsung
+    name: HaGeZi Samsung Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.samsung.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Samsung Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-samsung]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break Samsung account or device features.
+
+  - id: hagezi_native_vivo
+    name: HaGeZi Vivo Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.vivo.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Vivo Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-vivo]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break Vivo device features.
+
+  - id: hagezi_native_winoffice
+    name: HaGeZi Windows and Office Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.winoffice.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Windows and Office Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-windows-office]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break Windows Update or Office telemetry-dependent features.
+
+  - id: hagezi_native_xiaomi
+    name: HaGeZi Xiaomi Native Tracker
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.xiaomi.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Xiaomi Native Tracker, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [native-trackers, native-xiaomi]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 14
+    notes: Can break MIUI device features.
+
+  - id: no_google
+    name: No Google
+    url: https://raw.githubusercontent.com/nickspaargaren/no-google/master/pihole-google-adguard.txt
+    homepage: https://github.com/nickspaargaren/no-google
+    license: Unlicense
+    license_url: https://github.com/nickspaargaren/no-google/blob/master/LICENSE
+    copyright: nickspaargaren and contributors
+    attribution: no-google, © nickspaargaren
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: [social-google]
+    critical: false
+    min_entries: 100
+    max_staleness_days: 30
+    notes: Blocks Google services broadly; strictly opt-in and expected to break many apps.
+
+  - id: smart_tv
+    name: Perflyst and Dandelion Sprout Smart TV Blocklist
+    url: https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt
+    homepage: https://github.com/Perflyst/PiHoleBlocklist
+    license: MIT
+    license_url: https://github.com/Perflyst/PiHoleBlocklist/blob/master/LICENSE
+    copyright: Perflyst, Dandelion Sprout and contributors
+    attribution: Perflyst and Dandelion Sprout's Smart TV Blocklist
+    format: adblock
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: irregular
+    specialized: [smart-tv]
+    critical: false
+    min_entries: 10
+    max_staleness_days: 60
+    notes: Includes a few source-level allow rules; can affect TV apps and updates.
+
+  - id: shadowwhisperer_dating
+    name: ShadowWhisperer's Dating List
+    url: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating
+    homepage: https://github.com/ShadowWhisperer/BlockLists
+    license: Unlicense
+    license_url: https://github.com/ShadowWhisperer/BlockLists/blob/master/LICENSE
+    copyright: ShadowWhisperer
+    attribution: ShadowWhisperer's Dating List
+    format: domains
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: weekly
+    specialized: [dating]
+    critical: false
+    min_entries: 50
+    max_staleness_days: 30
+    notes: Opt-in only.
+
+  - id: ukrainian_security_filter
+    name: Ukrainian Security Filter
+    url: https://raw.githubusercontent.com/braveinnovators/ukrainian-security-filter/main/lists/domains.txt
+    homepage: https://github.com/braveinnovators/ukrainian-security-filter
+    license: Unknown
+    license_url: https://github.com/braveinnovators/ukrainian-security-filter
+    copyright: Ukrainian Security Filter contributors
+    attribution: Ukrainian Security Filter
+    format: domains
+    category: regional
+    region: ukraine
+    risk: medium
+    enabled: false
+    role: blocklist
+    redistribution: unverified
+    update_frequency: unknown
+    specialized: []
+    critical: false
+    min_entries: 20
+    max_staleness_days: 7
+    notes: >-
+      The documented repository and raw endpoint returned HTTP 404 during the
+      audit. The source cannot be verified or licensed, so it is disabled.

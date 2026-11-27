@@ -1,0 +1,83 @@
+name: Bug report
+description: Report a defect in the build engine, CLI, workflow or generated output format.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a blocked legitimate domain, use the **False positive** form instead.
+        For a security vulnerability, follow SECURITY.md and do not open a public issue.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact command, profile, format and a minimal config if possible.
+      placeholder: |
+        1. Run ...
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Error output
+      description: Paste the traceback or validation output. Remove secrets and personal paths if needed.
+      render: shell
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Build / compiler
+        - Parser / normalization
+        - Output format (AdGuard, hosts, dnsmasq, RPZ, ...)
+        - Validation
+        - CLI
+        - GitHub Actions / publishing
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Output of `dnsblocks --version` or the commit hash.
+      placeholder: dnsblocks 1.0.0 / abc1234
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version and DNS server version if relevant.
+      placeholder: Windows 11, Python 3.12.10, AdGuard Home 0.107
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I am not reporting a security vulnerability here.
+          required: true
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I included enough detail to reproduce the problem without live network access, if possible.
+          required: true

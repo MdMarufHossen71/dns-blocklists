@@ -1,0 +1,161 @@
+# ==============================================================================
+# dns-blocklists — Indonesia (regional)
+# Format: Domains
+# Profile: regional-indonesia
+# Generated: 2026-11-26 05:24 UTC
+# Entries: 130 domain rules
+# Exceptions applied: 6
+# Risk level: medium
+# Project: https://github.com/MdMarufHossen71/dns-blocklists
+# Project license: GPL-3.0-only
+# About: Indonesian regional advertising domains.
+# Note: Regional list; opt-in only. It is not part of the curated global profiles.
+# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+#
+# Upstream attribution and licenses:
+#   - ABPindo, © ABPindo contributors | License: GPL-3.0-or-later OR CC-BY-SA-3.0 | https://github.com/ABPindo/indonesianadblockrules
+#
+# This file is a normalized compilation. Each upstream list remains the
+# work of its respective authors and is used under its own license.
+# See SOURCES.md in the project repository for full license details.
+#
+# DISCLAIMER:
+# This list is provided as-is, without warranty of any kind. DNS blocklists
+# can and do produce false positives that may break websites, applications,
+# updates, authentication or connected devices. No list can guarantee that
+# it contains only malicious or unwanted domains. Review the sources and
+# test before relying on this list, especially in managed or commercial
+# environments. The maintainers are not affiliated with the upstream
+# projects and are not responsible for their content.
+# ==============================================================================
+
+9eb10b7a3d04a.com
+accesstrade.co.id
+ad-loupe.com
+addesigner.com
+adeumssp.com
+admarketplace.net
+adreach.co
+ads.indosatooredoo.com
+ads.mssb.cloud
+ads.telkomsel.com
+adsbingo.com
+adsimg.kompas.com
+adskom.com
+adslop.com
+adstarsmedia.co.id
+afbcashidr.com
+ampclicks.com
+archivehub.com.ng
+atgroup-link.id
+aurum.tirto.id
+berangkasilmu.com
+bergurukecina.fun
+bondeddarkenedswerve.com
+brand.ad
+c-stat.eu
+cdnasiaclub.com
+cdnfgo.xyz
+cfs.uzone.id
+cfs1.uzone.id
+cfs2.uzone.id
+code.global.giraff.io
+csf.uzone.id
+dairouzy.net
+decafeligiblyhad.com
+digiads.co.id
+doathair.com
+edomz.com
+embed.dugout.com
+etoads.net
+filebanner.com
+forumiklan.com
+gajukogyxywahu.com
+gaslah.my.id
+goid.space
+goratu.site
+groupiklan.com
+gudangbanner.com
+gummy-debt.com
+halal.ad
+hitadsmedia.com
+huntfishbrag.store
+ibnads.xl.co.id
+iklan-laris.com
+iklanads.com
+iklanbarisgratis.com
+iklanbarismu.com
+iklanblogger.com
+iklanbogor.com
+iklandenpasar.com
+iklangratis.com
+iklanhemat.com
+iklanhoki.com
+iklanoke.com
+iklantelevisi.com
+iklantext.com
+iklanumum.com
+injd.site
+inshorturl.com
+istanaimpian1.com
+istanaimpian2.com
+iwtserve.com
+jagoiklan.com
+jagopromo.com
+jasaiklan.com
+klik4.me
+klikajadeh.com
+layarotaku.id
+luckyads.com
+mesiniklan.andipublisher.com
+moneyfree.co
+motionless-bus.com
+mousheen.net
+nf.diamberproetid.com
+offdeck.telkomsel.com
+openadserving.com
+paidforfree.com
+pasangiklan.com
+paypopup.com
+pondokiklan.com
+prizefamily.com
+promotioncamp.com
+props.id
+push.cnnindonesia.com
+qprskl.com
+realwap.net
+rfesgftfefdesrfewsterwtfgewtfe.store
+rts.gdn
+safelinkearn.com
+sanglah.com
+sarapbeh.com
+scripts.jixie.media
+see-work.info
+serbada.com
+sitti.co.id
+statics1.tceru134gsur.ru
+sv.sleeklyyallaer.com
+tadex.id
+teliad.com
+terbit21.gdn
+thapi.aedi.ai
+theclickers.net
+theme-sphere.com
+tinggalklik.com
+topklik.com
+topsurfer.com
+track.aptitudemedia.co
+track.zerofriend.com
+tracker.lazada.co.id
+trackingclick.net
+trafficfactory.biz
+u-ad.info
+u-on.eu
+uadexchange.com
+useads.com
+villainoussession.com
+vkwaeo.com
+vm.ydstinkle.com
+webiklan.com
+yesads.com
+yllix.com

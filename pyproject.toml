@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dns-blocklists"
+version = "1.0.0"
+description = "Curated, normalized and validated DNS blocklist aggregation engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-only" }
+authors = [{ name = "dns-blocklists contributors" }]
+keywords = ["dns", "blocklist", "adguard", "pihole", "dnsmasq", "privacy", "security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: Name Service (DNS)",
+  "Topic :: Security",
+]
+dependencies = [
+  "requests>=2.31,<3",
+  "PyYAML>=6.0,<7",
+  "idna>=3.4,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<10",
+  "pytest-cov>=5,<8",
+  "ruff>=0.6,<1",
+]
+
+[project.scripts]
+dnsblocks = "dnsblocks.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MdMarufHossen71/dns-blocklists"
+Issues = "https://github.com/MdMarufHossen71/dns-blocklists/issues"
+Source = "https://github.com/MdMarufHossen71/dns-blocklists"
+
+[tool.setuptools.packages.find]
+include = ["dnsblocks*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "integration: reads generated files from dist/ (skipped when dist is absent)",
+]
+filterwarnings = [
+  "error::DeprecationWarning:dnsblocks.*",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+exclude = [".cache", ".build", "dist", "reports"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4"]
+ignore = ["E501", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+
+[tool.coverage.run]
+source = ["dnsblocks"]
+omit = ["tests/*"]

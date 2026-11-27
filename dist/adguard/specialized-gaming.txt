@@ -1,0 +1,52 @@
+! ==============================================================================
+! dns-blocklists — Game consoles (specialized)
+! Format: AdGuard / Adblock
+! Profile: specialized-gaming
+! Generated: 2026-11-26 05:24 UTC
+! Entries: 16 domain rules
+! Exceptions emitted: 6
+! Risk level: medium
+! Project: https://github.com/MdMarufHossen71/dns-blocklists
+! Project license: GPL-3.0-only
+! About: Game-console telemetry and advertising.
+! Note: Specialized list; opt-in only. It is not part of any main profile.
+!
+! Upstream attribution and licenses:
+!   - Dandelion Sprout's Game Console Adblock List | License: Dandelicence-1.4 | https://github.com/DandelionSprout/adfilt
+!
+! This file is a normalized compilation. Each upstream list remains the
+! work of its respective authors and is used under its own license.
+! See SOURCES.md in the project repository for full license details.
+!
+! DISCLAIMER:
+! This list is provided as-is, without warranty of any kind. DNS blocklists
+! can and do produce false positives that may break websites, applications,
+! updates, authentication or connected devices. No list can guarantee that
+! it contains only malicious or unwanted domains. Review the sources and
+! test before relying on this list, especially in managed or commercial
+! environments. The maintainers are not affiliated with the upstream
+! projects and are not responsible for their content.
+! ==============================================================================
+
+||adproxy.ndmdhs.com^
+||at.atwola.com^
+||mercury.dl.playstation.net^
+||nsx-e.np.dl.playstation.net^
+||nsx.np.dl.playstation.net^
+||nw-umwatson.events.data.microsoft.com^
+||rad.msn.com^
+||realtime-receive-lp1.dg.srv.nintendo.net^
+||receive-lp1.dg.srv.nintendo.net^
+||receive-lp1.er.srv.nintendo.net^
+||sprofile-lp1.cdn.nintendo.net^
+||telemetry-cii.api.playstation.com^
+||telemetry-console.api.playstation.com^
+||telemetry.microsoft.com^
+||vortex-win.data.microsoft.com^
+||vortex.data.microsoft.com^
+@@||captive.apple.com^
+@@||connectivity-check.ubuntu.com^
+@@||connectivitycheck.gstatic.com^
+@@||detectportal.firefox.com^
+@@||msftconnecttest.com^
+@@||www.msftconnecttest.com^

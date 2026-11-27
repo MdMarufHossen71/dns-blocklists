@@ -1,0 +1,124 @@
+name: Source request
+description: Suggest a new upstream blocklist for the registry.
+title: "[Source]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A source is only accepted with a stable URL, a clear redistribution license
+        and accurate attribution. Non-commercial, unknown-license and unverified
+        sources are registered as disabled rather than published.
+
+  - type: input
+    id: name
+    attributes:
+      label: Source name
+      placeholder: Example DNS Blocklist
+    validations:
+      required: true
+
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage or repository
+      placeholder: https://github.com/example/list
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Direct download URL
+      description: The exact raw file the build should download. Do not use a landing page.
+      placeholder: https://raw.githubusercontent.com/example/list/main/domains.txt
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: The exact license name, for example MIT, GPL-3.0-only or CC-BY-4.0.
+      placeholder: MIT
+    validations:
+      required: true
+
+  - type: input
+    id: license_url
+    attributes:
+      label: License URL
+      placeholder: https://github.com/example/list/blob/main/LICENSE
+    validations:
+      required: true
+
+  - type: input
+    id: attribution
+    attributes:
+      label: Required attribution
+      description: How the upstream asks to be credited.
+      placeholder: Example DNS Blocklist, © Example Authors
+    validations:
+      required: true
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Actual file format
+      options:
+        - AdGuard / adblock
+        - hosts
+        - domains
+        - dnsmasq
+        - RPZ
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - general
+        - security
+        - regional
+        - specialized
+    validations:
+      required: true
+
+  - type: input
+    id: region
+    attributes:
+      label: Region
+      description: Use "global" for worldwide lists.
+      placeholder: global
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should this source be included?
+      description: Explain what it adds that the current sources do not cover.
+    validations:
+      required: true
+
+  - type: input
+    id: size
+    attributes:
+      label: Approximate number of rules
+      placeholder: "50000"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The license explicitly permits redistribution of the list data.
+          required: true
+        - label: I verified the direct URL and license URL.
+          required: true
+        - label: I understand that non-commercial and unknown-license sources will be disabled.
+          required: true

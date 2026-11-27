@@ -1,0 +1,21 @@
+# Source-specific exceptions (curation only).
+#
+# These are applied to the named upstream source before profile compilation.
+# They do NOT become global allow rules: they only prevent one source from
+# contributing a domain. Use config/allowlist.txt for a project-wide exception.
+#
+# Format:
+#   sources:
+#     source_id:
+#       allow: [domain.example]   # discard this domain from that source
+#       deny:  [domain.example]   # add this domain to that source's blocks
+#
+# Every entry should have a comment explaining why it exists.
+
+sources: {}
+
+# Example:
+# sources:
+#   hagezi_pro:
+#     allow:
+#       - false-positive.example   # issue #123, reviewed 2026-11-26

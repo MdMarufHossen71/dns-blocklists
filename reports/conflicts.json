@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "scope": "main profiles only",
+  "outputs": {
+    "balanced": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
+    },
+    "everything": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [
+        {
+          "allowed": "5d404.v.fwmrm.net",
+          "kind": "source_allow",
+          "conflicting_block": "v.fwmrm.net",
+          "blocking_sources": [
+            "steven_black"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "ad.10010.com",
+          "kind": "source_allow",
+          "conflicting_block": "ad.10010.com",
+          "blocking_sources": [
+            "adrules_china",
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "ad.10010.com"
+          ]
+        },
+        {
+          "allowed": "ad.mallingeiendommer.no",
+          "kind": "source_allow",
+          "conflicting_block": "mallingeiendommer.no",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "ad.ourgame.com",
+          "kind": "source_allow",
+          "conflicting_block": "ad.ourgame.com",
+          "blocking_sources": [
+            "adrules_china",
+            "hagezi_ultimate",
+            "oisd_big",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "ad.ourgame.com"
+          ]
+        },
+        {
+          "allowed": "admin-mcas.ms",
+          "kind": "source_allow",
+          "conflicting_block": "admin-mcas.ms",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "admin-mcas.ms"
+          ]
+        },
+        {
+          "allowed": "ads.privacy.qq.com",
+          "kind": "source_allow",
+          "conflicting_block": "ads.privacy.qq.com",
+          "blocking_sources": [
+            "hagezi_ultimate",
+            "oisd_big"
+          ],
+          "allows_covering_block": [
+            "ads.privacy.qq.com"
+          ]
+        },
+        {
+          "allowed": "ads.taboola.com",
+          "kind": "source_allow",
+          "conflicting_block": "taboola.com",
+          "blocking_sources": [
+            "abpvn",
+            "adguard_dns_filter",
+            "adrules_china",
+            "anti_ad_china",
+            "filterslist_ko",
+            "hagezi_ultimate",
+            "macedonian",
+            "peter_lowe",
+            "steven_black",
+            "turk_adlist"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "api.ads.tvb.com",
+          "kind": "source_allow",
+          "conflicting_block": "api.ads.tvb.com",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "api.ads.tvb.com"
+          ]
+        },
+        {
+          "allowed": "api.huangye.miui.com",
+          "kind": "source_allow",
+          "conflicting_block": "huangye.miui.com",
+          "blocking_sources": [
+            "hagezi_ultimate",
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "app.adjust.com",
+          "kind": "source_allow",
+          "conflicting_block": "app.adjust.com",
+          "blocking_sources": [
+            "abpvn",
+            "adguard_dns_filter",
+            "steven_black",
+            "turk_adlist",
+            "turkish_ad_hosts"
+          ],
+          "allows_covering_block": [
+            "app.adjust.com"
+          ]
+        },
+        {
+          "allowed": "autocomplete.clearbit.com",
+          "kind": "source_allow",
+          "conflicting_block": "autocomplete.clearbit.com",
+          "blocking_sources": [
+            "hagezi_ultimate"
+          ],
+          "allows_covering_block": [
+            "autocomplete.clearbit.com"
+          ]
+        },
+        {
+          "allowed": "chart-embed.service.newrelic.com",
+          "kind": "source_allow",
+          "conflicting_block": "newrelic.com",
+          "blocking_sources": [
+            "anti_ad_china",
+            "hagezi_ultimate",
+            "turk_adlist"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "chart.dk",
+          "kind": "source_allow",
+          "conflicting_block": "chart.dk",
+          "blocking_sources": [
+            "abpvn",
+            "adguard_dns_filter",
+            "adrules_china",
+            "anti_ad_china",
+            "hagezi_ultimate",
+            "oisd_big",
+            "onehosts_xtra",
+            "peter_lowe",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "chart.dk"
+          ]
+        },
+        {
+          "allowed": "edge-enterprise.activity.windows.com",
+          "kind": "source_allow",
+          "conflicting_block": "activity.windows.com",
+          "blocking_sources": [
+            "hagezi_ultimate"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "edge.activity.windows.com",
+          "kind": "source_allow",
+          "conflicting_block": "activity.windows.com",
+          "blocking_sources": [
+            "hagezi_ultimate"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "future.biz.weibo.com",
+          "kind": "source_allow",
+          "conflicting_block": "biz.weibo.com",
+          "blocking_sources": [
+            "abpvn",
+            "adrules_china",
+            "anti_ad_china",
+            "awavenue",
+            "hagezi_ultimate",
+            "oisd_big",
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "haslundalsted.dk",
+          "kind": "source_allow",
+          "conflicting_block": "haslundalsted.dk",
+          "blocking_sources": [
+            "adrules_china",
+            "hagezi_ultimate",
+            "onehosts_xtra",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "haslundalsted.dk"
+          ]
+        },
+        {
+          "allowed": "img.ads.tvb.com",
+          "kind": "source_allow",
+          "conflicting_block": "img.ads.tvb.com",
+          "blocking_sources": [
+            "abpvn"
+          ],
+          "allows_covering_block": [
+            "img.ads.tvb.com"
+          ]
+        },
+        {
+          "allowed": "log.mmstat.com",
+          "kind": "source_allow",
+          "conflicting_block": "log.mmstat.com",
+          "blocking_sources": [
+            "abpvn",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "log.mmstat.com"
+          ]
+        },
+        {
+          "allowed": "mettelindberg.dk",
+          "kind": "source_allow",
+          "conflicting_block": "mettelindberg.dk",
+          "blocking_sources": [
+            "adrules_china",
+            "hagezi_ultimate",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "mettelindberg.dk"
+          ]
+        },
+        {
+          "allowed": "nhn.dk",
+          "kind": "source_allow",
+          "conflicting_block": "nhn.dk",
+          "blocking_sources": [
+            "adrules_china",
+            "hagezi_ultimate",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "nhn.dk"
+          ]
+        },
+        {
+          "allowed": "passport.bobo.com",
+          "kind": "source_allow",
+          "conflicting_block": "bobo.com",
+          "blocking_sources": [
+            "anti_ad_china",
+            "hagezi_ultimate",
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "s.mvconf.f.360.cn",
+          "kind": "source_allow",
+          "conflicting_block": "mvconf.f.360.cn",
+          "blocking_sources": [
+            "onehosts_xtra",
+            "steven_black"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "sdkapi.sms.mob.com",
+          "kind": "source_allow",
+          "conflicting_block": "sms.mob.com",
+          "blocking_sources": [
+            "steven_black"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "settings-win.data.microsoft.com",
+          "kind": "source_allow",
+          "conflicting_block": "settings-win.data.microsoft.com",
+          "blocking_sources": [
+            "hagezi_ultimate"
+          ],
+          "allows_covering_block": [
+            "settings-win.data.microsoft.com"
+          ]
+        },
+        {
+          "allowed": "tube.e.kuaishou.com",
+          "kind": "source_allow",
+          "conflicting_block": "e.kuaishou.com",
+          "blocking_sources": [
+            "adrules_china",
+            "anti_ad_china",
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "vinkelvej12.dk",
+          "kind": "source_allow",
+          "conflicting_block": "vinkelvej12.dk",
+          "blocking_sources": [
+            "adrules_china",
+            "hagezi_ultimate",
+            "steven_black"
+          ],
+          "allows_covering_block": [
+            "vinkelvej12.dk"
+          ]
+        }
+      ],
+      "project_allow_count": 0,
+      "source_allow_count": 27,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 17
+    },
+    "lite": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
+    },
+    "pro": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
+    },
+    "security": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
+    },
+    "ultimate": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
+    }
+  },
+  "project_allowlist": [
+    "captive.apple.com",
+    "connectivity-check.ubuntu.com",
+    "connectivitycheck.gstatic.com",
+    "detectportal.firefox.com",
+    "msftconnecttest.com",
+    "www.msftconnecttest.com"
+  ],
+  "project_denylist": [],
+  "source_exception_files": {
+    "allow": {},
+    "deny": {}
+  },
+  "source_exception_removals": {}
+}

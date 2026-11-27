@@ -1,0 +1,300 @@
+# Profile and output selection.
+#
+# Curated profiles never stack alternative tiers (HaGeZi Normal/Pro/Pro++/
+# Ultimate, OISD Small/Big, 1Hosts Lite/Xtra). The validator enforces this.
+
+default_profile: balanced
+
+profiles:
+  lite:
+    label: Lite
+    description: Conservative everyday blocking with a low false-positive rate.
+    warning: Minimal disruption; some ads and trackers will remain visible.
+    risk: low
+    recommended: false
+    min_entries: 10000
+    sources:
+      - hagezi_normal
+      - adguard_popup_hosts
+      - nocoin
+
+  balanced:
+    label: Balanced
+    description: Recommended everyday profile with ads, trackers, phishing, malware and common scams.
+    warning: >-
+      This is the recommended default. It is effective without deliberately
+      blocking whole hosting providers or high-risk specialised categories.
+    risk: low
+    recommended: true
+    min_entries: 20000
+    sources:
+      - hagezi_pro
+      - phishing_filter
+      - urlhaus
+      - scamblocklist
+      - nocoin
+
+  pro:
+    label: Pro
+    description: Stronger ad, tracker, analytics and security coverage.
+    warning: More aggressive than Balanced; a small number of applications may break.
+    risk: medium
+    recommended: false
+    min_entries: 20000
+    sources:
+      - hagezi_pro_plus
+      - phishing_filter
+      - urlhaus
+      - scamblocklist
+      - shadowwhisperer_malware
+      - dandelion_antimalware
+      - nocoin
+
+  ultimate:
+    label: Ultimate
+    description: Aggressive privacy and security coverage with large threat-intelligence feeds.
+    warning: >-
+      Expect possible breakage of websites, apps, authentication, payments,
+      updates or device features. Use only if you can tolerate that risk.
+    risk: high
+    recommended: false
+    min_entries: 20000
+    sources:
+      - hagezi_ultimate
+      - hagezi_tif
+      - phishing_filter
+      - phishing_army
+      - urlhaus
+      - scamblocklist
+      - shadowwhisperer_malware
+      - stalkerware
+      - dandelion_antimalware
+      - ublock_badware
+      - hagezi_badware_hoster
+      - nocoin
+
+  security:
+    label: Security
+    description: Security-only list; designed to be used alongside Lite, Balanced or Pro.
+    warning: >-
+      Contains threat-intelligence, phishing, malware, scam and malicious-hosting
+      data. It intentionally overlaps with the security sources in the main
+      profiles; DNS servers deduplicate it at load time.
+    risk: high
+    recommended: false
+    min_entries: 5000
+    sources:
+      - phishing_filter
+      - phishing_army
+      - urlhaus
+      - hagezi_tif
+      - hagezi_badware_hoster
+      - shadowwhisperer_malware
+      - scamblocklist
+      - stalkerware
+      - dandelion_antimalware
+      - ublock_badware
+      - nocoin
+
+  everything:
+    label: Everything
+    description: Maximum union of every enabled general, security and regional source.
+    warning: >-
+      EXTREMELY AGGRESSIVE. This combines regional and independent aggregators
+      plus every security feed. Opt-in specialised categories such as adult,
+      gambling, tracking and native-device telemetry are deliberately kept out
+      and remain separate. It can break banking, authentication, payments,
+      updates, cloud services, devices and apps. Not recommended for normal use.
+    risk: high
+    recommended: false
+    min_entries: 50000
+    mode: everything
+    sources: []
+
+# The Everything mode still honours exclusive tier groups and picks the broadest
+# member of each group. That avoids duplicating HaGeZi Ultimate + Pro, etc.
+modes:
+  curated:
+    description: Use the sources explicitly listed in the selected profile.
+  custom:
+    description: Use exactly the source IDs supplied on the command line.
+  security:
+    description: Use all enabled security-category blocklist sources.
+  everything:
+    description: Use every enabled, legally usable, compatible blocklist source.
+
+# Which formats are meaningful for which profiles. Unknown combinations are
+# never generated. Specialized/regional outputs use their own two formats.
+format_support:
+  # Every profile is available in the two universal formats (AdGuard and plain
+  # domains). Large profiles are intentionally not duplicated into every legacy
+  # format: the flat formats are provided for the everyday profiles where they
+  # are actually usable. Security users can consume the domains or AdGuard file.
+  adguard: [lite, balanced, pro, ultimate, security, everything]
+  domains: [lite, balanced, pro, ultimate, security, everything]
+  hosts: [lite, balanced, pro]
+  pihole: [lite, balanced, pro]
+  dnsmasq: [lite, balanced, pro]
+  rpz: [lite, balanced, pro]
+
+specialized_outputs:
+  gambling:
+    label: Gambling
+    description: Gambling and betting domains.
+    risk: high
+    sources: [hagezi_gambling]
+  dating:
+    label: Dating
+    description: Dating sites.
+    risk: medium
+    sources: [shadowwhisperer_dating]
+  piracy:
+    label: Piracy
+    description: Piracy and copyright-infringement domains.
+    risk: medium
+    sources: [hagezi_anti_piracy]
+  tracking:
+    label: Tracking / telemetry
+    description: Third-party tracking and telemetry domains.
+    risk: medium
+    sources: [shadowwhisperer_tracking]
+  smart-tv:
+    label: Smart TV
+    description: Smart-TV telemetry and interface advertising.
+    risk: medium
+    sources: [smart_tv]
+  gaming:
+    label: Game consoles
+    description: Game-console telemetry and advertising.
+    risk: medium
+    sources: [dandelion_game_console]
+  social-google:
+    label: Social / Google
+    description: Broad Google-service blocking. Expected to break many apps.
+    risk: high
+    sources: [no_google]
+  native-trackers:
+    label: Native trackers (all vendors)
+    description: Combined native tracker blocklists for Apple, Samsung, Xiaomi, OPPO/Realme, Huawei, Vivo, LG webOS and Windows/Office.
+    risk: high
+    sources:
+      - hagezi_native_apple
+      - hagezi_native_samsung
+      - hagezi_native_xiaomi
+      - hagezi_native_oppo_realme
+      - hagezi_native_huawei
+      - hagezi_native_vivo
+      - hagezi_native_lgwebos
+      - hagezi_native_winoffice
+  native-apple:
+    label: Apple native trackers
+    description: Apple device and service telemetry.
+    risk: high
+    sources: [hagezi_native_apple]
+  native-samsung:
+    label: Samsung native trackers
+    description: Samsung device telemetry.
+    risk: high
+    sources: [hagezi_native_samsung]
+  native-xiaomi:
+    label: Xiaomi native trackers
+    description: Xiaomi/MIUI telemetry.
+    risk: high
+    sources: [hagezi_native_xiaomi]
+  native-oppo-realme:
+    label: OPPO / Realme native trackers
+    description: OPPO and Realme telemetry.
+    risk: high
+    sources: [hagezi_native_oppo_realme]
+  native-huawei:
+    label: Huawei native trackers
+    description: Huawei device telemetry.
+    risk: high
+    sources: [hagezi_native_huawei]
+  native-vivo:
+    label: Vivo native trackers
+    description: Vivo device telemetry.
+    risk: high
+    sources: [hagezi_native_vivo]
+  native-lg-webos:
+    label: LG webOS native trackers
+    description: LG TV telemetry.
+    risk: high
+    sources: [hagezi_native_lgwebos]
+  native-windows-office:
+    label: Windows / Office native trackers
+    description: Windows and Microsoft Office telemetry.
+    risk: high
+    sources: [hagezi_native_winoffice]
+  notifications:
+    label: Web push notifications
+    description: Web push notification advertising and nagging.
+    risk: medium
+    sources: [dandelion_notifications]
+  url-shorteners:
+    label: URL shorteners
+    description: Link shorteners. This will break shortened links.
+    risk: high
+    sources: [hagezi_urlshortener]
+  doh-vpn-bypass:
+    label: DoH / VPN / Tor / proxy bypass
+    description: Encrypted-DNS, VPN, Tor and proxy services.
+    risk: high
+    sources: [hagezi_doh_vpn_bypass]
+  dyndns:
+    label: Dynamic DNS
+    description: Dynamic DNS providers abused for phishing. Can break remote access.
+    risk: medium
+    sources: [hagezi_dyndns]
+  abused-tlds:
+    label: Abused TLDs (AdGuard only)
+    description: Wildcard blocking of abused top-level domains, with upstream denyallow exceptions.
+    risk: high
+    sources: [hagezi_spam_tlds]
+    formats: [adguard]
+  adult-nsfw:
+    label: Adult / NSFW
+    description: Adult content.
+    risk: high
+    enabled: false
+    reason: >-
+      No vetted, license-compatible upstream source was supplied or verified.
+      This list is intentionally not generated rather than fabricating data.
+    sources: []
+
+regional_outputs:
+  china:
+    label: China
+    description: Chinese regional advertising, tracking and malware domains.
+    sources: [adrules_china, anti_ad_china, awavenue]
+  korea:
+    label: Korea
+    description: Korean regional advertising and tracking domains.
+    sources: [filterslist_ko, youslist]
+  indonesia:
+    label: Indonesia
+    description: Indonesian regional advertising domains.
+    sources: [abpindo]
+  turkey:
+    label: Turkey
+    description: Turkish regional advertising domains.
+    sources: [turk_adlist, turkish_ad_hosts]
+  vietnam:
+    label: Vietnam
+    description: Vietnamese regional advertising domains.
+    sources: [abpvn]
+  other-regions:
+    label: Other regions
+    description: Hungary, Iran, Lithuania, Macedonia, the Nordic countries and Sweden.
+    sources:
+      - hufilter
+      - persianblocker
+      - easylist_lithuania
+      - macedonian
+      - dandelion_nordic
+      - frellwit_swedish
+
+outputs:
+  specialized_formats: [adguard, domains]
+  regional_formats: [adguard, domains]
+  include_wildcards_in_adguard: true

@@ -1,0 +1,15 @@
+# Project-wide denylist (force block).
+#
+# Denylist entries are added to every generated blocking profile and take
+# precedence over allowlist entries. Protected domains (localhost, private
+# names, reserved TLDs, etc.) can never be denied.
+#
+# Use this only for domains you have a specific, documented reason to block.
+# Do not paste large third-party lists here.
+#
+# Syntax:
+#   example.com              block example.com and *.example.com
+#   ||example.com^           AdGuard syntax, also accepted
+#
+# Examples (uncomment to use):
+# tracker.example.com      # reason / issue link / date
