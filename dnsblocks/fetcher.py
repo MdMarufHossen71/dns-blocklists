@@ -51,6 +51,7 @@ class FetchResult:
     cache_path: Path | None = None
     cache_fetched_at: str = ""
     cache_age_seconds: int | None = None
+    stale: bool = False
     revalidated: bool = False
 
     @property
@@ -78,6 +79,7 @@ class FetchResult:
             "error": self.error,
             "cache_fetched_at": self.cache_fetched_at,
             "cache_age_seconds": self.cache_age_seconds,
+            "stale": self.stale,
             "revalidated": self.revalidated,
         }
 
@@ -187,6 +189,11 @@ class Fetcher:
         sha = str(meta.get("sha256") or "")
         if not sha:
             sha = _sha256_file(path)
+        # A cached copy older than the per-source or build-wide staleness limit is
+        # flagged so callers (compiler, reports) can react instead of silently using
+        # stale data.
+        limit_days = source.max_staleness_days or self.build.default_max_staleness_days
+        stale = age_seconds is not None and (age_seconds / 86400) > limit_days
         return FetchResult(
             source_id=source.id,
             status="cached",
@@ -197,6 +204,7 @@ class Fetcher:
             cache_path=path,
             cache_fetched_at=fetched_at,
             cache_age_seconds=age_seconds,
+            stale=stale,
             error=error,
             http_status=int(meta["http_status"]) if str(meta.get("http_status", "")).isdigit() else None,
             content_type=str(meta.get("content_type") or ""),
@@ -213,6 +221,7 @@ class Fetcher:
         attempts = self.build.retries + 1
         last_error = ""
         for attempt in range(1, attempts + 1):
+            last_error = ""
             try:
                 with self.session.get(
                     source.url,
@@ -320,6 +329,13 @@ class Fetcher:
                 f"{result.cache_age_days:.1f}d" if result.cache_age_days is not None else "unknown",
                 result.error,
             )
+            if result.stale:
+                LOG.warning(
+                    "Source %s cached copy is stale (age %s days, limit %s days)",
+                    source.id,
+                    f"{result.cache_age_days:.1f}" if result.cache_age_days is not None else "unknown",
+                    self.build.default_max_staleness_days,
+                )
         if result.status == "fresh" and self.build.request_delay_seconds > 0:
             time.sleep(self.build.request_delay_seconds)
         return result
