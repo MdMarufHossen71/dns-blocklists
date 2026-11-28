@@ -1,5 +1,10 @@
 # dns-blocklists
 
+[![Tests](https://github.com/MdMarufHossen71/dns-blocklists/actions/workflows/test.yml/badge.svg)](https://github.com/MdMarufHossen71/dns-blocklists/actions/workflows/test.yml)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+[![Last update](https://img.shields.io/github/last-commit/MdMarufHossen71/dns-blocklists?label=last%20update)](https://github.com/MdMarufHossen71/dns-blocklists/commits/main)
+
 Curated, normalized and validated DNS blocklists for **AdGuard Home / AdGuard DNS,
 Pi-hole, dnsmasq, Unbound/BIND RPZ and hosts files**.
 
@@ -321,6 +326,14 @@ share-alike condition.
 Scheduled builds require the repository's `GITHUB_TOKEN` to have write
 permission (the workflow declares `contents: write`). If branch protection
 blocks direct pushes, allow the workflow bot or use a pull-request workflow.
+
+## Releases and changelog
+
+- Versioned releases are published as
+  [GitHub Releases](https://github.com/MdMarufHossen71/dns-blocklists/releases),
+  tagged `v<major>.<minor>.<patch>` (current line: `1.0.0`).
+- See [CHANGELOG.md](CHANGELOG.md) for the history of changes.
+- Badges above reflect the latest CI status and the last commit on `main`.
 
 ## Contributing and security
 
