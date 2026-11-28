@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-11-28 02:56 UTC
-! Entries: 9724 domain rules
+! Generated: 2026-11-28 12:01 UTC
+! Entries: 9715 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1476,6 +1476,8 @@
 ||casinurl.io^
 ||casio.link^
 ||caslinks.com^
+||casnest.com^
+||casqaro.com^
 ||casualient.com^
 ||catalio.co^
 ||catchingtherain.com^
@@ -1668,7 +1670,6 @@
 ||clipmy.link^
 ||clipperlink.com^
 ||clipurl.com^
-||clipurl.us^
 ||clipy.cx^
 ||cliq.ing^
 ||cliq.page^
@@ -2072,7 +2073,6 @@
 ||dhu.li^
 ||di.sn^
 ||dia.so^
-||diato.lol^
 ||dibb.me^
 ||did.li^
 ||diek.li^
@@ -2127,7 +2127,6 @@
 ||dmprd.com^
 ||dmreg.co^
 ||dmvrenew.com^
-||dn303.online^
 ||dna360.tw^
 ||dndii.com^
 ||dnl.biz.id^
@@ -2229,7 +2228,6 @@
 ||durl.in^
 ||dus.im^
 ||dv.gd^
-||dviel.com^
 ||dvlr.it^
 ||dvo.tips^
 ||dvrv.ai^
@@ -2596,7 +2594,6 @@
 ||flattools.com^
 ||flbox.com^
 ||flexjetcareers.com^
-||flextrig.com^
 ||flic.kr^
 ||flickerlink.com^
 ||flickier.net^
@@ -3259,7 +3256,6 @@
 ||hive.arf.dev^
 ||hivy.net^
 ||hjkl.fr^
-||hjl.me^
 ||hk6vdj4z.click^
 ||hko.nu^
 ||hl7.me^
@@ -4077,6 +4073,7 @@
 ||lc-s.co^
 ||lc.cx^
 ||lccs.ovh^
+||lckyrll.com^
 ||lcp.ovh^
 ||lcut.in^
 ||ldjet.io^
@@ -4886,6 +4883,7 @@
 ||masl.to^
 ||masterlink.dev^
 ||masuk-id.info^
+||masuk.cfd^
 ||masy.uk^
 ||matei.org^
 ||mathmayr.com^
@@ -5638,7 +5636,6 @@
 ||opent2.com^
 ||opetsalman.biz.id^
 ||opf.sh^
-||opizo.com^
 ||opkale.me^
 ||opli.xyz^
 ||oplink.club^
@@ -6691,7 +6688,6 @@
 ||scissorcut.vercel.app^
 ||sck.io^
 ||sclix.com^
-||scm.community^
 ||scm.events^
 ||scmexpo.com^
 ||scnindustrial.com^
@@ -7220,7 +7216,6 @@
 ||shrtn.app^
 ||shrtn.ee^
 ||shrtn.io^
-||shrtna.com^
 ||shrtq.link^
 ||shrtr.cc^
 ||shrtso.com^
@@ -7258,6 +7253,7 @@
 ||sibly.ir^
 ||sic.onl^
 ||sicax.net^
+||sicepat.link^
 ||sidji.link^
 ||sie.ag^
 ||sieduc.digital^
@@ -7780,6 +7776,7 @@
 ||tagli.net^
 ||tagly.us^
 ||tahmil.net^
+||tahuplay.urlklik.com^
 ||tailurl.com^
 ||taiwangov.com^
 ||tak.to^
@@ -7925,7 +7922,6 @@
 ||thetinyurls.com^
 ||theuitly.com^
 ||theupconsult.com^
-||theurl.to^
 ||theurlshortener.com^
 ||thewee.link^
 ||thewriterstechstop.com^
@@ -7971,7 +7967,6 @@
 ||tikybio.com^
 ||tilt.ltd^
 ||tim.com.vc^
-||timessquarefacts.com^
 ||timewatch.info^
 ||timnao.link^
 ||timxxx.ink^
@@ -8463,7 +8458,6 @@
 ||unclic.info^
 ||underswo.de^
 ||undrarmr.co^
-||unelma.io^
 ||unesa.me^
 ||unesa.xyz^
 ||uni.cf^
@@ -8678,7 +8672,6 @@
 ||urlday.cc^
 ||urlday.com^
 ||urldeclic.com^
-||urldirect21-1.org^
 ||urldn.com^
 ||urle.me^
 ||urlenco.de^
@@ -9081,7 +9074,6 @@
 ||vsl.im^
 ||vstag.app.br^
 ||vt802.us^
-||vtity.com^
 ||vtns.io^
 ||vtred.co^
 ||vttje.top^
@@ -9456,7 +9448,6 @@
 ||xxs.pt^
 ||xxxdwz.cc^
 ||xxxdwz.co^
-||xxxdwz.com^
 ||xxxl.ink^
 ||xy.ar^
 ||xy2.eu^

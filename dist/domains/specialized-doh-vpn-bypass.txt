@@ -2,8 +2,8 @@
 # dns-blocklists — DoH / VPN / Tor / proxy bypass (specialized)
 # Format: Domains
 # Profile: specialized-doh-vpn-bypass
-# Generated: 2026-11-28 02:56 UTC
-# Entries: 16649 domain rules
+# Generated: 2026-11-28 12:01 UTC
+# Entries: 16640 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -2983,6 +2983,7 @@ bytebengkel.com
 byteful.com
 bytelixir.com
 bytzvpn.com
+bzfnngeb.com
 bzndkv.route64.de
 c-dns.com
 c.cicitt.ch
@@ -7194,7 +7195,6 @@ frandcomfort.us
 frangipanirooms.com
 frank-web.dedyn.io
 frankproxy.xyz
-frasfznl.com
 fraylogic.com
 fraymova.ru
 frayoasis.com
@@ -8787,7 +8787,6 @@ interstellar-ad.dynipv6.de
 interstellar-avb.pages.dev
 interstellar-contribs.pages.dev
 interstellar.nana.rinet.ai
-interstellar.nana.swift.cl
 interstellar.sevecom.com
 interstellar.toltec.info
 interstellarisback.smelly.cc
@@ -9063,7 +9062,6 @@ jiujiuspeed1.net
 jiuspeed.net
 jiying.xyz
 jiyuu.dnsitalia.org
-jiyygsat.com
 jj-speed.net
 jjadhfisaida.info.north-kazakhstan.su.cdn.cloudflare.net
 jjcloud.xyz
@@ -10191,7 +10189,6 @@ mak-na.ru
 makomako.easterndns.com
 malanser.ru
 maleyu.org
-malinavpn.com
 mallocapp.com
 mallocprivacy.com
 malusvpn.net
@@ -12499,7 +12496,6 @@ quix-vpn-default-rtdb.firebaseio.com
 quix-vpn-res-bucket.s3.amazonaws.com
 quix-vpn.com
 quix-vpn.firebaseapp.com
-quiz-70.pro
 quiz.field.wildspark.net
 quiz.teach.secold.com
 quiz25.live
@@ -12561,7 +12557,6 @@ ramme.easterndns.com
 rammer.davispetsitter.com
 rammer.ints.f5.si
 rammer.nana.rinet.ai
-rammer.nana.swift.cl
 rammer3-haihu-bynyanko.ydns.eu
 rammerhead-10.swanndvr.net
 rammerhead.8bit.ca
@@ -13752,7 +13747,6 @@ stolitomsonvpn.com
 stop-block.com
 storefront.ink
 storkswift.com
-stormnighter.com
 stormproxies.com
 strassmair.org
 stratus.bugz.fr
@@ -15008,7 +15002,6 @@ veraris.online
 verbix.xyz
 vercel-is-cool.vercel.app
 verdis.space
-verifica.live
 verify.endiseducation.com
 verixis.live
 verlix.xyz
@@ -15687,7 +15680,6 @@ waxyrif.com
 way2proxy.com
 waydnes.ru
 wayen.eu
-wb-letsvpn.com
 wbcadd4mkdq.info.north-kazakhstan.su.cdn.cloudflare.net
 wbzby2a2k9.com
 wcomes.com
@@ -16616,7 +16608,6 @@ zkit.above.gay
 zlhp6jksk5.execute-api.eu-west-3.amazonaws.com
 zlpa.loan
 znselxsz.com
-zo0g.site
 zoihvj9m.com
 zone88.sorrelbay.xyz
 zonevpn.com

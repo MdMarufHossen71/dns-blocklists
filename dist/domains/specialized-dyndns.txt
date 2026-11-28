@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-11-28 02:56 UTC
-# Entries: 1942 domain rules
+# Generated: 2026-11-28 12:01 UTC
+# Entries: 1943 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1417,6 +1417,7 @@ onmypc.org
 onmypc.us
 onthewifi.com
 ooguy.com
+opik.net
 opior.com
 oray.com
 oray.com.cn
