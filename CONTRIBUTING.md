@@ -17,9 +17,30 @@ changes.
 - **Security issues:** follow [SECURITY.md](SECURITY.md), not the public issue
   tracker.
 
+## False-positive triage workflow
+
+1. File the report with the false-positive issue template and keep the blocked
+   domain, the affected output and the impact reproducible.
+2. Triage with labels such as `false-positive`, `needs-review`, `allowlisted`
+   or `rejected`.
+3. For an allowlist decision, edit `config/allowlist.txt` (global) or add a
+   source-scoped exception in `config/source-exceptions.yaml`. Never remove an
+   entry from `dist/` by hand; the next build must pick the change up from the
+   configuration.
+4. Re-run the local checks (`ruff`, `pytest`, `validate`) and open a pull request
+   that changes configuration or sources, not generated files.
+5. Close the loop on the issue and refresh `reports/false-positive-candidates.md`
+   when the candidate data changed.
+
+Notes:
+
+- Blocklists are opt-in. The `family` profile is a deliberate strict selection,
+  and allowlisting stays inside that opt-in surface.
+- Adult sources are opt-in only and are never mixed into other profiles.
+
 ## Development setup
 
-Requires Python 3.10+; CI uses 3.12.
+Requires Python 3.10+; CI uses 3.10, 3.12 and 3.13.
 
 ```bash
 python -m venv .venv
