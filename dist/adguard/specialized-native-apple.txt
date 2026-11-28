@@ -2,9 +2,9 @@
 ! dns-blocklists — Apple native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-apple
-! Generated: 2026-11-27 02:57 UTC
-! Entries: 105 domain rules
-! Exceptions emitted: 6
+! Generated: 2026-11-28 02:56 UTC
+! Entries: 99 domain rules
+! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -38,7 +38,6 @@
 ||applemediaservices.com^
 ||beacon.shazam.com^
 ||books-analytics-events.apple.com^
-||books-analytics-events.news.apple-dns.net^
 ||cdn-xp-ingest-ab.v.aaplimg.com^
 ||cdn-xp-ingest.edge.apple^
 ||cstat-origin.apple.com^
@@ -56,7 +55,6 @@
 ||experiments.apple.com.edgekey.net^
 ||fbs.smoot.apple.com^
 ||feedbackws.fe.apple-dns.cn^
-||feedbackws.fe.apple-dns.net^
 ||feedbackws.fe2.apple-dns.net^
 ||feedbackws.icloud.com^
 ||feedbackws.icloud.com.cn^
@@ -91,7 +89,6 @@
 ||news-notification-events.apple.com^
 ||news-sports-events.apple.com^
 ||notes-analytics-events.apple.com^
-||notes-analytics-events.news.apple-dns.net^
 ||odin-signals.apple.com^
 ||partiality.itunes-apple.com.akadns.net^
 ||partiality.itunes.apple.com^
@@ -106,7 +103,6 @@
 ||prod-event-relay-sports-api.v.aaplimg.com^
 ||prod-event-relay-stocks-api.v.aaplimg.com^
 ||prod-event-relay-weather-api.v.aaplimg.com^
-||prod-event-relay-web-api.v.aaplimg.com^
 ||prod-iwork-events.v.aaplimg.com^
 ||prod-news-notification-events.v.aaplimg.com^
 ||proxy-skadnetwork.apple.com^
@@ -124,18 +120,52 @@
 ||securemvt.v.aaplimg.com^
 ||smoot-feedback.v.aaplimg.com^
 ||stocks-analytics-events.apple.com^
-||stocks-analytics-events.news.apple-dns.net^
 ||supportmetrics.apple.com^
 ||supportmetrics.v.aaplimg.com^
 ||weather-analytics-events.apple.com^
-||weather-analytics-events.news.apple-dns.net^
 ||xp-cdn.apple.com^
 ||xp.apple.com^
 ||xp.apple.com.edgekey.net^
 ||xp.v.aaplimg.com^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

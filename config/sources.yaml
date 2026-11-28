@@ -974,6 +974,30 @@ sources:
     max_staleness_days: 7
     notes: Breaks link shorteners by design; opt-in only.
 
+  - id: hagezi_nosafesearch
+    name: HaGeZi SafeSearch Not Supported
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nosafesearch.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's SafeSearch Not Supported, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: medium
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [family-safety]
+    critical: false
+    min_entries: 50
+    max_staleness_days: 14
+    notes: >-
+      Blocks search engines that do not enforce SafeSearch. Used by Family to
+      reduce accidental exposure through alternative search frontends.
+
   - id: nocoin
     name: NoCoin
     url: https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
@@ -1273,6 +1297,56 @@ sources:
     max_staleness_days: 14
     notes: Can break iCloud, App Store or device features.
 
+  - id: hagezi_nsfw
+    name: HaGeZi NSFW
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nsfw.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's NSFW blocklist, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [adult-nsfw]
+    critical: false
+    min_entries: 10000
+    max_staleness_days: 7
+    notes: >-
+      Primary adult/NSFW source. Used only by the opt-in Family profile and the
+      adult-nsfw specialised output; never included in Balanced, Pro, Ultimate,
+      Security or Everything. Adult-anime domains are reviewed before release.
+
+  - id: steven_black_porn
+    name: StevenBlack Porn Extension
+    url: https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts
+    homepage: https://github.com/StevenBlack/hosts
+    license: MIT
+    license_url: https://github.com/StevenBlack/hosts/blob/master/license.txt
+    copyright: Steven Black and contributors
+    attribution: StevenBlack/hosts porn extension, © Steven Black and contributors
+    format: hosts
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [adult-nsfw]
+    critical: false
+    min_entries: 10000
+    max_staleness_days: 14
+    notes: >-
+      Secondary adult source. The hosts file is a merged collection of
+      MIT-licensed upstream data; it adds adult-anime domains missing from
+      HaGeZi NSFW. Used only by Family and adult-nsfw.
+
   - id: hagezi_gambling
     name: HaGeZi Gambling
     url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt
@@ -1290,10 +1364,36 @@ sources:
     redistribution: allowed
     update_frequency: daily
     specialized: [gambling]
+    exclusive_group: hagezi_gambling_tiers
+    group_rank: 2
     critical: false
     min_entries: 5000
     max_staleness_days: 14
     notes: Very large; strictly opt-in.
+
+  - id: hagezi_gambling_mini
+    name: HaGeZi Gambling mini
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.mini.txt
+    homepage: https://github.com/hagezi/dns-blocklists
+    license: GPL-3.0-only
+    license_url: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+    copyright: HaGeZi and contributors
+    attribution: HaGeZi's Gambling mini, © HaGeZi
+    format: adblock
+    category: specialized
+    region: global
+    risk: high
+    enabled: true
+    role: blocklist
+    redistribution: allowed
+    update_frequency: daily
+    specialized: [gambling]
+    exclusive_group: hagezi_gambling_tiers
+    group_rank: 1
+    critical: false
+    min_entries: 5000
+    max_staleness_days: 7
+    notes: Smaller gambling tier used by the Family profile; the full list remains the gambling output.
 
   - id: hagezi_native_huawei
     name: HaGeZi Huawei Native Tracker

@@ -2,10 +2,10 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-11-27 02:57 UTC
+! Generated: 2026-11-28 02:56 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 445
-! Exceptions emitted: 6
+! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -39,7 +39,7 @@
 ||*.autos^
 ||*.baby^
 ||*.band^$denyallow=flying-circus.band
-||*.bar^$denyallow=bestell.bar|bolero.bar|brexx.bar|einhorn.bar|ethics.bar|fap.bar|hai.bar|herz.bar|mavie.bar|metro.bar|reit.bar|voi.bar
+||*.bar^$denyallow=bestell.bar|bolero.bar|brexx.bar|einhorn.bar|ethics.bar|fap.bar|hai.bar|herz.bar|mavie.bar|metro.bar|reit.bar|strem.bar|voi.bar
 ||*.beauty^
 ||*.beer^$denyallow=amphi.beer
 ||*.best^$denyallow=catboy.best|epg.best|xhamster.best
@@ -76,7 +76,7 @@
 ||*.church^$denyallow=host.church|life.church|online.church
 ||*.city^$denyallow=bypass.city|ops.city|sem.city|technical.city
 ||*.claims^
-||*.click^$denyallow=am-videos.click|buybox.click|fibra.click|popcat.click|popdog.click|porsche.click|qr-code.click|ravelin.click|wmg.click
+||*.click^$denyallow=buybox.click|fibra.click|popcat.click|popdog.click|porsche.click|qr-code.click|ravelin.click|wmg.click
 ||*.clothing^
 ||*.club^$denyallow=1kb.club|1mb.club|250kb.club|512kb.club|acstuff.club|assettocorsa.club|baby-beamup.club|chinaq.club|ctrl-c.club|debian.club|digipres.club|hack.club|hd-olimpo.club|hopium.club|j-novel.club|mbcherohub.club|no-js.club|nocss.club|readme.club|rwinfo.club|skin.club|thelemmy.club|tilde.club|tmdb.club|xhtml.club
 ||*.cm^$denyallow=google.cm|prop.cm
@@ -263,7 +263,7 @@
 ||*.shop^$denyallow=11ts.shop|30grad.shop|4id.shop|aloedent.shop|appchance.shop|axisms.shop|brothersinarms.shop|buergerspital.shop|chessvibes.shop|cineorder.shop|der-marmeladenladen.shop|derweinladen.shop|domainname.shop|domene.shop|durst.shop|elbsand.shop|epicdesk.shop|eventix.shop|freshtorge.shop|frontiers.shop|funk-dichtungstechnik.shop|geekchic.shop|gourmet-kochmanufaktur.shop|grnk.shop|grog.shop|gurkistan.shop|henssler.shop|kalypso.shop|layers.shop|lwp24.shop|majblomman.shop|munu.shop|music-merchant.shop|myshopline.shop|narpy.shop|nautilusforge.shop|neue.shop|neurosama.shop|nocut.shop|nordland.shop|owl-dampfer.shop|oxiline.shop|papaplatte.shop|prohibited.shop|raikowski.shop|redbrain.shop|scayle.shop|schneckenpost.shop|schweden.shop|scorpions.shop|sentry.shop|seyffer.shop|sparepartservice.shop|swedish-supplements.shop|terminal.shop|thechurch.shop|urlbluemedia.shop|vector3d.shop|waldhaus.shop|weinbibliothek.shop|weinwunder.shop|wielrenner.shop|winefactory.shop|xn--dnemark-5wa.shop|zonwering.shop
 ||*.shopping^
 ||*.show^$denyallow=camz.show|j.show
-||*.site^$denyallow=7mb.site|additive-apps.site|aftermath.site|anonimayzer.site|bio.site|canva.site|chatgpt.site|claude.site|edgeone.site|fbsmarthome.site|gov-img.site|heimdall.site|heyflow.site|i5i.site|kaylees.site|langshuai.site|leafbrowser.site|miteru.site|notion.site|omar-thing.site|onrocket.site|platformsh.site|privacy-test-pages.site|reddit-doesnt-like-this.site|saily.site|shopapps.site|silvatica.site|srht.site|toast.site|tst.site|wishonly.site|wolow.site|wpdns.site
+||*.site^$denyallow=7mb.site|additive-apps.site|aftermath.site|anonimayzer.site|bio.site|canva.site|chatgpt.site|claude.site|deco.site|edgeone.site|fbsmarthome.site|gov-img.site|heimdall.site|heyflow.site|i5i.site|kaylees.site|langshuai.site|leafbrowser.site|miteru.site|notion.site|omar-thing.site|onrocket.site|platformsh.site|privacy-test-pages.site|reddit-doesnt-like-this.site|saily.site|shopapps.site|silvatica.site|srht.site|toast.site|tst.site|wishonly.site|wolow.site|wpdns.site
 ||*.skin^
 ||*.solar^$denyallow=forecast.solar|optimizer.solar
 ||*.soy^
@@ -288,7 +288,7 @@
 ||*.tk^$denyallow=air.tk|bstweaker.tk|budterence.tk|c-r-t.tk|google.tk|goshujin.tk|kabi.tk|sironi.tk|tokelau-info.tk|zete.tk
 ||*.today^$denyallow=addtocart.today|applefans.today|archive.today|currencyrate.today|eventz.today|futurology.today|lemmy.today|oceanhero.today|oldweb.today|som.today|type.today
 ||*.tokyo^
-||*.top^$denyallow=ambr.top|caitlin.top|chillx.top|cldev.top|corriente.top|cpolar.top|dinsden.top|edgeless.top|magefan.top|mastodon.top|mianbeian.top|moonlightweb.top|nfmirrorcdn.top|noru.top|passt.top|pegelinux.top|polar.top|qwertycxz.top|reminder.top|saltwood.top|shucks.top|strims.top|suiten.top|thedesk.top|vsdb.top
+||*.top^$denyallow=ambr.top|caitlin.top|chillx.top|cldev.top|corriente.top|cpolar.top|dinsden.top|edgeless.top|magefan.top|mastodon.top|mianbeian.top|moonlightweb.top|nfmirrorcdn.top|noru.top|passt.top|pegelinux.top|polar.top|qwertycxz.top|reminder.top|saltwood.top|shucks.top|suiten.top|thedesk.top|vsdb.top
 ||*.town^$denyallow=gather.town|lofi.town|tilde.town
 ||*.trade^$denyallow=composer.trade|dx.trade|kite.trade
 ||*.trading^
@@ -474,9 +474,45 @@
 ||*.you^
 ||*.za.com^
 ||*.zip^$denyallow=cheatsheets.zip|community.zip|financialstatement.zip|lemmy.zip|makea.zip|transfer.zip|uploaded-files.zip|voron.zip
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

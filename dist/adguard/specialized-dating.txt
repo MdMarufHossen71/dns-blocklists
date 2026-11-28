@@ -2,9 +2,9 @@
 ! dns-blocklists — Dating (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dating
-! Generated: 2026-11-27 02:57 UTC
+! Generated: 2026-11-28 02:56 UTC
 ! Entries: 1439 domain rules
-! Exceptions emitted: 6
+! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -1467,9 +1467,45 @@
 ||zonabisexual.es^
 ||zone.bz^
 ||zoosk.com^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

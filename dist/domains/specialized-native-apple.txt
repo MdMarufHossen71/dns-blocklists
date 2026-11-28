@@ -2,15 +2,15 @@
 # dns-blocklists — Apple native trackers (specialized)
 # Format: Domains
 # Profile: specialized-native-apple
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 105 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 99 domain rules
+# Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Apple device and service telemetry.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - HaGeZi's Apple Native Tracker, © HaGeZi | License: GPL-3.0-only | https://github.com/hagezi/dns-blocklists
@@ -39,7 +39,6 @@ app-events.infoapps.apple.com
 applemediaservices.com
 beacon.shazam.com
 books-analytics-events.apple.com
-books-analytics-events.news.apple-dns.net
 cdn-xp-ingest-ab.v.aaplimg.com
 cdn-xp-ingest.edge.apple
 cstat-origin.apple.com
@@ -57,7 +56,6 @@ experiments.apple.com
 experiments.apple.com.edgekey.net
 fbs.smoot.apple.com
 feedbackws.fe.apple-dns.cn
-feedbackws.fe.apple-dns.net
 feedbackws.fe2.apple-dns.net
 feedbackws.icloud.com
 feedbackws.icloud.com.cn
@@ -92,7 +90,6 @@ news-events.apple.com
 news-notification-events.apple.com
 news-sports-events.apple.com
 notes-analytics-events.apple.com
-notes-analytics-events.news.apple-dns.net
 odin-signals.apple.com
 partiality.itunes-apple.com.akadns.net
 partiality.itunes.apple.com
@@ -107,7 +104,6 @@ prod-event-relay-notes-api.v.aaplimg.com
 prod-event-relay-sports-api.v.aaplimg.com
 prod-event-relay-stocks-api.v.aaplimg.com
 prod-event-relay-weather-api.v.aaplimg.com
-prod-event-relay-web-api.v.aaplimg.com
 prod-iwork-events.v.aaplimg.com
 prod-news-notification-events.v.aaplimg.com
 proxy-skadnetwork.apple.com
@@ -125,11 +121,9 @@ securemvt.apple.com
 securemvt.v.aaplimg.com
 smoot-feedback.v.aaplimg.com
 stocks-analytics-events.apple.com
-stocks-analytics-events.news.apple-dns.net
 supportmetrics.apple.com
 supportmetrics.v.aaplimg.com
 weather-analytics-events.apple.com
-weather-analytics-events.news.apple-dns.net
 xp-cdn.apple.com
 xp.apple.com
 xp.apple.com.edgekey.net

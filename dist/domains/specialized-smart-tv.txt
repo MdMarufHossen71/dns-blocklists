@@ -2,15 +2,15 @@
 # dns-blocklists — Smart TV (specialized)
 # Format: Domains
 # Profile: specialized-smart-tv
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 140 domain rules
-# Exceptions applied: 15
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 137 domain rules
+# Exceptions applied: 51
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Smart-TV telemetry and interface advertising.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 15 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 51 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - Perflyst and Dandelion Sprout's Smart TV Blocklist | License: MIT | https://github.com/Perflyst/PiHoleBlocklist
@@ -55,7 +55,6 @@ api-launcher-em.hismarttv.com
 api-launcher-na.hismarttv.com
 api-mf1.meta.ndmdhs.com
 api.cid.samba.tv
-api.distribution.hulu.com
 auth-em.hismarttv.com
 auth-launcher-em.hismarttv.com
 auth-launcher-na.hismarttv.com
@@ -74,7 +73,6 @@ control-zoo-dai-default.tvinteractive.tv
 control.tvinteractive.tv
 control2.tvinteractive.tv
 coordinator-production-28516768.us-east-1.elb.amazonaws.com
-customerevents.netflix.com
 d179kwmlpc4o47.cloudfront.net
 d1jwpcr0q4pcq0.cloudfront.net
 d2tnx644ijgq6i.cloudfront.net
@@ -103,7 +101,6 @@ hbbtvapp.sonnenklar.tv
 i-stream.pl
 ibis.lgappstv.com
 ibs.lgappstv.com
-ichnaea.netflix.com
 legacyportal.nettvservices.com
 lgad.cjpowercast.com.edgesuite.net
 lgsmartad.com

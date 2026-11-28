@@ -2,15 +2,15 @@
 # dns-blocklists — Samsung native trackers (specialized)
 # Format: Domains
 # Profile: specialized-native-samsung
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 201 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 200 domain rules
+# Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Samsung device telemetry.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - HaGeZi's Samsung Native Tracker, © HaGeZi | License: GPL-3.0-only | https://github.com/hagezi/dns-blocklists
@@ -124,7 +124,6 @@ samsung.demdex.net
 samsung.ecorebates.com
 samsung.telemetry.eyeo.com
 samsungacr.com
-samsungadhub.com
 samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net

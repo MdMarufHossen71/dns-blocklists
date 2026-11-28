@@ -2,9 +2,9 @@
 ! dns-blocklists — Vivo native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-vivo
-! Generated: 2026-11-27 02:57 UTC
-! Entries: 302 domain rules
-! Exceptions emitted: 6
+! Generated: 2026-11-28 02:56 UTC
+! Entries: 304 domain rules
+! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -132,6 +132,7 @@
 ||eu-domaincfg.vivoglobal.com^
 ||eu-errup.vivoglobal.com^
 ||eu-monitor-stsdk.vivoglobal.com^
+||eu-nrt-stsdk.vivoglobal.com^
 ||eu-onrt-stsdk.vivoglobal.com^
 ||eu-ort-stsdk.vivoglobal.com^
 ||eu-p.vivoglobal.com^
@@ -269,6 +270,7 @@
 ||ru-pnrt-stsdk.vivoglobal.com^
 ||ru-prt-stsdk.vivoglobal.com^
 ||ru-romsp-unifyconfig.vivoglobal.com^
+||ru-rt-stsdk.vivoglobal.com^
 ||ru-st-exappupgrade.vivoglobal.com^
 ||ru-st-sl.vivoglobal.com^
 ||ru-stsdk.vivoglobal.com^
@@ -330,9 +332,45 @@
 ||zasc-vcode-api.vivoglobal.com^
 ||zasc-vcode-od.vivoglobal.com^
 ||zasc-vcode-or.vivoglobal.com^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

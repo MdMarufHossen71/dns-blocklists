@@ -2,9 +2,9 @@
 ! dns-blocklists — Other regions (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-other-regions
-! Generated: 2026-11-27 02:57 UTC
+! Generated: 2026-11-28 02:56 UTC
 ! Entries: 2075 domain rules
-! Exceptions emitted: 26
+! Exceptions emitted: 62
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -2114,23 +2114,59 @@
 @@||ad.mallingeiendommer.no^
 @@||admin-mcas.ms^
 @@||ads.mst.dk^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
 @@||annonser.gess.no^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||cas.ms^
 @@||chart.dk^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
 @@||dnb.no.edgekey.net^
+@@||e926.net^
 @@||elkjop.no.edgekey.net^
 @@||haslundalsted.dk^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
 @@||isdownorblocked.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||mettelindberg.dk^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
 @@||nhn.dk^
 @@||norwegian.com.cdn.cloudflare.net^
+@@||sakugabooru.com^
+@@||shonenjump.com^
 @@||skatteetaten.no.cdn.cloudflare.net^
 @@||sumo.cdn.tv2.no^
 @@||vg.no.cdn.cloudflare.net^
 @@||vinkelvej12.dk^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

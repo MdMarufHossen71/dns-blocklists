@@ -22,3 +22,44 @@ detectportal.firefox.com
 connectivity-check.ubuntu.com
 msftconnecttest.com
 www.msftconnecttest.com
+
+# Mainstream anime services and safe anime reference sites. These are not
+# adult content and must remain reachable in the Family profile. Reviewed
+# 2026-11-27 against the adult-source audit; do not add piracy or mixed-content
+# sites here.
+crunchyroll.com
+hidive.com
+anilist.co
+myanimelist.net
+anime-planet.com
+kitsu.app
+kitsu.io
+mangadex.org
+mangaplus.shueisha.co.jp
+viz.com
+yenpress.com
+kodansha.us
+shonenjump.com
+vrv.co
+wakanim.tv
+laftel.net
+bilibili.tv
+iq.com
+wetv.vip
+animationdigitalnetwork.com
+netflix.com
+hulu.com
+disneyplus.com
+sakugabooru.com
+e926.net
+anime-pictures.net
+animeschedule.net
+animemotivation.com
+infoanime.com.br
+anime-sharing.com
+animeaddicts.hu
+animecafe.host
+animesher.com
+animejpg.com
+animegenius.live3d.io
+anime-time.com

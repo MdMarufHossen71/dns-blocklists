@@ -92,7 +92,7 @@ def validate_config(config: Config) -> list[Issue]:
                     "allowlist-in-profile",
                     f"{profile.id} selects {source_id} as a main source",
                 )
-            if source.category == "specialized" or source.specialized:
+            if (source.category == "specialized" or source.specialized) and not profile.allow_specialized:
                 _issue(
                     issues,
                     "error",
@@ -140,12 +140,14 @@ def validate_config(config: Config) -> list[Issue]:
                 f"{source.id} is enabled but not included in any output",
             )
     for spec in specs:
+        spec_profile = profiles.profiles.get(spec.id) if spec.kind == "profile" else None
         for source_id in spec.source_ids:
             source = registry.get(source_id)
             if (
                 spec.kind == "profile"
                 and (source.category == "specialized" or source.specialized)
                 and source.role != "allowlist"
+                and not (spec_profile and spec_profile.allow_specialized)
             ):
                 _issue(
                     issues,

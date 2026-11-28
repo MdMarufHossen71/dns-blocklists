@@ -2,15 +2,15 @@
 # dns-blocklists — Xiaomi native trackers (specialized)
 # Format: Domains
 # Profile: specialized-native-xiaomi
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 411 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 412 domain rules
+# Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Xiaomi/MIUI telemetry.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - HaGeZi's Xiaomi Native Tracker, © HaGeZi | License: GPL-3.0-only | https://github.com/hagezi/dns-blocklists
@@ -50,6 +50,7 @@ ad.miui.com
 ad.quickapp.hybrid.xiaomi.com
 ad.rus.xiaomi.com
 ad.xiaomi.com
+ad.xiaomi.com.mgslb.com
 ads.mi.com
 adv.l7.34.sec.miui.com
 adv.sec.intl.miui.com

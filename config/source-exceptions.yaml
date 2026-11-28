@@ -12,10 +12,50 @@
 #
 # Every entry should have a comment explaining why it exists.
 
-sources: {}
+sources:
+  # Adult sources contain a small number of general-anime sites that are not
+  # adult content. Remove only the reviewed, clearly non-adult names so Family
+  # does not become a general anime blocker. Adult-anime domains such as
+  # hanime.tv, nhentai.net and rule34.xxx are intentionally NOT listed here.
+  hagezi_nsfw:
+    allow:
+      - anime-time.com
+      - animecafe.host
+      - animesher.com
+      - anime-sharing.com
+      - anime-pictures.net
+      - animeschedule.net
+      - infoanime.com.br
+      - sakugabooru.com
+      - e926.net
+      - anime1.me
+      - animebox.es
+      - animeyt.es
+      - hianime1.cfd
+      - animejpg.com
+      - animetime.pw
+      - anime.girigirilove.com
+      - anime-tube.pw
+      - hostinganime.com
 
-# Example:
-# sources:
-#   hagezi_pro:
-#     allow:
-#       - false-positive.example   # issue #123, reviewed 2026-11-26
+  steven_black_porn:
+    allow:
+      - animemotivation.com
+      - animeaddicts.hu
+      - goldenanime.fr
+      - bondanime.com
+      - members.bondanime.com
+      - www.bondanime.com
+      - vuianime.tv
+      - animegenius.live3d.io
+      - anime-tube.pw
+      - www.anime-tube.pw
+      - animefox.org
+      - animestream.info
+      - bestanime3.xyz
+      - bestanimegifs.com
+      - e926.net
+      - galleries.titanime.com
+      - kissanime.com.es
+      - hostinganime.com
+      - janime.top

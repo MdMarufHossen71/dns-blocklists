@@ -267,6 +267,7 @@ class Profile:
     min_entries: int
     sources: tuple[str, ...]
     mode: str = "curated"
+    allow_specialized: bool = False
 
     @classmethod
     def from_mapping(cls, profile_id: str, raw: dict[str, Any]) -> Profile:
@@ -276,6 +277,14 @@ class Profile:
         risk = str(raw.get("risk", "medium")).lower()
         if risk not in RISKS:
             raise ConfigError(f"Profile {profile_id}: invalid risk {risk!r}")
+        allow_specialized = bool(raw.get("allow_specialized", False))
+        if allow_specialized:
+            if bool(raw.get("recommended", False)):
+                raise ConfigError(f"Profile {profile_id}: allow_specialized profiles cannot be recommended")
+            if str(raw.get("mode", "curated")) != "curated":
+                raise ConfigError(f"Profile {profile_id}: allow_specialized requires mode: curated")
+            if risk != "high":
+                raise ConfigError(f"Profile {profile_id}: allow_specialized profiles must use risk: high")
         return cls(
             id=profile_id,
             label=str(raw.get("label", profile_id.title())),
@@ -286,6 +295,7 @@ class Profile:
             min_entries=int(raw.get("min_entries", 0)),
             sources=tuple(str(item) for item in sources),
             mode=str(raw.get("mode", "curated")),
+            allow_specialized=allow_specialized,
         )
 
 

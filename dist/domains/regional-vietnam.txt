@@ -2,15 +2,15 @@
 # dns-blocklists — Vietnam (regional)
 # Format: Domains
 # Profile: regional-vietnam
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 19327 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 19320 domain rules
+# Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Vietnamese regional advertising domains.
 # Note: Regional list; opt-in only. It is not part of the curated global profiles.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - ABPVN, © ABPVN contributors | License: GPL-3.0-only | https://abpvn.com/
@@ -1250,7 +1250,6 @@ ads-trk.vidible.tv
 ads-ttp2.tiktokw.eu
 ads-twitter.com
 ads-us.adtarget.me
-ads-v-darwin.hulu.com
 ads.152media.com
 ads.1thegioi.vn
 ads.2mdnsys.com
@@ -1441,7 +1440,6 @@ ads.home.vn
 ads.homedy.net
 ads.horsehero.com
 ads.hosting.vcmedia.vn
-ads.hulu.com
 ads.ibest.com.br
 ads.ibryte.com
 ads.icq.com
@@ -9014,7 +9012,6 @@ ib.adnxs-simple.com
 ib.adnxs.com
 ib.anycast.adnxs.com
 ib.mookie1.com
-ibd-as-api.iq.com
 ibeat.indiatimes.com
 ibillboard.com
 ibv.lijit.com
@@ -10518,7 +10515,6 @@ logs.hotstar.com
 logs.insight.rapid7.com
 logs.ironsrc.mobi
 logs.mosevura.com
-logs.netflix.com
 logs.roku.com
 logs.sanchoikns.vn
 logs.spilgames.com
@@ -11043,7 +11039,6 @@ metanetwork.com
 metanetwork.net
 metaresolver.com
 metatrckpixel.com
-metcon.hulu.com
 meter-svc.nytimes.com
 methodcash.com
 metok.sys.miui.com
@@ -16173,7 +16168,6 @@ t.zqtk.net
 t0.c.appier.net
 t13.io
 t2.d.adup-tech.com
-t2.hulu.com
 t2zc6vo8zj2ch6sh6kvu5vq8cjz4iv8v2aj1ckjy8zktaj8vm6visk6als8l.me
 t3.chartboost.com
 t7cp4fldl.com
@@ -17823,7 +17817,6 @@ volceapplog.com
 voodoo-ads.io
 voodoo-analytics.io
 voredi.com
-vortex.hulu.com
 voupsauk.com
 vp.cdn.mediawayss.com
 vp.cdnstoremedia.com

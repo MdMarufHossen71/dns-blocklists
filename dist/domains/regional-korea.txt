@@ -2,15 +2,15 @@
 # dns-blocklists — Korea (regional)
 # Format: Domains
 # Profile: regional-korea
-# Generated: 2026-11-27 02:57 UTC
+# Generated: 2026-11-28 02:56 UTC
 # Entries: 941 domain rules
-# Exceptions applied: 7
+# Exceptions applied: 43
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Korean regional advertising and tracking domains.
 # Note: Regional list; opt-in only. It is not part of the curated global profiles.
-# Note: 7 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 43 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - filterslists-KO, © FilteringDev and contributors | License: GPL-3.0-only | https://github.com/FilteringDev/filterslists-KO

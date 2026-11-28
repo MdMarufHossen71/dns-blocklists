@@ -2,9 +2,9 @@
 ! dns-blocklists — Smart TV (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-smart-tv
-! Generated: 2026-11-27 02:57 UTC
-! Entries: 142 domain rules
-! Exceptions emitted: 15
+! Generated: 2026-11-28 02:56 UTC
+! Entries: 139 domain rules
+! Exceptions emitted: 51
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -54,7 +54,6 @@
 ||api-launcher-na.hismarttv.com^
 ||api-mf1.meta.ndmdhs.com^
 ||api.cid.samba.tv^
-||api.distribution.hulu.com^
 ||auth-em.hismarttv.com^
 ||auth-launcher-em.hismarttv.com^
 ||auth-launcher-na.hismarttv.com^
@@ -73,7 +72,6 @@
 ||control.tvinteractive.tv^
 ||control2.tvinteractive.tv^
 ||coordinator-production-28516768.us-east-1.elb.amazonaws.com^
-||customerevents.netflix.com^
 ||d179kwmlpc4o47.cloudfront.net^
 ||d1jwpcr0q4pcq0.cloudfront.net^
 ||d2tnx644ijgq6i.cloudfront.net^
@@ -102,7 +100,6 @@
 ||i-stream.pl^
 ||ibis.lgappstv.com^
 ||ibs.lgappstv.com^
-||ichnaea.netflix.com^
 ||legacyportal.nettvservices.com^
 ||lgad.cjpowercast.com.edgesuite.net^
 ||lgsmartad.com^
@@ -170,18 +167,54 @@
 ||vindicosuite.com^
 ||www.samsungotn.net^
 ||yumenetworks.com^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
 @@||hbbtv.kika.de^
 @@||hbbtv.prosieben.de^
 @@||hbbtv.redbutton.de^
 @@||hbbtv.zdf.de^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
 @@||infolink.pavv.co.kr^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||mhc-ajax-eu-s2.myhomescreen.tv^
 @@||mhc-ajax-eu.myhomescreen.tv^
 @@||mhc-xpana-eu-s2.myhomescreen.tv^
 @@||mhc-xpana-eu.myhomescreen.tv^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

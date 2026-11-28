@@ -2,15 +2,15 @@
 # dns-blocklists — Dating (specialized)
 # Format: Domains
 # Profile: specialized-dating
-# Generated: 2026-11-27 02:57 UTC
+# Generated: 2026-11-28 02:56 UTC
 # Entries: 1439 domain rules
-# Exceptions applied: 6
+# Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Dating sites.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - ShadowWhisperer's Dating List | License: Unlicense | https://github.com/ShadowWhisperer/BlockLists

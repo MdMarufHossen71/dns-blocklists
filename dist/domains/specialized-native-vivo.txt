@@ -2,15 +2,15 @@
 # dns-blocklists — Vivo native trackers (specialized)
 # Format: Domains
 # Profile: specialized-native-vivo
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 302 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 304 domain rules
+# Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Vivo device telemetry.
 # Note: Specialized list; opt-in only. It is not part of any main profile.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - HaGeZi's Vivo Native Tracker, © HaGeZi | License: GPL-3.0-only | https://github.com/hagezi/dns-blocklists
@@ -133,6 +133,7 @@ eu-cota.vivoglobal.com
 eu-domaincfg.vivoglobal.com
 eu-errup.vivoglobal.com
 eu-monitor-stsdk.vivoglobal.com
+eu-nrt-stsdk.vivoglobal.com
 eu-onrt-stsdk.vivoglobal.com
 eu-ort-stsdk.vivoglobal.com
 eu-p.vivoglobal.com
@@ -270,6 +271,7 @@ ru-p.vivoglobal.com
 ru-pnrt-stsdk.vivoglobal.com
 ru-prt-stsdk.vivoglobal.com
 ru-romsp-unifyconfig.vivoglobal.com
+ru-rt-stsdk.vivoglobal.com
 ru-st-exappupgrade.vivoglobal.com
 ru-st-sl.vivoglobal.com
 ru-stsdk.vivoglobal.com

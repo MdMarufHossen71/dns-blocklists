@@ -12,7 +12,50 @@
       "flat_exception_cascades": 0
     },
     "everything": {
-      "project_allow_conflicts": [],
+      "project_allow_conflicts": [
+        {
+          "allowed": "animegenius.live3d.io",
+          "kind": "project_allow",
+          "conflicting_block": "live3d.io",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": []
+        },
+        {
+          "allowed": "animeschedule.net",
+          "kind": "project_allow",
+          "conflicting_block": "animeschedule.net",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "animeschedule.net"
+          ]
+        },
+        {
+          "allowed": "kitsu.app",
+          "kind": "project_allow",
+          "conflicting_block": "kitsu.app",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "kitsu.app"
+          ]
+        },
+        {
+          "allowed": "yenpress.com",
+          "kind": "project_allow",
+          "conflicting_block": "yenpress.com",
+          "blocking_sources": [
+            "onehosts_xtra"
+          ],
+          "allows_covering_block": [
+            "yenpress.com"
+          ]
+        }
+      ],
       "source_allow_conflicts": [
         {
           "allowed": "5d404.v.fwmrm.net",
@@ -33,6 +76,17 @@
           ],
           "allows_covering_block": [
             "ad.10010.com"
+          ]
+        },
+        {
+          "allowed": "ad.cityu.edu.hk",
+          "kind": "source_allow",
+          "conflicting_block": "ad.cityu.edu.hk",
+          "blocking_sources": [
+            "hagezi_ultimate"
+          ],
+          "allows_covering_block": [
+            "ad.cityu.edu.hk"
           ]
         },
         {
@@ -338,11 +392,20 @@
           ]
         }
       ],
-      "project_allow_count": 0,
-      "source_allow_count": 27,
+      "project_allow_count": 4,
+      "source_allow_count": 28,
       "denylist_added": 0,
       "denylist_removed_allows": 0,
-      "flat_exception_cascades": 17
+      "flat_exception_cascades": 18
+    },
+    "family": {
+      "project_allow_conflicts": [],
+      "source_allow_conflicts": [],
+      "project_allow_count": 0,
+      "source_allow_count": 0,
+      "denylist_added": 0,
+      "denylist_removed_allows": 0,
+      "flat_exception_cascades": 0
     },
     "lite": {
       "project_allow_conflicts": [],
@@ -382,17 +445,107 @@
     }
   },
   "project_allowlist": [
+    "anilist.co",
+    "animationdigitalnetwork.com",
+    "anime-pictures.net",
+    "anime-planet.com",
+    "anime-sharing.com",
+    "anime-time.com",
+    "animeaddicts.hu",
+    "animecafe.host",
+    "animegenius.live3d.io",
+    "animejpg.com",
+    "animemotivation.com",
+    "animeschedule.net",
+    "animesher.com",
+    "bilibili.tv",
     "captive.apple.com",
     "connectivity-check.ubuntu.com",
     "connectivitycheck.gstatic.com",
+    "crunchyroll.com",
     "detectportal.firefox.com",
+    "disneyplus.com",
+    "e926.net",
+    "hidive.com",
+    "hulu.com",
+    "infoanime.com.br",
+    "iq.com",
+    "kitsu.app",
+    "kitsu.io",
+    "kodansha.us",
+    "laftel.net",
+    "mangadex.org",
+    "mangaplus.shueisha.co.jp",
     "msftconnecttest.com",
-    "www.msftconnecttest.com"
+    "myanimelist.net",
+    "netflix.com",
+    "sakugabooru.com",
+    "shonenjump.com",
+    "viz.com",
+    "vrv.co",
+    "wakanim.tv",
+    "wetv.vip",
+    "www.msftconnecttest.com",
+    "yenpress.com"
   ],
   "project_denylist": [],
   "source_exception_files": {
-    "allow": {},
-    "deny": {}
+    "allow": {
+      "hagezi_nsfw": [
+        "anime-pictures.net",
+        "anime-sharing.com",
+        "anime-time.com",
+        "anime-tube.pw",
+        "anime.girigirilove.com",
+        "anime1.me",
+        "animebox.es",
+        "animecafe.host",
+        "animejpg.com",
+        "animeschedule.net",
+        "animesher.com",
+        "animetime.pw",
+        "animeyt.es",
+        "e926.net",
+        "hianime1.cfd",
+        "hostinganime.com",
+        "infoanime.com.br",
+        "sakugabooru.com"
+      ],
+      "steven_black_porn": [
+        "anime-tube.pw",
+        "animeaddicts.hu",
+        "animefox.org",
+        "animegenius.live3d.io",
+        "animemotivation.com",
+        "animestream.info",
+        "bestanime3.xyz",
+        "bestanimegifs.com",
+        "bondanime.com",
+        "e926.net",
+        "galleries.titanime.com",
+        "goldenanime.fr",
+        "hostinganime.com",
+        "janime.top",
+        "kissanime.com.es",
+        "members.bondanime.com",
+        "vuianime.tv",
+        "www.anime-tube.pw",
+        "www.bondanime.com"
+      ]
+    },
+    "deny": {
+      "hagezi_nsfw": [],
+      "steven_black_porn": []
+    }
   },
-  "source_exception_removals": {}
+  "source_exception_removals": {
+    "hagezi_nsfw": {
+      "removed": 18,
+      "added": 0
+    },
+    "steven_black_porn": {
+      "removed": 19,
+      "added": 0
+    }
+  }
 }

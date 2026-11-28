@@ -2,15 +2,15 @@
 # dns-blocklists — Turkey (regional)
 # Format: Domains
 # Profile: regional-turkey
-# Generated: 2026-11-27 02:57 UTC
-# Entries: 3083 domain rules
-# Exceptions applied: 6
+# Generated: 2026-11-28 02:56 UTC
+# Entries: 3082 domain rules
+# Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Turkish regional advertising domains.
 # Note: Regional list; opt-in only. It is not part of the curated global profiles.
-# Note: 6 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 42 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - turk-adlist, © bkrucarci | License: CC-BY-SA-3.0 | https://github.com/bkrucarci/turk-adlist
@@ -1549,7 +1549,6 @@ ib.adnxs-simple.com
 ib.adnxs.com
 ibillboard.com
 ice.360yield.com
-ichnaea-web.netflix.com
 id.crwdcntrl.net
 id.google.com
 id.hadron.ad.gt

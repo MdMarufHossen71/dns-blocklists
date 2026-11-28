@@ -2,9 +2,9 @@
 ! dns-blocklists — Vietnam (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-vietnam
-! Generated: 2026-11-27 02:57 UTC
-! Entries: 19327 domain rules
-! Exceptions emitted: 6
+! Generated: 2026-11-28 02:56 UTC
+! Entries: 19320 domain rules
+! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
 ! Project license: GPL-3.0-only
@@ -1249,7 +1249,6 @@
 ||ads-ttp2.tiktokw.eu^
 ||ads-twitter.com^
 ||ads-us.adtarget.me^
-||ads-v-darwin.hulu.com^
 ||ads.152media.com^
 ||ads.1thegioi.vn^
 ||ads.2mdnsys.com^
@@ -1440,7 +1439,6 @@
 ||ads.homedy.net^
 ||ads.horsehero.com^
 ||ads.hosting.vcmedia.vn^
-||ads.hulu.com^
 ||ads.ibest.com.br^
 ||ads.ibryte.com^
 ||ads.icq.com^
@@ -9013,7 +9011,6 @@
 ||ib.adnxs.com^
 ||ib.anycast.adnxs.com^
 ||ib.mookie1.com^
-||ibd-as-api.iq.com^
 ||ibeat.indiatimes.com^
 ||ibillboard.com^
 ||ibv.lijit.com^
@@ -10517,7 +10514,6 @@
 ||logs.insight.rapid7.com^
 ||logs.ironsrc.mobi^
 ||logs.mosevura.com^
-||logs.netflix.com^
 ||logs.roku.com^
 ||logs.sanchoikns.vn^
 ||logs.spilgames.com^
@@ -11042,7 +11038,6 @@
 ||metanetwork.net^
 ||metaresolver.com^
 ||metatrckpixel.com^
-||metcon.hulu.com^
 ||meter-svc.nytimes.com^
 ||methodcash.com^
 ||metok.sys.miui.com^
@@ -16172,7 +16167,6 @@
 ||t0.c.appier.net^
 ||t13.io^
 ||t2.d.adup-tech.com^
-||t2.hulu.com^
 ||t2zc6vo8zj2ch6sh6kvu5vq8cjz4iv8v2aj1ckjy8zktaj8vm6visk6als8l.me^
 ||t3.chartboost.com^
 ||t7cp4fldl.com^
@@ -17822,7 +17816,6 @@
 ||voodoo-ads.io^
 ||voodoo-analytics.io^
 ||voredi.com^
-||vortex.hulu.com^
 ||voupsauk.com^
 ||vp.cdn.mediawayss.com^
 ||vp.cdnstoremedia.com^
@@ -19355,9 +19348,45 @@
 ||zymo.mps.weibo.com^
 ||zyuwjxerthht.com^
 ||zz.bdstatic.com^
+@@||anilist.co^
+@@||animationdigitalnetwork.com^
+@@||anime-pictures.net^
+@@||anime-planet.com^
+@@||anime-sharing.com^
+@@||anime-time.com^
+@@||animeaddicts.hu^
+@@||animecafe.host^
+@@||animegenius.live3d.io^
+@@||animejpg.com^
+@@||animemotivation.com^
+@@||animeschedule.net^
+@@||animesher.com^
+@@||bilibili.tv^
 @@||captive.apple.com^
 @@||connectivity-check.ubuntu.com^
 @@||connectivitycheck.gstatic.com^
+@@||crunchyroll.com^
 @@||detectportal.firefox.com^
+@@||disneyplus.com^
+@@||e926.net^
+@@||hidive.com^
+@@||hulu.com^
+@@||infoanime.com.br^
+@@||iq.com^
+@@||kitsu.app^
+@@||kitsu.io^
+@@||kodansha.us^
+@@||laftel.net^
+@@||mangadex.org^
+@@||mangaplus.shueisha.co.jp^
 @@||msftconnecttest.com^
+@@||myanimelist.net^
+@@||netflix.com^
+@@||sakugabooru.com^
+@@||shonenjump.com^
+@@||viz.com^
+@@||vrv.co^
+@@||wakanim.tv^
+@@||wetv.vip^
 @@||www.msftconnecttest.com^
+@@||yenpress.com^

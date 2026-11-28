@@ -2,15 +2,15 @@
 # dns-blocklists — Other regions (regional)
 # Format: Domains
 # Profile: regional-other-regions
-# Generated: 2026-11-27 02:57 UTC
+# Generated: 2026-11-28 02:56 UTC
 # Entries: 2075 domain rules
-# Exceptions applied: 26
+# Exceptions applied: 62
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
 # Project license: GPL-3.0-only
 # About: Hungary, Iran, Lithuania, Macedonia, the Nordic countries and Sweden.
 # Note: Regional list; opt-in only. It is not part of the curated global profiles.
-# Note: 26 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
+# Note: 62 exception(s) were applied by removing covered domains; flat formats cannot express per-domain exceptions.
 #
 # Upstream attribution and licenses:
 #   - Hufilter, © Hufilter contributors | License: CC-BY-4.0 | https://hufilter.hu/

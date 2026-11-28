@@ -41,28 +41,64 @@ commit hash instead if you need an immutable list.
 
 ## Profiles
 
-All profiles are generated in AdGuard and plain-domain formats. Lite, Balanced
-and Pro also have hosts, Pi-hole, dnsmasq and RPZ versions. Entry counts below are
-from the current published build and change as upstream lists change.
+All profiles are generated in AdGuard and plain-domain formats. Lite, Balanced,
+Pro and Family also have hosts, Pi-hole, dnsmasq and RPZ versions. Ultimate,
+Security and Everything are published in AdGuard and plain-domain formats only.
+Entry counts below are from the current published build and change as upstream
+lists change.
 
 | Profile | Risk | Sources | AdGuard entries | Formats |
 | --- | --- | ---: | ---: | --- |
-| **Lite** | low | HaGeZi Normal, AdGuard Popup Hosts, NoCoin | 184,786 | all six |
-| **Balanced** *(default)* | low | HaGeZi Pro, Phishing URL Blocklist, URLhaus, Scam Blocklist, NoCoin | 260,122 | all six |
-| **Pro** | medium | HaGeZi Pro++, phishing, URLhaus, scam, malware and anti-malware feeds | 301,267 | all six |
-| **Ultimate** | high | HaGeZi Ultimate + Threat Intelligence Feeds + broad security feeds | 1,426,563 | AdGuard, domains |
-| **Security** | high | Security-only feeds, designed to run alongside another profile | 1,211,188 | AdGuard, domains |
-| **Everything** | high | Every enabled general, security and regional source (33 sources) | 2,316,971 | AdGuard, domains |
+| **Lite** | low | HaGeZi Normal, AdGuard Popup Hosts, NoCoin | 182,386 | all six |
+| **Balanced** *(default)* | low | HaGeZi Pro, Phishing URL Blocklist, URLhaus, Scam Blocklist, NoCoin | 256,552 | all six |
+| **Pro** | medium | HaGeZi Pro++, phishing, URLhaus, scam, malware and anti-malware feeds | 297,488 | all six |
+| **Family (Strict)** | high | HaGeZi Pro++, ads, security, adult/NSFW, gambling mini, dating, SafeSearch, DoH/VPN and URL-shortener sources (19 sources) | 659,970 | all six |
+| **Ultimate** | high | HaGeZi Ultimate + Threat Intelligence Feeds + broad security feeds | 1,425,700 | AdGuard, domains |
+| **Security** | high | Security-only feeds, designed to run alongside another profile | 1,219,579 | AdGuard, domains |
+| **Everything** | high | Every enabled general, security and regional source (33 sources) | 2,315,761 | AdGuard, domains |
 
 **Exclusive tiers are never stacked.** HaGeZi Normal/Pro/Pro++/Ultimate, OISD
 Small/Big and 1Hosts Lite/Xtra are alternative tiers. Each profile uses exactly
 one member of each group, and Everything automatically picks the broadest member.
 
-**Specialised categories are opt-in and are not included in any main profile or
-in Everything.** They are published as `specialized-*.txt` files:
+### Family (Strict)
+
+Family is an **opt-in** profile for households that want adult content, gambling
+and dating sites blocked in addition to ads and security threats. It is the only
+curated profile that deliberately includes selected specialised sources. It is
+never used by Lite, Balanced, Pro, Ultimate, Security or Everything.
+
+- **Adult / NSFW:** HaGeZi NSFW plus the StevenBlack porn extension. Adult-anime
+  domains such as hanime.tv, nhentai.net, e-hentai.org and rule34.xxx are
+  covered.
+- **Family safety:** gambling mini, dating, SafeSearch enforcement, DoH/VPN/Tor/
+  proxy bypass and URL shorteners.
+- **Ads and security:** HaGeZi Pro++, Peter Lowe, AdGuard popup hosts, phishing,
+  malware, scam, stalkerware and cryptomining feeds.
+- **Mainstream anime is protected:** Crunchyroll, HIDIVE, AniList, MyAnimeList,
+  Netflix, Hulu, Disney+, manga services and safe anime reference sites are
+  allowlisted. Reviewed non-adult anime domains are also removed from the adult
+  sources so Family does not become a general anime blocker.
+
+**DNS limitation:** a DNS list cannot block only the ads shown on an adult site.
+Blocking an ad domain applies everywhere that domain is used. Family therefore
+blocks adult domains entirely rather than trying to filter individual pages.
+
+**Warning:** Family is aggressive. It can break search, social, video, VPN,
+short links, image boards and some apps. Test it on a few clients before
+deploying. The adult and gambling sources are best-effort and can never cover
+every new site.
+
+### Specialised and regional outputs
+
+Specialised categories are opt-in and are **not** included in Lite, Balanced,
+Pro, Ultimate, Security or Everything. Family is the one curated profile that
+explicitly opts in to a reviewed subset. Specialised outputs are published as
+`specialized-*.txt` files:
 
 | Output | What it blocks | Risk |
 | --- | --- | --- |
+| `specialized-adult-nsfw` | Adult/NSFW content, including adult anime and hentai | high |
 | `specialized-gambling` | Gambling and betting | high |
 | `specialized-dating` | Dating sites | medium |
 | `specialized-piracy` | Piracy / copyright infringement | medium |
@@ -82,20 +118,16 @@ Regional outputs are separate as well: `regional-china`, `regional-korea`,
 `regional-indonesia`, `regional-turkey`, `regional-vietnam` and
 `regional-other-regions`. They are available in AdGuard and domains formats.
 
-An `adult-nsfw` specialised output is intentionally **not generated**: no
-vetted, license-compatible upstream source was supplied or verified. It is
-listed as disabled rather than filled with invented data.
-
 ## Formats
 
 | Format | Extension | Profiles | Notes |
 | --- | --- | --- | --- |
-| `adguard` | `.txt` | all six | AdGuard Home/DNS syntax. Preserves wildcard suffix rules and `$denyallow` exceptions. |
-| `domains` | `.txt` | all six | One bare domain per line. Suitable for Pi-hole, AdGuard custom rules and generic consumers. |
-| `hosts` | `.txt` | lite, balanced, pro | `0.0.0.0 domain` (IPv4 sinkhole). Not a replacement for a full hosts file. |
-| `pihole` | `.txt` | lite, balanced, pro | Plain domain list, same content as `domains`. |
-| `dnsmasq` | `.txt` | lite, balanced, pro | `local=/domain/`, valid for dnsmasq 2.86+ and common older builds. |
-| `rpz` | `.zone` | lite, balanced, pro | Valid RPZ zone file with a generated SOA serial. |
+| `adguard` | `.txt` | all seven | AdGuard Home/DNS syntax. Preserves wildcard suffix rules and `$denyallow` exceptions. |
+| `domains` | `.txt` | all seven | One bare domain per line. Suitable for Pi-hole, AdGuard custom rules and generic consumers. |
+| `hosts` | `.txt` | lite, balanced, pro, family | `0.0.0.0 domain` (IPv4 sinkhole). Not a replacement for a full hosts file. |
+| `pihole` | `.txt` | lite, balanced, pro, family | Plain domain list, same content as `domains`. |
+| `dnsmasq` | `.txt` | lite, balanced, pro, family | `local=/domain/`, valid for dnsmasq 2.86+ and common older builds. |
+| `rpz` | `.zone` | lite, balanced, pro, family | Valid RPZ zone file with a generated SOA serial. |
 
 Flat formats cannot represent wildcard rules such as `*.zip`. Those rules stay
 in AdGuard output; the flat files omit them and report the number in their
@@ -264,14 +296,17 @@ A failed build writes `reports/build-failure.md` and
 
 ## Sources and licensing
 
-The registry contains **66 audited sources: 59 enabled and 7 disabled**. Fifty-six
+The registry contains **70 audited sources: 63 enabled and 7 disabled**. Sixty
 enabled sources appear in at least one output; the remaining enabled entries are
 the two lower tiers of exclusive groups (intentionally unused because a broader
 tier represents the group) and the opt-in HaGeZi referral allowlist.
 
 The project is licensed **GPL-3.0-only**. Upstream data remains under its own
 license; the compiled files retain attribution and the upstream license names in
-their headers. See [SOURCES.md](SOURCES.md) for the complete audit, including:
+their headers. Family adds GPL-3.0-only HaGeZi NSFW, gambling mini and SafeSearch
+data, the MIT-licensed StevenBlack porn extension, and the Unlicense
+ShadowWhisperer dating list. See [SOURCES.md](SOURCES.md) for the complete audit,
+including:
 
 - sources disabled for non-commercial or unknown terms;
 - custom-permission sources and the exact permission basis;
@@ -289,7 +324,8 @@ share-alike condition.
   Ruff lint/format checks plus the full pytest suite, including an offline
   end-to-end build.
 - **Updates** (`.github/workflows/update.yml`) run on a schedule and manually.
-  The workflow fetches upstream data, runs the build and `validate`, and
+  The workflow fetches every enabled source, including the Family adult,
+  gambling, SafeSearch and bypass sources, runs the build and `validate`, and
   commits `dist/` and `reports/` **only when the generated files changed**.
   A failure, failed source or validation error stops the job before any commit.
 

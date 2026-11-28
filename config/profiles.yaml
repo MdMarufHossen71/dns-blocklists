@@ -50,6 +50,40 @@ profiles:
       - dandelion_antimalware
       - nocoin
 
+  family:
+    label: Family (Strict)
+    description: Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.
+    warning: >-
+      AGGRESSIVE FAMILY PROFILE. It blocks adult content, gambling, dating,
+      DoH/VPN bypass and URL shorteners in addition to ads and security threats.
+      It can break search, social, video, VPN, short links and some apps. Test
+      before deploying. Adult and gambling sources are opt-in and are never
+      included in Balanced, Pro, Ultimate, Security or Everything.
+    risk: high
+    recommended: false
+    allow_specialized: true
+    min_entries: 50000
+    sources:
+      - hagezi_pro_plus
+      - peter_lowe
+      - adguard_popup_hosts
+      - phishing_filter
+      - phishing_army
+      - urlhaus
+      - scamblocklist
+      - shadowwhisperer_malware
+      - dandelion_antimalware
+      - ublock_badware
+      - stalkerware
+      - nocoin
+      - hagezi_nsfw
+      - steven_black_porn
+      - hagezi_gambling_mini
+      - shadowwhisperer_dating
+      - hagezi_nosafesearch
+      - hagezi_doh_vpn_bypass
+      - hagezi_urlshortener
+
   ultimate:
     label: Ultimate
     description: Aggressive privacy and security coverage with large threat-intelligence feeds.
@@ -130,12 +164,12 @@ format_support:
   # domains). Large profiles are intentionally not duplicated into every legacy
   # format: the flat formats are provided for the everyday profiles where they
   # are actually usable. Security users can consume the domains or AdGuard file.
-  adguard: [lite, balanced, pro, ultimate, security, everything]
-  domains: [lite, balanced, pro, ultimate, security, everything]
-  hosts: [lite, balanced, pro]
-  pihole: [lite, balanced, pro]
-  dnsmasq: [lite, balanced, pro]
-  rpz: [lite, balanced, pro]
+  adguard: [lite, balanced, pro, family, ultimate, security, everything]
+  domains: [lite, balanced, pro, family, ultimate, security, everything]
+  hosts: [lite, balanced, pro, family]
+  pihole: [lite, balanced, pro, family]
+  dnsmasq: [lite, balanced, pro, family]
+  rpz: [lite, balanced, pro, family]
 
 specialized_outputs:
   gambling:
@@ -254,13 +288,9 @@ specialized_outputs:
     formats: [adguard]
   adult-nsfw:
     label: Adult / NSFW
-    description: Adult content.
+    description: Adult content, including adult anime and hentai domains. Opt-in only.
     risk: high
-    enabled: false
-    reason: >-
-      No vetted, license-compatible upstream source was supplied or verified.
-      This list is intentionally not generated rather than fabricating data.
-    sources: []
+    sources: [hagezi_nsfw, steven_black_porn]
 
 regional_outputs:
   china:

@@ -5,7 +5,7 @@ its declared license, whether its terms permit redistribution, and whether it is
 enabled. The machine-readable registry is authoritative for builds;
 `config/sources.yaml` is the source of truth for every field below.
 
-Audit date: **2026-11-26**. The audit checked each documented endpoint, the
+Audit date: **2026-11-28**. The audit checked each documented endpoint, the
 repository or site's license statement, and whether the published data can be
 represented as DNS domain rules. It is a good-faith engineering and licensing
 review, **not legal advice**. Licenses and upstream terms can change; open an
@@ -15,14 +15,14 @@ issue if a statement here is out of date.
 
 | Metric | Count |
 | --- | ---: |
-| Audited sources | 66 |
-| Enabled | 59 |
+| Audited sources | 70 |
+| Enabled | 63 |
 | Disabled | 7 |
-| Enabled and used in at least one published output | 56 |
-| Profiles | 6 |
-| Specialised opt-in outputs | 21 |
+| Enabled and used in at least one published output | 60 |
+| Profiles | 7 |
+| Specialised opt-in outputs | 22 |
 | Regional outputs | 6 |
-| Generated data files | 77 |
+| Generated data files | 85 |
 
 The three enabled sources not used in any published output are intentional:
 
@@ -32,16 +32,63 @@ The three enabled sources not used in any published output are intentional:
 - `hagezi_referral_whitelist` is an **allowlist**, not a blocklist. It stays
   available for opt-in/custom use and is never emitted as blocking data.
 
-All four HaGeZi tiers are used: Normal by Lite, Pro by Balanced, Pro++ by Pro,
-and Ultimate by Ultimate and Everything. The exclusive-group rule prevents a
-single profile from stacking more than one tier, not use of the tiers overall.
+All four HaGeZi tiers are used: Normal by Lite, Pro by Balanced, Pro++ by Pro
+and Family, and Ultimate by Ultimate and Everything. The exclusive-group rule
+prevents a single profile from stacking more than one tier, not use of the tiers
+overall.
+
+## Family (Strict) composition
+
+`family` is the only curated profile that includes opt-in specialised sources.
+It is not recommended and is never included in Balanced, Pro, Ultimate, Security
+or Everything. Its composition is:
+
+| Category | Sources |
+| --- | --- |
+| Ads / popups | `hagezi_pro_plus`, `peter_lowe`, `adguard_popup_hosts` |
+| Security | `phishing_filter`, `phishing_army`, `urlhaus`, `scamblocklist`, `shadowwhisperer_malware`, `dandelion_antimalware`, `ublock_badware`, `stalkerware`, `nocoin` |
+| Adult / NSFW | `hagezi_nsfw`, `steven_black_porn` |
+| Gambling | `hagezi_gambling_mini` |
+| Dating | `shadowwhisperer_dating` |
+| SafeSearch | `hagezi_nosafesearch` |
+| Bypass | `hagezi_doh_vpn_bypass`, `hagezi_urlshortener` |
+
+The adult sources are also published as `specialized-adult-nsfw` in AdGuard and
+domains formats. They are not part of any general-purpose output.
+
+### Adult-anime audit
+
+DNS filtering is domain-level, so the profile cannot distinguish an adult anime
+page from a general anime page on the same domain. The audit therefore:
+
+- uses adult-specific upstream lists rather than blocking the word "anime";
+- keeps mainstream anime services and safe reference sites in
+  `config/allowlist.txt`;
+- removes reviewed non-adult anime domains from the adult sources in
+  `config/source-exceptions.yaml`;
+- verifies that adult-anime domains such as `hanime.tv`, `nhentai.net`,
+  `e-hentai.org`, `rule34.xxx` and `hentaihaven.com` are present in the Family
+  output and that mainstream services such as Crunchyroll, HIDIVE, AniList,
+  MyAnimeList, Netflix, Hulu and Disney+ are absent.
+
+Known trade-offs: `dmm.co.jp` and `dlsite.com` are blocked because they host
+substantial adult content, even though they also carry general content. DNS
+cannot block only the adult sections. General anime streaming sites that appear
+in adult lists are removed from those lists when reviewed, but Family is not a
+piracy filter and does not guarantee that every general anime site is reachable.
+
+The audit is best-effort. New adult domains appear continuously; report missed
+or incorrectly blocked domains with the issue template.
 
 ## Status legend
 
 | Status | Meaning |
 | --- | --- |
-| `Enabled` | Included in one or more generated outputs. |
-| `Enabled (opt-in)` | Enabled in the registry, but only used by an explicitly selected specialised output or custom selection. Never included in a main profile or in Everything. |
+| `Enabled` | Included in one or more general-purpose outputs. |
+| `Enabled (opt-in)` | Enabled in the registry, but only used by an explicitly selected specialised output or custom selection. Never included in Balanced, Pro, Ultimate, Security or Everything. |
+| `Enabled (Family)` | Used only by the opt-in Family profile. Never included in Balanced, Pro, Ultimate, Security or Everything. |
+| `Enabled (Family, adult-nsfw)` | Used only by the opt-in Family profile and the `specialized-adult-nsfw` output. Never included in Balanced, Pro, Ultimate, Security or Everything. |
+| `Enabled (opt-in; Family)` | Used by an opt-in specialised output and by the opt-in Family profile. Never included in Balanced, Pro, Ultimate, Security or Everything. |
 | `Enabled (allowlist)` | Exception data only. Never emitted as a block rule. |
 | `Disabled` | Kept in the registry for transparency, but never fetched for a published build. The reason is listed below. |
 
@@ -95,10 +142,11 @@ single profile from stacking more than one tier, not use of the tiers overall.
 | `hagezi_badware_hoster` | HaGeZi Badware Hoster | GPL-3.0-only | allowed | security | global | Enabled |
 | `hagezi_dns_rebind` | HaGeZi DNS Rebind Protection | GPL-3.0-only | allowed | security | global | **Disabled** |
 | `hagezi_dyndns` | HaGeZi DynDNS | GPL-3.0-only | allowed | security | global | Enabled (opt-in) |
-| `hagezi_doh_vpn_bypass` | HaGeZi DoH/VPN/TOR/Proxy Bypass | GPL-3.0-only | allowed | security | global | Enabled (opt-in) |
+| `hagezi_doh_vpn_bypass` | HaGeZi DoH/VPN/TOR/Proxy Bypass | GPL-3.0-only | allowed | security | global | Enabled (opt-in; Family) |
 | `hagezi_spam_tlds` | HaGeZi World's Most Abused TLDs | GPL-3.0-only | allowed | security | global | Enabled (opt-in) |
 | `hagezi_tif` | HaGeZi Threat Intelligence Feeds | GPL-3.0-only | allowed | security | global | Enabled |
-| `hagezi_urlshortener` | HaGeZi URL Shortener Blocklist | GPL-3.0-only | allowed | security | global | Enabled (opt-in) |
+| `hagezi_urlshortener` | HaGeZi URL Shortener Blocklist | GPL-3.0-only | allowed | security | global | Enabled (opt-in; Family) |
+| `hagezi_nosafesearch` | HaGeZi SafeSearch Not Supported | GPL-3.0-only | allowed | specialized | global | Enabled (Family) |
 | `nocoin` | NoCoin | MIT | allowed | security | global | Enabled |
 | `phishing_army` | Phishing Army | Custom-open-access | allowed | security | global | Enabled |
 | `scamblocklist` | Scam Blocklist by DurableNapkin | MIT | allowed | security | global | Enabled |
@@ -113,6 +161,9 @@ single profile from stacking more than one tier, not use of the tiers overall.
 | `hagezi_anti_piracy` | HaGeZi Anti-Piracy | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
 | `hagezi_native_apple` | HaGeZi Apple Native Tracker | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
 | `hagezi_gambling` | HaGeZi Gambling | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
+| `hagezi_gambling_mini` | HaGeZi Gambling mini | GPL-3.0-only | allowed | specialized | global | Enabled (Family) |
+| `hagezi_nsfw` | HaGeZi NSFW | GPL-3.0-only | allowed | specialized | global | Enabled (Family, adult-nsfw) |
+| `steven_black_porn` | StevenBlack Porn Extension | MIT | allowed | specialized | global | Enabled (Family, adult-nsfw) |
 | `hagezi_native_huawei` | HaGeZi Huawei Native Tracker | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
 | `hagezi_native_lgwebos` | HaGeZi LG webOS Native Tracker | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
 | `hagezi_native_oppo_realme` | HaGeZi OPPO and Realme Native Tracker | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
@@ -122,7 +173,7 @@ single profile from stacking more than one tier, not use of the tiers overall.
 | `hagezi_native_xiaomi` | HaGeZi Xiaomi Native Tracker | GPL-3.0-only | allowed | specialized | global | Enabled (opt-in) |
 | `no_google` | No Google | Unlicense | allowed | specialized | global | Enabled (opt-in) |
 | `smart_tv` | Perflyst and Dandelion Sprout Smart TV Blocklist | MIT | allowed | specialized | global | Enabled (opt-in) |
-| `shadowwhisperer_dating` | ShadowWhisperer's Dating List | Unlicense | allowed | specialized | global | Enabled (opt-in) |
+| `shadowwhisperer_dating` | ShadowWhisperer's Dating List | Unlicense | allowed | specialized | global | Enabled (opt-in; Family) |
 | `ukrainian_security_filter` | Ukrainian Security Filter | Unknown | unverified | regional | ukraine | **Disabled** |
 
 ## Disabled sources
@@ -161,7 +212,8 @@ retained. The AdGuard Home subset is small.
 No formal OSI license is declared. The author explicitly permits combining the
 list with other lists and publishing it on the web, with attribution. The source
 is enabled with `Custom-permission` and credited in every output header. It is
-kept out of curated profiles to limit the number of independent aggregators.
+kept out of the everyday curated profiles to limit the number of independent
+aggregators; Family opts in because it is an aggressive profile.
 
 ### Macedonian Pi-hole Blocklist (`macedonian`)
 
@@ -194,15 +246,26 @@ different license.
 GPL-3.0-only. Several categories are opt-in because of their breakage risk, not
 because of licensing: `hagezi_dyndns`, `hagezi_doh_vpn_bypass`,
 `hagezi_spam_tlds`, `hagezi_urlshortener`, `hagezi_gambling`,
+`hagezi_gambling_mini`, `hagezi_nsfw`, `hagezi_nosafesearch`,
 `hagezi_anti_piracy`, the native tracker lists and the referral allowlist.
-`hagezi_spam_tlds` uses whole-suffix wildcard rules; they are preserved in
+Family opts in to the adult, gambling mini, SafeSearch, DoH/VPN and URL-shortener
+lists. `hagezi_spam_tlds` uses whole-suffix wildcard rules; they are preserved in
 AdGuard output and omitted from flat formats by design.
 
 ### ShadowWhisperer lists
 
 Released under the **Unlicense**. The tracking and dating lists are opt-in
-because of category/breakage risk. They are not part of Balanced, Pro, Ultimate,
+because of category/breakage risk. Dating is used by the opt-in Family profile
+and the `specialized-dating` output; it is not part of Balanced, Pro, Ultimate,
 Security or Everything.
+
+### StevenBlack hosts (`steven_black`, `steven_black_porn`)
+
+The repository is **MIT**-licensed. The porn-only variant is a merged collection
+of MIT-licensed upstream hosts data, including adult-specific upstreams. The
+repository README notes that content issues belong to the contributing upstream;
+attribution and the MIT notice are retained. The porn extension is used only by
+Family and `specialized-adult-nsfw`.
 
 ### AdGuard filters (`adguard_*`)
 
