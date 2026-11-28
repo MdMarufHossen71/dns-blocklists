@@ -13,7 +13,13 @@ from .compiler import BuildError, BuildOptions, Compiler
 from .config import Config, ConfigError, load_config
 from .deduplicator import overlap_summary, pairwise_overlap
 from .fetcher import Fetcher
-from .health import health_report, load_existing_health, run_health_checks, write_health_report
+from .health import (
+    health_report,
+    load_existing_health,
+    run_health_checks,
+    run_published_checks,
+    write_health_report,
+)
 from .parsers import parse_source_file
 from .validation import validate_config, validate_dist
 
@@ -223,6 +229,50 @@ def cmd_health(config: Config, args: argparse.Namespace) -> int:
     ]
     if failed_enabled and not args.allow_failures:
         print(f"error: {len(failed_enabled)} enabled source(s) failed the health check", file=sys.stderr)
+        return 1
+    return 0
+
+
+def cmd_cdn(config: Config, args: argparse.Namespace) -> int:
+    if not config.is_public_url_configured:
+        print(
+            "error: project.owner and project.repo must be configured to build published URLs",
+            file=sys.stderr,
+        )
+        return 2
+    results = run_published_checks(config, timeout=args.timeout, workers=args.workers)
+    if args.json:
+        print(
+            json.dumps(
+                [
+                    {
+                        "path": item.path,
+                        "url": item.url,
+                        "ok": item.ok,
+                        "status_code": item.status_code,
+                        "content_type": item.content_type,
+                        "local_sha256": item.local_sha256,
+                        "remote_sha256": item.remote_sha256,
+                        "error": item.error,
+                        "checked_at": item.checked_at,
+                    }
+                    for item in results
+                ],
+                indent=2,
+            )
+        )
+    else:
+        print(f"{'STATUS':8s} {'HTTP':5s}  PATH")
+        for item in results:
+            http = str(item.status_code or "-")
+            status = "ok" if item.ok else f"FAIL ({item.error})"
+            print(f"{status:8s} {http:5s}  {item.path}")
+        ok_count = sum(1 for item in results if item.ok)
+        failed_count = len(results) - ok_count
+        print(f"CDN: {ok_count} ok, {failed_count} failed of {len(results)} checked")
+    failed = [item for item in results if not item.ok]
+    if failed:
+        print(f"error: {len(failed)} published URL(s) failed the CDN check", file=sys.stderr)
         return 1
     return 0
 
@@ -442,6 +492,12 @@ def build_parser() -> argparse.ArgumentParser:
     )
     health.add_argument("--json", action="store_true", help="emit machine-readable results")
     health.set_defaults(func=cmd_health)
+
+    cdn = sub.add_parser("cdn", help="check published blocklist URLs for reachability and content hash")
+    cdn.add_argument("--timeout", type=float, default=20.0, help="per-request timeout in seconds")
+    cdn.add_argument("--workers", type=int, default=6, help="parallel checks")
+    cdn.add_argument("--json", action="store_true", help="emit machine-readable results")
+    cdn.set_defaults(func=cmd_cdn)
 
     stats = sub.add_parser("stats", help="show build statistics")
     stats.add_argument("--json", action="store_true", help="print the full stats document")
