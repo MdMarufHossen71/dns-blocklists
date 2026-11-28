@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pytest
@@ -15,6 +16,45 @@ from dnsblocks.validation import (
 )
 
 ROOT = Path(__file__).resolve().parent.parent
+
+_MD_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
+
+
+def _markdown_files(root: Path) -> list[Path]:
+    found: list[Path] = []
+    for entry in sorted(root.iterdir(), key=lambda item: item.name):
+        if entry.name.startswith("."):
+            continue
+        if entry.is_dir():
+            found.extend(_markdown_files(entry))
+        elif entry.suffix.lower() == ".md":
+            found.append(entry)
+    return found
+
+
+def _markdown_relative_links(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    targets: list[str] = []
+    for match in _MD_LINK.finditer(text):
+        target = match.group(1).strip()
+        if target.startswith(("http://", "https://")):
+            continue
+        if "#" in target:
+            target = target.split("#", 1)[0]
+        if not target:
+            continue
+        targets.append(target)
+    return targets
+
+
+def test_markdown_relative_links_resolve() -> None:
+    broken: list[str] = []
+    for markdown in _markdown_files(ROOT):
+        for target in _markdown_relative_links(markdown):
+            resolved = (markdown.parent / target).resolve()
+            if not resolved.exists():
+                broken.append(f"{markdown}: {target}")
+    assert broken == []
 
 
 def test_issue_text_includes_location() -> None:

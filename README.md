@@ -141,45 +141,34 @@ checksums and build metadata.
 
 ## Installation
 
-### AdGuard Home / AdGuard DNS
+The step-by-step **Installation & Setup Guides** live in
+[`docs/installation/`](docs/installation/README.md), including per-platform setup,
+copyable URLs, verification steps, allowlisting and limitations.
 
-1. Open **Filters → DNS blocklists**.
-2. Choose **Add blocklist → Add custom list**.
-3. Paste the raw `adguard/<profile>.txt` URL.
-4. Refresh the list and verify the entry count.
+| Platform | Format | Guide |
+| --- | --- | --- |
+| AdGuard Home | `adguard` | [AdGuard Home](docs/installation/adguard-home.md) |
+| AdGuard DNS (Private) | `adguard` | [AdGuard DNS](docs/installation/adguard-dns.md) |
+| Pi-hole | `pihole` | [Pi-hole](docs/installation/pi-hole.md) |
+| uBlock Origin | `hosts` / `adguard` | [uBlock Origin](docs/installation/ublock-origin.md) |
+| NextDNS | built-in categories | [NextDNS](docs/installation/nextdns.md) |
+| dnsmasq | `dnsmasq` | [dnsmasq](docs/installation/dnsmasq.md) |
+| Unbound / BIND | `rpz` | [Unbound](docs/installation/unbound.md) / [BIND RPZ](docs/installation/bind-rpz.md) |
+| Windows / Linux hosts | `hosts` | [Windows hosts](docs/installation/hosts-windows.md) / [Linux hosts](docs/installation/hosts-linux.md) |
+| Router | indirect | [Router-level DNS](docs/installation/router.md) |
 
-### Pi-hole
+Quick reference for the recommended Balanced profile:
 
-1. Open **Settings → Lists** (Pi-hole v6) or **Adlists** (v5).
-2. Add the `pihole/<profile>.txt` raw URL.
-3. Run `pihole -g` or use **Tools → Update gravity**.
+| Platform | URL |
+| --- | --- |
+| AdGuard Home / AdGuard DNS | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/balanced.txt` |
+| Pi-hole | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/balanced.txt` |
+| dnsmasq | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/balanced.txt` |
+| hosts file | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/balanced.txt` |
+| RPZ (`.zone`) | `https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/balanced.zone` |
 
-Pi-hole expects plain domains, which is exactly what the `pihole` format emits.
-
-### dnsmasq
-
-Download the `dnsmasq/<profile>.txt` file and reference it from your dnsmasq
-configuration:
-
-```conf
-conf-file=/etc/dnsmasq.d/dns-blocklists-balanced.conf
-```
-
-Each rule uses `local=/example.com/`, which makes dnsmasq answer NXDOMAIN for
-the domain and its subdomains. Restart dnsmasq after replacing the file.
-
-### Unbound or BIND RPZ
-
-Use `rpz/<profile>.zone` as an RPZ zone. The file is a normal zone with an SOA
-and relative owner names. For BIND, point a `response-policy` zone at it; for
-Unbound, enable the `respip` module and configure an `rpz:` clause. The serial is
-derived from the build timestamp, so a new build is a valid zone transfer.
-
-### Hosts file
-
-The `hosts` format is IPv4-only and is meant to be appended to an existing hosts
-file or consumed by a hosts-based blocker. Do not replace your system hosts file
-with it; you would lose `localhost` and other required entries.
+The full guide set, compatibility matrix, profile chooser and troubleshooting are
+in [docs/installation/README.md](docs/installation/README.md).
 
 ## Repository layout
 
