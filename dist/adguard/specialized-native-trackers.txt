@@ -2,8 +2,8 @@
 ! dns-blocklists — Native trackers (all vendors) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-trackers
-! Generated: 2026-11-28 12:01 UTC
-! Entries: 2569 domain rules
+! Generated: 2026-11-29 12:13 UTC
+! Entries: 2570 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1458,6 +1458,7 @@
 ||lu-rdx2-lgtvsdp-com.aws-prd.net^
 ||lv-ad-lgsmartad-com.aws-prd.net^
 ||lv-info-lgsmartad-com.aws-prd.net^
+||lv-rdx2-lgtvsdp-com.aws-prd.net^
 ||lxcdn.dl.files.xiaomi.net^
 ||ly-ad-lgsmartad-com.aws-prd.net^
 ||ly-info-lgsmartad-com.aws-prd.net^

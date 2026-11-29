@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-11-28 12:01 UTC
-! Entries: 1943 domain rules
+! Generated: 2026-11-29 12:13 UTC
+! Entries: 1941 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -374,7 +374,6 @@
 ||demosoftonline.com^
 ||demoteam.ch^
 ||dh3.com^
-||dhcp.biz^
 ||dhis.org^
 ||dhs.org^
 ||didns.ru^
@@ -1575,7 +1574,6 @@
 ||sannon-stamm.com^
 ||saves-the-whales.com^
 ||scay.net^
-||schrottspiele.de^
 ||scieron.com^
 ||scottlewisonline.com^
 ||scottstreit.com^

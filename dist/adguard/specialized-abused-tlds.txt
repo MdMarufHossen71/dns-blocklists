@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-11-28 12:01 UTC
+! Generated: 2026-11-29 12:13 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -272,7 +272,7 @@
 ||*.sport^$denyallow=dyn.sport
 ||*.srl^
 ||*.store^$denyallow=adidashardware.store|benz.store|beyondagency.store|bigtimerush.store|bigtimerushuk.store|cleanmasters.store|cnckitchen.store|ergomech.store|ettoresoftware.store|fbits.store|g-h.store|glitchproductions.store|hacksmith.store|heavysaurus.store|hom.store|immich.store|iqunix.store|mchose.store|myexpresscarwash.store|myshopline.store|pbshop.store|peugeot.store|pyrocynical.store|roble.store|rokomari.store|shoplazza.store|shopware.store|sofascore.store|stan.store|stromae.store|tatemcrae.store|tatemcraeeu.store|timberjacks.store|xqc.store
-||*.studio^$denyallow=affinity.studio|ai.studio|firebase.studio|flourish.studio|starapps.studio|tivio.studio|woodsea.studio|zenn.studio
+||*.studio^$denyallow=affinity.studio|ai.studio|firebase.studio|flourish.studio|inart.studio|starapps.studio|tivio.studio|woodsea.studio|zenn.studio
 ||*.style^$denyallow=nebula.style|primer.style|shiki.style
 ||*.su^$denyallow=encode.su|jpg4.su|jpg5.su|jpg6.su|promportal.su|saint2.su
 ||*.support^$denyallow=ada.support|jitsi.support|windrose.support

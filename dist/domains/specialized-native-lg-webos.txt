@@ -2,8 +2,8 @@
 # dns-blocklists — LG webOS native trackers (specialized)
 # Format: Domains
 # Profile: specialized-native-lg-webos
-# Generated: 2026-11-28 12:01 UTC
-# Entries: 461 domain rules
+# Generated: 2026-11-29 12:13 UTC
+# Entries: 462 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -297,6 +297,7 @@ lu-ad-lgsmartad-com.aws-prd.net
 lu-rdx2-lgtvsdp-com.aws-prd.net
 lv-ad-lgsmartad-com.aws-prd.net
 lv-info-lgsmartad-com.aws-prd.net
+lv-rdx2-lgtvsdp-com.aws-prd.net
 ly-ad-lgsmartad-com.aws-prd.net
 ly-info-lgsmartad-com.aws-prd.net
 ly-rdx2-lgtvsdp-com.aws-prd.net
