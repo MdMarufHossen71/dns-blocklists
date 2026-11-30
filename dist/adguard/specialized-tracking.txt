@@ -2,8 +2,8 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-11-29 12:13 UTC
-! Entries: 134406 domain rules
+! Generated: 2026-11-30 14:01 UTC
+! Entries: 134431 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -21100,6 +21100,7 @@
 ||beamvolcano.com^
 ||beancounter.internection.com^
 ||beans.opensuse.org^
+||beapiportal.com^
 ||bear.datingrelationshipsadvice.com^
 ||bear.jake.nyc^
 ||bear.modulr.design^
@@ -27188,6 +27189,8 @@
 ||coralreverie.com^
 ||cordcopper.com^
 ||cordial-tracking.tarot.com^
+||cordial.com^
+||cordial.io^
 ||cordialclick.aoa.org^
 ||cordlogue.com^
 ||core-wucgw.aaaenroll.com^
@@ -27931,6 +27934,7 @@
 ||ctx.tsunami.store^
 ||ctx.westwest.com^
 ||ctx.wholesalehempfarms.com^
+||ctx.wildoakboutique.com^
 ||ctx1.revitalmed.hu^
 ||ctxcollect.com^
 ||ctxtfl.com^
@@ -28479,6 +28483,7 @@
 ||d.ekaamakeupacademy.com^
 ||d.em.avery.com^
 ||d.em.coldwatercreek.com^
+||d.email.360training.com^
 ||d.email.aclsmedicaltraining.com^
 ||d.email.blindsgalore.com^
 ||d.email.cannondale.com^
@@ -36880,6 +36885,7 @@
 ||eum-appdynamics.com^
 ||eum.acuity.com^
 ||eumlu.hairfinity.com^
+||eummon.1und1.de^
 ||eunzi.beistravel.com^
 ||euomc.pcaskin.com^
 ||euooo.theadventurechallenge.com^
@@ -38731,6 +38737,7 @@
 ||fqtag.com^
 ||fqu2hs2d.com^
 ||fqvvn.getlemonhead.com^
+||fqycyk.you.com^
 ||fqzhn.bluelambda.com^
 ||fr-dcon-62.top^
 ||fr-mailbox-965.top^
@@ -39781,6 +39788,7 @@
 ||getcake.com^
 ||getclairu-ss.nomshopper.com^
 ||getclicky.com^
+||getcontextual.io^
 ||getdalton.com^
 ||getdatadriven.com^
 ||getdeviceinf.com^
@@ -46898,6 +46906,7 @@
 ||influence.se^
 ||influenceandco.com^
 ||influenzanet.info^
+||infmmtag.com^
 ||info.1800lighting.com^
 ||info.2020spaces.com^
 ||info.460degrees.com^
@@ -48158,9 +48167,11 @@
 ||ipv4.kiki.zalo.ai^
 ||ipv4.tipsport.cz^
 ||ipv4.webshare.io^
+||ipv4check.ksearchnet.com^
 ||ipv4now.com^
 ||ipv6.run^
 ||ipv6.xiaoxitech.com^
+||ipv6check.ksearchnet.com^
 ||ipvibe.com^
 ||ipvigilante.com^
 ||ipw.cn^
@@ -84562,6 +84573,7 @@
 ||railwayrainstorm.com^
 ||railwayreason.com^
 ||rain.franzy.com^
+||raine.accuweather.com^
 ||raintwig.com^
 ||rainydirt.com^
 ||rainyhand.com^
@@ -85729,6 +85741,7 @@
 ||roninsights.com^
 ||rontar.com^
 ||ronzq.nooreebeauty.com^
+||roobrik.s3-us-west-1.amazonaws.com^
 ||roofrelation.com^
 ||roois.nurseyard.com^
 ||roojoom.com^
@@ -89072,6 +89085,7 @@
 ||sentry-io.djiops.com^
 ||sentry-new.divar.ir^
 ||sentry-public.stripchat.com^
+||sentry.emojiroo.com^
 ||sentry.fundraiseup.com^
 ||sentry.furnishedfinder.com^
 ||sentry.io^
@@ -95914,6 +95928,7 @@
 ||sli.goodreads.com^
 ||sli.greatergood.com^
 ||sli.nautil.us^
+||sli.wlky.com^
 ||slice.vanilla.futurecdn.net^
 ||slideruleanalytics.com^
 ||slike.indiatimes.com^
@@ -96254,6 +96269,7 @@
 ||smetrics.aalife.co.nz^
 ||smetrics.aami.com.au^
 ||smetrics.aamotors.com^
+||smetrics.aarp.org^
 ||smetrics.aavacations.com^
 ||smetrics.abacusplumbing.com^
 ||smetrics.abacusplumbing.net^
@@ -104722,6 +104738,7 @@
 ||sst.17nutrition.com^
 ||sst.1direito.com^
 ||sst.1gulvmand.dk^
+||sst.1passwordservices.com^
 ||sst.20yearsdbstf.nl^
 ||sst.247dermatologist.com^
 ||sst.247teach.org^
@@ -113841,6 +113858,7 @@
 ||statlog.cc.netease.com^
 ||statly24.com^
 ||statmatomo.fruehehilfen-bonn.de^
+||statmedia.ru^
 ||statmy.site^
 ||statos.albirew.fr^
 ||statpanda.io^
@@ -120205,6 +120223,7 @@
 ||stats.weblinx.it^
 ||stats.webmasta.de^
 ||stats.webmenedzser.hu^
+||stats.webmin.com^
 ||stats.webmind.de^
 ||stats.webperfect.ch^
 ||stats.webportaly.sk^
@@ -121863,6 +121882,7 @@
 ||symphonyam.com^
 ||symphonyretailai.com^
 ||syn.ebilet.pl^
+||synametrics.com^
 ||synapticdigital.com^
 ||sync-a8.cocolocala.jp^
 ||sync-usor.tidaltv.com.akadns.net^
@@ -122727,6 +122747,7 @@
 ||t.spinreseller.com^
 ||t.sponsus.org^
 ||t.sportalm.com^
+||t.sports.ru^
 ||t.spurnow.com^
 ||t.stockestate.furniture^
 ||t.store.rajanimd.com^
@@ -122825,6 +122846,7 @@
 ||t.vouchercloud.com^
 ||t.waalaxy.com^
 ||t.waqasqazi.com^
+||t.warframe.com^
 ||t.warlocksgym.com^
 ||t.warriorbabe.com^
 ||t.wasgeurtje.nl^
@@ -127995,6 +128017,7 @@
 ||trackresults.com^
 ||trackresults.net^
 ||trackrevenue.com^
+||trackright.com^
 ||trackrt.tictacbets.co.za^
 ||tracks.my.id^
 ||tracks.new-statement.com^
@@ -131082,6 +131105,7 @@
 ||vm-matomo.occitanie-en-scene.fr^
 ||vm.loveamberx.co.uk^
 ||vm.veramedico.com^
+||vm.volocars.com^
 ||vma.mts.ru^
 ||vmat.fanpass.co.uk^
 ||vmat.fanpass.es^
@@ -134216,6 +134240,7 @@
 ||zk.lydinge.com^
 ||zk.vrgaming.se^
 ||zk.zkond.se^
+||zk2cqb0r.com^
 ||zkds923.com^
 ||zkfwz.youngliving.com^
 ||zkgbp.fidodyrebutikk.com^

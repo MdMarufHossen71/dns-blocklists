@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-11-29 12:13 UTC
-# Entries: 1941 domain rules
+# Generated: 2026-11-30 14:01 UTC
+# Entries: 1940 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -165,9 +165,7 @@ authorizeddns.org
 autoipset.com
 autumnhillsapts.com
 avandns.com
-avrupa-atakoy.com
 avrupa-koru.com
-avrupaatakoy.com
 awiki.org
 ax.lt
 b0b.org
@@ -1380,6 +1378,7 @@ now-dns.net
 now-dns.org
 now.im
 nowddns.com
+ns01.biz
 ns01.info
 ns01.us
 ns02.biz

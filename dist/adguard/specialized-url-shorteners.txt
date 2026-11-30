@@ -2,7 +2,7 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-11-29 12:13 UTC
+! Generated: 2026-11-30 14:01 UTC
 ! Entries: 9723 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
@@ -798,6 +798,7 @@
 ||appurl.io^
 ||appwhats.in^
 ||apsense.cc^
+||aptg.tw^
 ||apticirl.com^
 ||aptly.co.za^
 ||aptsbyusu.com^
@@ -1299,6 +1300,7 @@
 ||bpk.id^
 ||bpl.kr^
 ||bpo.cloud^
+||bprl.site^
 ||br4.in^
 ||bra.lu^
 ||brad.blue^
@@ -1322,6 +1324,7 @@
 ||bridg.ee^
 ||bridge.dev^
 ||brief.ly^
+||briefen.me^
 ||brightestbeginning.me^
 ||brightsci.io^
 ||briidge.life^
@@ -1403,7 +1406,6 @@
 ||by.com.vn^
 ||by1.eu^
 ||by2.io^
-||bydqy.com^
 ||byebye.pro^
 ||byestar.com^
 ||byflexy.com^
@@ -1472,6 +1474,7 @@
 ||cartisbikur.com^
 ||casashort.live^
 ||cash4share.com^
+||cashncut.com^
 ||cashurl.win^
 ||casinoaktif.xyz^
 ||casinurl.io^
@@ -1911,6 +1914,7 @@
 ||cuts2.com^
 ||cutt.al^
 ||cutt.cx^
+||cutt.ee^
 ||cutt.eu^
 ||cutt.lol^
 ||cutt.ly^
@@ -2142,7 +2146,6 @@
 ||doburl.com^
 ||doc2link.vercel.app^
 ||dockr.ly^
-||docmti.id^
 ||docs.airship.com^
 ||docthem.link^
 ||dogelexus.win^
@@ -2610,6 +2613,7 @@
 ||flinkio.com^
 ||flip.it^
 ||fliplink.eu^
+||fliplink.io^
 ||fll.sh^
 ||fllk.io^
 ||fllw.link^
@@ -3174,6 +3178,7 @@
 ||haa.su^
 ||hab.cx^
 ||hadshq.com^
+||hadsucma.com^
 ||hala.li^
 ||halloit.eu^
 ||halobet.digital^
@@ -3370,7 +3375,6 @@
 ||hyperurl.co^
 ||hyperx.gg^
 ||hyser.mx^
-||hzmhk.com^
 ||i-ce.cm^
 ||i-d.co^
 ||i-mg.app^
@@ -4124,6 +4128,7 @@
 ||lib.ac^
 ||lib.cx^
 ||libertify.net^
+||lick.my^
 ||liebg.at^
 ||lien.babel.coop^
 ||lien.li^
@@ -4753,7 +4758,6 @@
 ||lsdl.es^
 ||lsem.help^
 ||lsh.care^
-||lshrt.com^
 ||lsn.to^
 ||lsoft.cloud^
 ||lstahl.link^
@@ -5076,7 +5080,6 @@
 ||mj.am^
 ||mjg.li^
 ||mjp88.online^
-||mk-live-webinar.com^
 ||mk.mutuum.com^
 ||mkecc.com^
 ||mki.my^
@@ -6805,7 +6808,6 @@
 ||share.goingsocial.gr^
 ||share.uplifted.ai^
 ||share2.io^
-||shareclicker.com^
 ||shareease.link^
 ||sharein.com^
 ||sharelinkpro.com^
@@ -7491,7 +7493,6 @@
 ||softyfy.com^
 ||sokrati.ru^
 ||solink.in^
-||solinks.com.br^
 ||solsn.se^
 ||sonoran.link^
 ||soo.gd^
@@ -8164,7 +8165,6 @@
 ||toolboxdaily.com^
 ||toolify.link^
 ||toolking.net^
-||toolkingo.com^
 ||tools.slipstick.com^
 ||tools.y99.in^
 ||toolsbyvasdijay.vercel.app^
@@ -9085,7 +9085,6 @@
 ||vt802.us^
 ||vtns.io^
 ||vtred.co^
-||vttje.top^
 ||vtu.cc^
 ||vu.fr^
 ||vugao.org^
@@ -9429,6 +9428,7 @@
 ||xrl.cz^
 ||xrl.in^
 ||xrl.us^
+||xronia.com^
 ||xrshort.eu^
 ||xshort.io^
 ||xsin.it^

@@ -269,7 +269,6 @@
           "conflicting_block": "haslundalsted.dk",
           "blocking_sources": [
             "adrules_china",
-            "hagezi_ultimate",
             "onehosts_xtra",
             "steven_black"
           ],
@@ -319,7 +318,6 @@
           "conflicting_block": "nhn.dk",
           "blocking_sources": [
             "adrules_china",
-            "hagezi_ultimate",
             "steven_black"
           ],
           "allows_covering_block": [
