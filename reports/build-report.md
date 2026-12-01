@@ -1,10 +1,10 @@
 # Build report
 
-- **Build timestamp:** 2026-11-30T14:01:54+00:00
-- **Duration:** 224.8s
+- **Build timestamp:** 2026-12-01T21:34:31+00:00
+- **Duration:** 162.6s
 - **Outputs:** 85
-- **Total generated entries:** 19,447,414
-- **Total generated size:** 403.90 MiB
+- **Total generated entries:** 19,254,040
+- **Total generated size:** 400.20 MiB
 - **Sources used:** 60
 
 ## Status
@@ -15,42 +15,42 @@ All safety guards passed. The generated files were published atomically.
 
 | Output | Format | Entries | Size (MiB) | Sources | File |
 | --- | --- | ---: | ---: | ---: | --- |
-| balanced | adguard | 241,150 | 5.45 | 5 | `adguard/balanced.txt` |
-| balanced | dnsmasq | 241,150 | 6.60 | 5 | `dnsmasq/balanced.txt` |
-| balanced | domains | 241,150 | 4.76 | 5 | `domains/balanced.txt` |
-| balanced | hosts | 241,150 | 6.60 | 5 | `hosts/balanced.txt` |
-| balanced | pihole | 241,150 | 4.76 | 5 | `pihole/balanced.txt` |
-| balanced | rpz | 241,150 | 6.60 | 5 | `rpz/balanced.zone` |
-| everything | adguard | 2,081,784 | 41.93 | 33 | `adguard/everything.txt` |
-| everything | domains | 2,081,189 | 35.96 | 33 | `domains/everything.txt` |
-| family | adguard | 654,524 | 13.81 | 19 | `adguard/family.txt` |
-| family | dnsmasq | 654,524 | 16.93 | 19 | `dnsmasq/family.txt` |
-| family | domains | 654,524 | 11.94 | 19 | `domains/family.txt` |
-| family | hosts | 654,524 | 16.93 | 19 | `hosts/family.txt` |
-| family | pihole | 654,524 | 11.94 | 19 | `pihole/family.txt` |
-| family | rpz | 654,524 | 16.93 | 19 | `rpz/family.zone` |
-| lite | adguard | 180,022 | 4.03 | 3 | `adguard/lite.txt` |
-| lite | dnsmasq | 180,022 | 4.89 | 3 | `dnsmasq/lite.txt` |
-| lite | domains | 180,022 | 3.51 | 3 | `domains/lite.txt` |
-| lite | hosts | 180,022 | 4.89 | 3 | `hosts/lite.txt` |
-| lite | pihole | 180,022 | 3.51 | 3 | `pihole/lite.txt` |
-| lite | rpz | 180,022 | 4.89 | 3 | `rpz/lite.zone` |
-| pro | adguard | 283,345 | 6.21 | 7 | `adguard/pro.txt` |
-| pro | dnsmasq | 283,345 | 7.56 | 7 | `dnsmasq/pro.txt` |
-| pro | domains | 283,345 | 5.40 | 7 | `domains/pro.txt` |
-| pro | hosts | 283,345 | 7.56 | 7 | `hosts/pro.txt` |
-| pro | pihole | 283,345 | 5.40 | 7 | `pihole/pro.txt` |
-| pro | rpz | 283,345 | 7.56 | 7 | `rpz/pro.zone` |
-| security | adguard | 985,552 | 20.26 | 11 | `adguard/security.txt` |
-| security | domains | 985,552 | 17.44 | 11 | `domains/security.txt` |
-| ultimate | adguard | 1,189,702 | 24.89 | 12 | `adguard/ultimate.txt` |
-| ultimate | domains | 1,189,702 | 21.48 | 12 | `domains/ultimate.txt` |
-| regional-china | adguard | 232,315 | 5.23 | 3 | `adguard/regional-china.txt` |
-| regional-china | domains | 232,286 | 4.57 | 3 | `domains/regional-china.txt` |
+| balanced | adguard | 241,667 | 5.46 | 5 | `adguard/balanced.txt` |
+| balanced | dnsmasq | 241,667 | 6.61 | 5 | `dnsmasq/balanced.txt` |
+| balanced | domains | 241,667 | 4.77 | 5 | `domains/balanced.txt` |
+| balanced | hosts | 241,667 | 6.61 | 5 | `hosts/balanced.txt` |
+| balanced | pihole | 241,667 | 4.77 | 5 | `pihole/balanced.txt` |
+| balanced | rpz | 241,667 | 6.61 | 5 | `rpz/balanced.zone` |
+| everything | adguard | 2,058,835 | 41.48 | 33 | `adguard/everything.txt` |
+| everything | domains | 2,058,240 | 35.57 | 33 | `domains/everything.txt` |
+| family | adguard | 657,615 | 13.86 | 19 | `adguard/family.txt` |
+| family | dnsmasq | 657,615 | 17.00 | 19 | `dnsmasq/family.txt` |
+| family | domains | 657,615 | 11.98 | 19 | `domains/family.txt` |
+| family | hosts | 657,615 | 17.00 | 19 | `hosts/family.txt` |
+| family | pihole | 657,615 | 11.98 | 19 | `pihole/family.txt` |
+| family | rpz | 657,615 | 17.00 | 19 | `rpz/family.zone` |
+| lite | adguard | 180,556 | 4.04 | 3 | `adguard/lite.txt` |
+| lite | dnsmasq | 180,556 | 4.90 | 3 | `dnsmasq/lite.txt` |
+| lite | domains | 180,556 | 3.52 | 3 | `domains/lite.txt` |
+| lite | hosts | 180,556 | 4.90 | 3 | `hosts/lite.txt` |
+| lite | pihole | 180,556 | 3.52 | 3 | `pihole/lite.txt` |
+| lite | rpz | 180,556 | 4.90 | 3 | `rpz/lite.zone` |
+| pro | adguard | 283,815 | 6.21 | 7 | `adguard/pro.txt` |
+| pro | dnsmasq | 283,815 | 7.57 | 7 | `dnsmasq/pro.txt` |
+| pro | domains | 283,815 | 5.40 | 7 | `domains/pro.txt` |
+| pro | hosts | 283,815 | 7.57 | 7 | `hosts/pro.txt` |
+| pro | pihole | 283,815 | 5.40 | 7 | `pihole/pro.txt` |
+| pro | rpz | 283,815 | 7.57 | 7 | `rpz/pro.zone` |
+| security | adguard | 955,527 | 19.58 | 11 | `adguard/security.txt` |
+| security | domains | 955,527 | 16.85 | 11 | `domains/security.txt` |
+| ultimate | adguard | 1,164,720 | 24.39 | 12 | `adguard/ultimate.txt` |
+| ultimate | domains | 1,164,720 | 21.06 | 12 | `domains/ultimate.txt` |
+| regional-china | adguard | 235,842 | 5.32 | 3 | `adguard/regional-china.txt` |
+| regional-china | domains | 235,813 | 4.64 | 3 | `domains/regional-china.txt` |
 | regional-indonesia | adguard | 130 | 0.00 | 1 | `adguard/regional-indonesia.txt` |
 | regional-indonesia | domains | 130 | 0.00 | 1 | `domains/regional-indonesia.txt` |
-| regional-korea | adguard | 941 | 0.02 | 2 | `adguard/regional-korea.txt` |
-| regional-korea | domains | 941 | 0.02 | 2 | `domains/regional-korea.txt` |
+| regional-korea | adguard | 942 | 0.02 | 2 | `adguard/regional-korea.txt` |
+| regional-korea | domains | 942 | 0.02 | 2 | `domains/regional-korea.txt` |
 | regional-other-regions | adguard | 2,077 | 0.05 | 6 | `adguard/regional-other-regions.txt` |
 | regional-other-regions | domains | 2,077 | 0.04 | 6 | `domains/regional-other-regions.txt` |
 | regional-turkey | adguard | 3,082 | 0.07 | 2 | `adguard/regional-turkey.txt` |
@@ -58,16 +58,16 @@ All safety guards passed. The generated files were published atomically.
 | regional-vietnam | adguard | 19,320 | 0.40 | 1 | `adguard/regional-vietnam.txt` |
 | regional-vietnam | domains | 19,320 | 0.35 | 1 | `domains/regional-vietnam.txt` |
 | specialized-abused-tlds | adguard | 446 | 0.02 | 1 | `adguard/specialized-abused-tlds.txt` |
-| specialized-adult-nsfw | adguard | 163,257 | 3.10 | 2 | `adguard/specialized-adult-nsfw.txt` |
-| specialized-adult-nsfw | domains | 163,257 | 2.63 | 2 | `domains/specialized-adult-nsfw.txt` |
+| specialized-adult-nsfw | adguard | 164,517 | 3.12 | 2 | `adguard/specialized-adult-nsfw.txt` |
+| specialized-adult-nsfw | domains | 164,517 | 2.65 | 2 | `domains/specialized-adult-nsfw.txt` |
 | specialized-dating | adguard | 1,439 | 0.03 | 1 | `adguard/specialized-dating.txt` |
 | specialized-dating | domains | 1,439 | 0.02 | 1 | `domains/specialized-dating.txt` |
-| specialized-doh-vpn-bypass | adguard | 16,619 | 0.33 | 1 | `adguard/specialized-doh-vpn-bypass.txt` |
-| specialized-doh-vpn-bypass | domains | 16,619 | 0.28 | 1 | `domains/specialized-doh-vpn-bypass.txt` |
-| specialized-dyndns | adguard | 1,940 | 0.03 | 1 | `adguard/specialized-dyndns.txt` |
-| specialized-dyndns | domains | 1,940 | 0.02 | 1 | `domains/specialized-dyndns.txt` |
-| specialized-gambling | adguard | 729,050 | 14.36 | 1 | `adguard/specialized-gambling.txt` |
-| specialized-gambling | domains | 729,050 | 12.28 | 1 | `domains/specialized-gambling.txt` |
+| specialized-doh-vpn-bypass | adguard | 16,627 | 0.33 | 1 | `adguard/specialized-doh-vpn-bypass.txt` |
+| specialized-doh-vpn-bypass | domains | 16,627 | 0.28 | 1 | `domains/specialized-doh-vpn-bypass.txt` |
+| specialized-dyndns | adguard | 1,943 | 0.03 | 1 | `adguard/specialized-dyndns.txt` |
+| specialized-dyndns | domains | 1,943 | 0.02 | 1 | `domains/specialized-dyndns.txt` |
+| specialized-gambling | adguard | 693,742 | 13.64 | 1 | `adguard/specialized-gambling.txt` |
+| specialized-gambling | domains | 693,742 | 11.66 | 1 | `domains/specialized-gambling.txt` |
 | specialized-gaming | adguard | 16 | 0.00 | 1 | `adguard/specialized-gaming.txt` |
 | specialized-gaming | domains | 16 | 0.00 | 1 | `domains/specialized-gaming.txt` |
 | specialized-native-apple | adguard | 99 | 0.01 | 1 | `adguard/specialized-native-apple.txt` |
@@ -90,8 +90,8 @@ All safety guards passed. The generated files were published atomically.
 | specialized-native-xiaomi | domains | 412 | 0.01 | 1 | `domains/specialized-native-xiaomi.txt` |
 | specialized-notifications | adguard | 446 | 0.01 | 1 | `adguard/specialized-notifications.txt` |
 | specialized-notifications | domains | 446 | 0.01 | 1 | `domains/specialized-notifications.txt` |
-| specialized-piracy | adguard | 66,425 | 1.45 | 1 | `adguard/specialized-piracy.txt` |
-| specialized-piracy | domains | 66,425 | 1.26 | 1 | `domains/specialized-piracy.txt` |
+| specialized-piracy | adguard | 64,367 | 1.40 | 1 | `adguard/specialized-piracy.txt` |
+| specialized-piracy | domains | 64,367 | 1.22 | 1 | `domains/specialized-piracy.txt` |
 | specialized-smart-tv | adguard | 139 | 0.01 | 1 | `adguard/specialized-smart-tv.txt` |
 | specialized-smart-tv | domains | 137 | 0.00 | 1 | `domains/specialized-smart-tv.txt` |
 | specialized-social-google | adguard | 3,147 | 0.08 | 1 | `adguard/specialized-social-google.txt` |
@@ -107,9 +107,9 @@ All safety guards passed. The generated files were published atomically.
 | --- | --- | ---: | ---: | --- |
 | `abpindo` | fresh | 130 | — | GPL-3.0-or-later OR CC-BY-SA-3.0 |
 | `abpvn` | fresh | 19,327 | — | GPL-3.0-only |
-| `adguard_dns_filter` | fresh | 194,835 | — | GPL-3.0-only |
-| `adguard_popup_hosts` | fresh | 1,042 | — | GPL-3.0-only |
-| `adrules_china` | fresh | 216,792 | — | 0BSD |
+| `adguard_dns_filter` | fresh | 198,330 | — | GPL-3.0-only |
+| `adguard_popup_hosts` | fresh | 1,043 | — | GPL-3.0-only |
+| `adrules_china` | fresh | 219,438 | — | 0BSD |
 | `anti_ad_china` | fresh | 99,951 | — | MIT |
 | `awavenue` | fresh | 978 | — | GPL-3.0-only |
 | `cert_polska` | disabled | 0 | — | Unknown |
@@ -120,16 +120,16 @@ All safety guards passed. The generated files were published atomically.
 | `dandelion_notifications` | fresh | 446 | — | Dandelicence-1.4 |
 | `easylist_hebrew` | disabled | 0 | — | Unknown |
 | `easylist_lithuania` | fresh | 54 | — | GPL-3.0-only |
-| `filterslist_ko` | fresh | 404 | — | GPL-3.0-only |
+| `filterslist_ko` | fresh | 405 | — | GPL-3.0-only |
 | `frellwit_swedish` | fresh | 1,158 | — | GPL-3.0-only |
 | `hacked_malware_sites` | disabled | 0 | — | MIT |
-| `hagezi_anti_piracy` | fresh | 66,427 | — | GPL-3.0-only |
-| `hagezi_badware_hoster` | fresh | 1,406 | — | GPL-3.0-only |
+| `hagezi_anti_piracy` | fresh | 64,369 | — | GPL-3.0-only |
+| `hagezi_badware_hoster` | fresh | 1,409 | — | GPL-3.0-only |
 | `hagezi_dns_rebind` | disabled | 0 | — | GPL-3.0-only |
-| `hagezi_doh_vpn_bypass` | fresh | 16,619 | — | GPL-3.0-only |
-| `hagezi_dyndns` | fresh | 1,940 | — | GPL-3.0-only |
-| `hagezi_gambling` | fresh | 729,050 | — | GPL-3.0-only |
-| `hagezi_gambling_mini` | fresh | 53,051 | — | GPL-3.0-only |
+| `hagezi_doh_vpn_bypass` | fresh | 16,627 | — | GPL-3.0-only |
+| `hagezi_dyndns` | fresh | 1,943 | — | GPL-3.0-only |
+| `hagezi_gambling` | fresh | 693,742 | — | GPL-3.0-only |
+| `hagezi_gambling_mini` | fresh | 54,148 | — | GPL-3.0-only |
 | `hagezi_native_apple` | fresh | 99 | — | GPL-3.0-only |
 | `hagezi_native_huawei` | fresh | 147 | — | GPL-3.0-only |
 | `hagezi_native_lgwebos` | fresh | 462 | — | GPL-3.0-only |
@@ -138,42 +138,42 @@ All safety guards passed. The generated files were published atomically.
 | `hagezi_native_vivo` | fresh | 304 | — | GPL-3.0-only |
 | `hagezi_native_winoffice` | fresh | 411 | — | GPL-3.0-only |
 | `hagezi_native_xiaomi` | fresh | 412 | — | GPL-3.0-only |
-| `hagezi_normal` | fresh | 179,620 | — | GPL-3.0-only |
+| `hagezi_normal` | fresh | 180,155 | — | GPL-3.0-only |
 | `hagezi_nosafesearch` | fresh | 102 | — | GPL-3.0-only |
-| `hagezi_nsfw` | fresh | 102,616 | — | GPL-3.0-only |
-| `hagezi_pro` | fresh | 224,421 | — | GPL-3.0-only |
-| `hagezi_pro_plus` | fresh | 240,544 | — | GPL-3.0-only |
+| `hagezi_nsfw` | fresh | 103,860 | — | GPL-3.0-only |
+| `hagezi_pro` | fresh | 225,121 | — | GPL-3.0-only |
+| `hagezi_pro_plus` | fresh | 241,190 | — | GPL-3.0-only |
 | `hagezi_referral_whitelist` | not_used | 0 | — | GPL-3.0-only |
 | `hagezi_spam_tlds` | fresh | 446 | — | GPL-3.0-only |
-| `hagezi_tif` | fresh | 880,281 | — | GPL-3.0-only |
-| `hagezi_ultimate` | fresh | 270,016 | — | GPL-3.0-only |
+| `hagezi_tif` | fresh | 850,178 | — | GPL-3.0-only |
+| `hagezi_ultimate` | fresh | 275,347 | — | GPL-3.0-only |
 | `hagezi_urlshortener` | fresh | 9,723 | — | GPL-3.0-only |
 | `hufilter` | fresh | 92 | — | CC-BY-4.0 |
 | `macedonian` | fresh | 210 | — | Custom-permission |
 | `no_google` | fresh | 3,147 | — | Unlicense |
 | `nocoin` | fresh | 312 | — | MIT |
-| `oisd_big` | fresh | 219,933 | — | GPL-3.0-only |
+| `oisd_big` | fresh | 212,179 | — | GPL-3.0-only |
 | `oisd_small` | not_used | 0 | — | GPL-3.0-only |
 | `onehosts_lite` | not_used | 0 | — | MPL-2.0 |
 | `onehosts_xtra` | fresh | 785,851 | — | MPL-2.0 |
 | `persianblocker` | fresh | 257 | — | AGPL-3.0-only |
-| `peter_lowe` | fresh | 3,569 | — | Custom-permission |
-| `phishing_army` | fresh | 147,010 | — | Custom-open-access |
-| `phishing_filter` | fresh | 16,172 | — | MIT |
+| `peter_lowe` | fresh | 3,572 | — | Custom-permission |
+| `phishing_army` | fresh | 146,927 | — | Custom-open-access |
+| `phishing_filter` | fresh | 15,980 | — | MIT |
 | `polish_pihole` | disabled | 0 | — | CC-BY-NC-SA-4.0 |
-| `scamblocklist` | fresh | 921 | — | MIT |
+| `scamblocklist` | fresh | 922 | — | MIT |
 | `shadowwhisperer_dating` | fresh | 1,439 | — | Unlicense |
 | `shadowwhisperer_malware` | fresh | 29,554 | — | Unlicense |
 | `shadowwhisperer_tracking` | fresh | 134,452 | — | Unlicense |
 | `smart_tv` | fresh | 151 | — | MIT |
 | `stalkerware` | fresh | 929 | — | CC-BY-4.0 |
-| `steven_black` | fresh | 81,681 | — | MIT |
+| `steven_black` | fresh | 80,614 | — | MIT |
 | `steven_black_porn` | fresh | 76,742 | — | MIT |
 | `turk_adlist` | fresh | 1,213 | — | CC-BY-SA-3.0 |
 | `turkish_ad_hosts` | fresh | 2,070 | — | GPL-3.0-only |
 | `ublock_badware` | fresh | 1,129 | — | GPL-3.0-only |
 | `ukrainian_security_filter` | disabled | 0 | — | Unknown |
-| `urlhaus` | fresh | 2,305 | — | MIT |
+| `urlhaus` | fresh | 2,314 | — | MIT |
 | `youslist` | fresh | 625 | — | CC-BY-4.0 |
 
 ## Safety guards
