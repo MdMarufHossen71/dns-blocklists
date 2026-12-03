@@ -2,8 +2,8 @@
 # dns-blocklists — Tracking / telemetry (specialized)
 # Format: Domains
 # Profile: specialized-tracking
-# Generated: 2026-12-01 21:34 UTC
-# Entries: 134431 domain rules
+# Generated: 2026-12-03 02:41 UTC
+# Entries: 134436 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -46378,6 +46378,7 @@ icmib.com
 icmiwe.tacticalthreads.co.uk
 icn2.cat
 icnrt3trk.com
+icon.eu.avdomnd.com
 iconmediapixel.com
 iconosquare.com
 icontrackr.com
@@ -58230,6 +58231,7 @@ lvjfz.eastonpress.com
 lvngt.representclo.com
 lvohyk.bookingcar.su
 lvpzpk.friendsdiaper.in
+lvsptrack.com
 lvula.4joypaddles.com
 lvvhp.focl.com
 lw94trk.com
@@ -64570,6 +64572,7 @@ metricool.com
 metrics-a.wbx2.com
 metrics-api.data.frontapp.com
 metrics-api.dimensions.ai
+metrics-bunny.net
 metrics-cbslocal-com.cdn.ampproject.org
 metrics-cns.panasonic.com
 metrics-collector.tidio.co
@@ -124849,6 +124852,7 @@ tj.6512624.xyz
 tj.makeding.com
 tj.misew.top
 tj.moe.sale
+tj.ncmamah.top
 tj.xn4.net
 tj.zhanqi.tv
 tj66789.com
@@ -127249,6 +127253,7 @@ tracking.etidning.vastgotabladet.se
 tracking.etidning.vetlandaposten.se
 tracking.etidning.vlt.se
 tracking.etidning.vn.se
+tracking.eu.erdwas.com
 tracking.eurocorporation.it
 tracking.ev-remarketing.com
 tracking.evestment.com

@@ -2,7 +2,7 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-01 21:34 UTC
+# Generated: 2026-12-03 02:41 UTC
 # Entries: 1943 domain rules
 # Exceptions applied: 42
 # Risk level: medium
@@ -765,7 +765,6 @@ from-wv.com
 from-wy.com
 ftp.sh
 ftp1.biz
-ftp21.net
 ftpaccess.cc
 ftpserver.biz
 fuettertdasnetz.de
@@ -1547,6 +1546,7 @@ recyclesolutionsllc.com
 redirectme.net
 redundantdns.com
 reijn.org
+remoteaccess.me
 remotecam.nu
 remotewire.net
 resolve.bar

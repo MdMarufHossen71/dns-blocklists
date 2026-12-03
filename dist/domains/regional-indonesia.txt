@@ -2,8 +2,8 @@
 # dns-blocklists — Indonesia (regional)
 # Format: Domains
 # Profile: regional-indonesia
-# Generated: 2026-12-01 21:34 UTC
-# Entries: 130 domain rules
+# Generated: 2026-12-03 02:41 UTC
+# Entries: 131 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -111,6 +111,7 @@ mesiniklan.andipublisher.com
 moneyfree.co
 motionless-bus.com
 mousheen.net
+newrevive.detik.com
 nf.diamberproetid.com
 offdeck.telkomsel.com
 openadserving.com
