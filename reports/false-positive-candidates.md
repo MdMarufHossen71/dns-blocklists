@@ -24,8 +24,8 @@ Most affected popular domains:
 
 | Popular domain | Candidates |
 | --- | ---: |
-| `cloudfront.net` | 1999 |
-| `amazonaws.com` | 701 |
+| `cloudfront.net` | 1998 |
+| `amazonaws.com` | 703 |
 | `xiaomi.com` | 210 |
 | `microsoft.com` | 98 |
 | `live.com` | 86 |
@@ -49,52 +49,52 @@ Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d2byrpuyl3x3q4.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `rnymohjs.telemetry.connect.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `d21rpkgy8pahcu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `analytics-attribution-va.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro |
-| `rog-telemetry-api-dndmh0bge9ggbqeq.canadacentral-01.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro |
-| `pgtus6-powerpoint-telemetry-vip.officeapps.live.com` | `live.com` | subdomain | hagezi_pro |
-| `d3rr3d0n31t48m.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `analytics-lb-543187732.eu-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `webpublic.substack.com` | `substack.com` | subdomain | hagezi_pro |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
-| `hwa.his.huawei.com` | `huawei.com` | subdomain | hagezi_pro |
-| `d1igvjcl1gjs62.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `d370pv1i0ks4ah.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `d1mkq4fbm7j30i.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `sdkconfig.rus.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
-| `adserver-1277986481.ap-northeast-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `d2kdl5wcwrtj90.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `tracker-alb-958500657.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `freshatl.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `d2eyuq8th0eqll.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `events.reddit.com` | `reddit.com` | subdomain | hagezi_pro |
-| `nw-umwatson.events.data.microsoft.com` | `microsoft.com` | subdomain | hagezi_pro |
-| `admob.google.com` | `google.com` | subdomain | hagezi_pro |
-| `daq0d0aotgq0f.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `content-analyticsadmin.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro |
-| `sk.tv.global.mi.com` | `mi.com` | subdomain | hagezi_pro |
-| `dczhbhtz52fpi.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `pixel-1891467427.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
-| `d27x580xb9ao1l.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `mon.n.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
-| `ads-useast2a.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro |
-| `d2u2lv2h6u18yc.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
-| `esc-visio-telemetry.officeapps.live.com` | `live.com` | subdomain | hagezi_pro |
-| `package.box.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
-| `d3eksfxlf7bv9h.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `webanalytics-front-api-beyable-prod.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro |
+| `d2o5idwacg3gyw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d1uw69x4c2zrim.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `diagnostics.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro |
+| `ei.monday.com` | `monday.com` | subdomain | hagezi_pro |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d1180od816jent.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d3kuse4dk8esyh.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro, phishing_filter |
+| `d145ghnzqbsasr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d1ap9gbbf77h85.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `dfgftt4ecf1of.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `tvboss.pandora.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
+| `apiproxy-log-nlb-0dbe90394fe752bf.elb.us-west-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
+| `d37ax1qs52h69r.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `metric.trello.com` | `trello.com` | subdomain | hagezi_pro |
+| `gg.google.com` | `google.com` | subdomain | hagezi_pro |
+| `d1yh10k4hi0fgx.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `ph-miuilog.sms.intl.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
+| `d2t47qpr8mdhkz.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `qr-r-c72786f9.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | phishing_filter |
+| `d2keqa7g0xnve6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `3rdupgrade.pandora.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro |
+| `visio-telemetry.officeapps.live.com` | `live.com` | subdomain | hagezi_pro |
+| `d2g6dhcga4weul.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d2lzu2a5ishr7o.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d3kyk5bao1crtw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d2byenqwec055q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `dep-analytics-one-production-bc2f3a635b2ee456.elb.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
+| `apiproxy-logging-s1-4a8c8a852b854f84.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
+| `dl4d3y1ajyv3q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `sca.samsung.com` | `samsung.com` | subdomain | hagezi_pro |
+| `analytics-ttp2.us.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `d2483bverkkvsp.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro |
+| `firebaselogging-pa.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro |
+| `mailmunch.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro |
 
 ## everything
 
-- Candidates: 7774
+- Candidates: 7816
 - exact popular domain: 2
-- subdomain of popular: 7772
+- subdomain of popular: 7814
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -102,11 +102,11 @@ Most affected popular domains:
 
 | Popular domain | Candidates |
 | --- | ---: |
-| `cloudfront.net` | 2581 |
-| `amazonaws.com` | 1926 |
+| `cloudfront.net` | 2622 |
+| `amazonaws.com` | 1918 |
 | `googleapis.com` | 568 |
 | `xiaomi.com` | 272 |
-| `azure.com` | 233 |
+| `azure.com` | 232 |
 | `azurewebsites.net` | 186 |
 | `microsoft.com` | 178 |
 | `windows.com` | 120 |
@@ -127,52 +127,52 @@ Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `appdatas.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate, onehosts_xtra |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate, onehosts_xtra |
-| `5130123608-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate, onehosts_xtra |
-| `pop-lva1.perf.linkedin.com` | `linkedin.com` | subdomain | onehosts_xtra |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `perfopsrumapi.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate |
+| `app-dimensiona.s3.sa-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
+| `workspaces-client-logs-prod-fra.s3.eu-central-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `clarity-ingest-eus-d-sc.eastus.cloudapp.azure.com` | `azure.com` | subdomain | hagezi_ultimate |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `lf0-ad-ba-private-sg.tiktok.com` | `tiktok.com` | subdomain | hagezi_ultimate |
+| `t7.market.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
+| `syndication.x.com` | `x.com` | subdomain | hagezi_ultimate, onehosts_xtra |
+| `posthog.slack.com` | `slack.com` | subdomain | hagezi_ultimate |
+| `cdn-aimi.akamaized.net` | `akamaized.net` | subdomain | onehosts_xtra |
+| `snowplow-collector-v2-1063451203.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate, onehosts_xtra |
+| `d1rsh847opos9y.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `test.ad.xiaomi.com` | `xiaomi.com` | subdomain | awavenue, steven_black |
 | `performanceparameters.googleapis.com` | `googleapis.com` | subdomain | hagezi_ultimate, onehosts_xtra |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_ultimate |
-| `5rjmpws5csezv.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate, onehosts_xtra |
-| `d3q5i0g1zfzd69.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
-| `webview-link.s3-website.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `piwik-bz.apple.com` | `apple.com` | subdomain | hagezi_ultimate |
-| `images.partnersupport.samsung.com` | `samsung.com` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_ultimate, onehosts_xtra |
-| `matomo-lb-1189108675.us-east-2.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `d1i2v9a8xom2hy.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
-| `vn-adtech-prod-us-east-1-backend-creative.s3.ap-northeast-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `prod-analytics-api-1407320161.ap-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `cdn-guile.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate, onehosts_xtra, steven_black |
-| `d2adxpv8ev13tq.cloudfront.net` | `cloudfront.net` | subdomain | onehosts_xtra |
-| `d19y03yc9s7c1c.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
-| `prod-metrics-nar-com-1-1072653666.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `snaptu-d.facebook.com` | `facebook.com` | subdomain | onehosts_xtra |
-| `counter-mdpr.freetls.fastly.net` | `fastly.net` | subdomain | onehosts_xtra |
-| `papercups.s3.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | onehosts_xtra |
-| `stats-opencmp-net-1497909053.eu-central-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `acapros-app.s3-us-west-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `uconnect-alb-greylabel-688203775.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `d2m6mzhbzc72b5.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `d10zqflh5ol9cq.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `adserver-clarium-446793891.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | steven_black |
+| `d3ngt858zasqwf.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `locationhistoryaggregates-pa.googleapis.com` | `googleapis.com` | subdomain | hagezi_ultimate |
+| `d38b9p5p6tfonb.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
 | `pagead.google.com` | `google.com` | subdomain | abpvn, adrules_china, anti_ad_china |
-| `aan.amazon.com` | `amazon.com` | subdomain | abpvn, adguard_dns_filter, adrules_china, anti_ad_china, hagezi_ultimate, onehosts_xtra, steven_black, turkish_ad_hosts |
-| `wd-prod-cp-eu-north-2-fe.northeurope.cloudapp.azure.com` | `azure.com` | subdomain | onehosts_xtra |
-| `c3-bgp.pandora.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
-| `aax-eu-dub.amazon.com` | `amazon.com` | subdomain | anti_ad_china, peter_lowe, steven_black |
-| `d35vb5cccm4xzp.cloudfront.net` | `cloudfront.net` | subdomain | onehosts_xtra |
-| `dgyrizngtcfck.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
-| `d17ndjuagurpsr.cloudfront.net` | `cloudfront.net` | subdomain | onehosts_xtra |
-| `dh8azcl753e1e.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
-| `d1tru86qrby720.cloudfront.net` | `cloudfront.net` | subdomain | abpvn, adguard_dns_filter, adrules_china, hagezi_ultimate, oisd_big, onehosts_xtra |
-| `alfabankua.zendesk.com` | `zendesk.com` | subdomain | hagezi_ultimate |
-| `email.teamable.doordash.com` | `doordash.com` | subdomain | onehosts_xtra |
-| `cdj-dap.s3-ap-northeast-1.amazonaws.com` | `amazonaws.com` | subdomain | adguard_dns_filter, hagezi_ultimate, oisd_big, onehosts_xtra |
-| `d1n3g6gayr311x.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
+| `d5nxst8fruw4z.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate, onehosts_xtra, steven_black, turkish_ad_hosts |
+| `extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
+| `d1hl7ya5ggieq0.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `track-visit.monday.com` | `monday.com` | subdomain | adrules_china, anti_ad_china, hagezi_ultimate, oisd_big, onehosts_xtra |
+| `seedapp-creative.s3.amazonaws.com` | `amazonaws.com` | subdomain | adguard_dns_filter, hagezi_ultimate, oisd_big, steven_black |
+| `hk2sch130021518.wns.windows.com` | `windows.com` | subdomain | adrules_china, anti_ad_china |
+| `d.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate, oisd_big |
+| `powerpoint-logs-385759858167.s3.eu-central-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `advertising.staging.walmart.com` | `walmart.com` | subdomain | hagezi_ultimate |
+| `d3rjsaqi5btg9e.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d6l5p6w9iib9r.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, onehosts_xtra, shadowwhisperer_malware |
+| `d2cmh8xu3ncrj2.cloudfront.net` | `cloudfront.net` | subdomain | adguard_dns_filter, adrules_china, anti_ad_china, hagezi_tif, hagezi_ultimate, oisd_big, shadowwhisperer_malware |
+| `id.l.google.com` | `google.com` | subdomain | hagezi_ultimate |
+| `adserver-clarium-1718981494.us-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | steven_black |
 
 ## family
 
-- Candidates: 5883
+- Candidates: 5889
 - exact popular domain: 6
-- subdomain of popular: 5877
+- subdomain of popular: 5883
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -180,14 +180,14 @@ Most affected popular domains:
 
 | Popular domain | Candidates |
 | --- | ---: |
-| `cloudfront.net` | 2739 |
-| `amazonaws.com` | 1173 |
+| `cloudfront.net` | 2738 |
+| `amazonaws.com` | 1172 |
 | `googleapis.com` | 496 |
 | `xiaomi.com` | 209 |
 | `azurewebsites.net` | 136 |
 | `microsoft.com` | 121 |
 | `live.com` | 89 |
-| `azure.com` | 69 |
+| `azure.com` | 68 |
 | `fastly.net` | 66 |
 | `mi.com` | 58 |
 | `akamaized.net` | 45 |
@@ -198,59 +198,59 @@ Most affected popular domains:
 | `samsung.com` | 38 |
 | `linkedin.com` | 34 |
 | `reddit.com` | 26 |
+| `epicgames.com` | 25 |
 | `hubspot.com` | 18 |
-| `epicgames.com` | 14 |
 
 Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | dandelion_antimalware, hagezi_pro_plus, ublock_badware |
-| `appdatas.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `analytics-attribution-va.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro_plus |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d1b3llzbo1rqxo.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `5130123608-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
-| `tracker-alb-958500657.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `6783194258-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d145ghnzqbsasr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d1ap9gbbf77h85.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `d2keqa7g0xnve6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `dg0o85eobdnuh.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `news-abroad.vivo.com` | `vivo.com` | subdomain | hagezi_pro_plus |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `5213958333-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
+| `d1cu1v8rtmkdap.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `clarity-ingest-eus-d-sc.eastus.cloudapp.azure.com` | `azure.com` | subdomain | hagezi_pro_plus |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `dqwow4xvbctco.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `d1nmhytiylvrwa.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `caidenhashuzz.global.ssl.fastly.net` | `fastly.net` | subdomain | hagezi_doh_vpn_bypass |
+| `8992548939-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
+| `images.frbusiness.samsung.com` | `samsung.com` | subdomain | hagezi_pro_plus |
+| `lf0-ad-ba-private-sg.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro_plus |
+| `d1mib12jcgwmnv.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `screenmonitor.s3.us-west-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `t7.market.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
+| `d21lp3bv4cvrq0.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `8862512280-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
+| `syndication.x.com` | `x.com` | subdomain | hagezi_pro_plus |
+| `posthog.slack.com` | `slack.com` | subdomain | hagezi_pro_plus |
+| `snowplow-collector-v2-1063451203.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `d1rsh847opos9y.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `dm50eugvywuiu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `1250425534-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
 | `performanceparameters.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
-| `adsensehost.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
-| `d3cgrdb8z2q375.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `ads-useast2a.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro_plus |
-| `d2u2lv2h6u18yc.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `5rjmpws5csezv.akamaized.net` | `akamaized.net` | subdomain | hagezi_pro_plus |
-| `d1vp0lv1dmm4hk.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
-| `k8s-sentry-sentry-959ccfd368-297275654.eu-central-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d3q5i0g1zfzd69.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `piwik-bz.apple.com` | `apple.com` | subdomain | hagezi_pro_plus |
-| `d560g3bzhkqrf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
-| `d2oxs0429n9gfd.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `images.partnersupport.samsung.com` | `samsung.com` | subdomain | hagezi_pro_plus |
-| `matomo-lb-1189108675.us-east-2.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `video.intl.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
-| `d1i2v9a8xom2hy.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `vn-adtech-prod-us-east-1-backend-creative.s3.ap-northeast-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `5261286564-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | phishing_army |
-| `d3mr7y154d2qg5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `d2jgp81mjwggyr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `prod-analytics-api-1407320161.ap-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `cdn-guile.akamaized.net` | `akamaized.net` | subdomain | hagezi_pro_plus |
-| `vn-adtech-beta-us-east-1-cortex.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `gb.tv.global.mi.com` | `mi.com` | subdomain | hagezi_pro_plus |
-| `d19y03yc9s7c1c.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `d301cxwfymy227.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `d2a80scaiwzqau.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `prod-metrics-nar-com-1-1072653666.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d18xcs94twaq85.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `test-permission-check-invalid-name-05b4b6e9.s3-website.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | phishing_army |
+| `d1dbv7zooc4378.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_doh_vpn_bypass |
+| `d2m6mzhbzc72b5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d10zqflh5ol9cq.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d3ngt858zasqwf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d38b9p5p6tfonb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d2rsvcm1r8uvmf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d39w0kom5uu14t.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
 
 ## lite
 
-- Candidates: 3207
+- Candidates: 3208
 - exact popular domain: 0
-- subdomain of popular: 3207
+- subdomain of popular: 3208
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -260,7 +260,7 @@ Most affected popular domains:
 | --- | ---: |
 | `cloudfront.net` | 1985 |
 | `amazonaws.com` | 579 |
-| `xiaomi.com` | 71 |
+| `xiaomi.com` | 72 |
 | `mi.com` | 50 |
 | `azurewebsites.net` | 46 |
 | `samsung.com` | 40 |
@@ -283,52 +283,52 @@ Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d2byrpuyl3x3q4.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d21rpkgy8pahcu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `analytics-attribution-va.tiktok.com` | `tiktok.com` | subdomain | hagezi_normal |
-| `rog-telemetry-api-dndmh0bge9ggbqeq.canadacentral-01.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_normal |
-| `d3rr3d0n31t48m.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `analytics-lb-543187732.eu-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `webpublic.substack.com` | `substack.com` | subdomain | hagezi_normal |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_normal |
-| `hwa.his.huawei.com` | `huawei.com` | subdomain | hagezi_normal |
-| `d1igvjcl1gjs62.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d370pv1i0ks4ah.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d1mkq4fbm7j30i.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `sdkconfig.rus.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_normal |
-| `adserver-1277986481.ap-northeast-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `d2kdl5wcwrtj90.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `tracker-alb-958500657.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `freshatl.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_normal |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d2eyuq8th0eqll.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `events.reddit.com` | `reddit.com` | subdomain | hagezi_normal |
-| `daq0d0aotgq0f.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `dczhbhtz52fpi.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `d27x580xb9ao1l.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `ads-useast2a.tiktok.com` | `tiktok.com` | subdomain | hagezi_normal |
-| `d2u2lv2h6u18yc.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `package.box.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_normal |
-| `d3eksfxlf7bv9h.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `eu-countly-elb-1457848585.eu-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `d2dq2ahtl5zl1z.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `weather-analytics-events.apple.com` | `apple.com` | subdomain | hagezi_normal |
-| `eventcollectorv2-1131000179.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `d1q7pknmpq2wkm.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `app-fnsp-matomo-analytics-prod.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_normal |
-| `d2d8qsxiai9qwj.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
-| `vn-adtech-beta-us-east-1-ad-quality.s3.ap-northeast-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
-| `d3mzokty951c5w.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2o5idwacg3gyw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `webanalytics-front-api-beyable-prod.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_normal |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d1uw69x4c2zrim.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `diagnostics.googleapis.com` | `googleapis.com` | subdomain | hagezi_normal |
+| `ei.monday.com` | `monday.com` | subdomain | hagezi_normal |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d1180od816jent.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d3kuse4dk8esyh.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d145ghnzqbsasr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d1ap9gbbf77h85.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `dfgftt4ecf1of.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `adobemetrics.okta.com` | `okta.com` | subdomain | hagezi_normal |
+| `apiproxy-log-nlb-0dbe90394fe752bf.elb.us-west-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
+| `d37ax1qs52h69r.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `metric.trello.com` | `trello.com` | subdomain | hagezi_normal |
+| `d1yh10k4hi0fgx.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2t47qpr8mdhkz.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2keqa7g0xnve6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2g6dhcga4weul.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `target-us.samsung.com` | `samsung.com` | subdomain | hagezi_normal |
+| `d2lzu2a5ishr7o.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d3kyk5bao1crtw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2byenqwec055q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `dep-analytics-one-production-bc2f3a635b2ee456.elb.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
+| `apiproxy-logging-s1-4a8c8a852b854f84.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
+| `dl4d3y1ajyv3q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `sca.samsung.com` | `samsung.com` | subdomain | hagezi_normal |
+| `analytics-ttp2.us.tiktok.com` | `tiktok.com` | subdomain | hagezi_normal |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d2483bverkkvsp.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `mailmunch.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
+| `dh4694oqun6pp.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `prod-pod5-dvc-telemetry-podlbalb-1565820981.us-west-2.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_normal |
+| `d1ftkft7iiluq6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d1nmhytiylvrwa.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
+| `d15skjf5hy9xr6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_normal |
 
 ## pro
 
-- Candidates: 4464
+- Candidates: 4472
 - exact popular domain: 2
-- subdomain of popular: 4462
+- subdomain of popular: 4470
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -337,12 +337,12 @@ Most affected popular domains:
 | Popular domain | Candidates |
 | --- | ---: |
 | `cloudfront.net` | 2127 |
-| `amazonaws.com` | 939 |
+| `amazonaws.com` | 940 |
 | `xiaomi.com` | 209 |
 | `azurewebsites.net` | 128 |
 | `microsoft.com` | 120 |
 | `live.com` | 89 |
-| `azure.com` | 66 |
+| `azure.com` | 65 |
 | `mi.com` | 58 |
 | `googleapis.com` | 50 |
 | `akamaized.net` | 44 |
@@ -352,61 +352,61 @@ Most affected popular domains:
 | `google.com` | 37 |
 | `samsung.com` | 37 |
 | `linkedin.com` | 34 |
+| `epicgames.com` | 25 |
 | `reddit.com` | 25 |
 | `fastly.net` | 21 |
 | `hubspot.com` | 18 |
-| `epicgames.com` | 14 |
 
 Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d2byrpuyl3x3q4.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | dandelion_antimalware, hagezi_pro_plus |
-| `appdatas.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `cybermicto768jubileejhsye6yt6543.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | dandelion_antimalware |
-| `d21rpkgy8pahcu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `analytics-attribution-va.tiktok.com` | `tiktok.com` | subdomain | hagezi_pro_plus |
-| `rog-telemetry-api-dndmh0bge9ggbqeq.canadacentral-01.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro_plus |
-| `pgtus6-powerpoint-telemetry-vip.officeapps.live.com` | `live.com` | subdomain | hagezi_pro_plus |
-| `d3rr3d0n31t48m.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d1b3llzbo1rqxo.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `analytics-lb-543187732.eu-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `webpublic.substack.com` | `substack.com` | subdomain | hagezi_pro_plus |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
-| `hwa.his.huawei.com` | `huawei.com` | subdomain | hagezi_pro_plus |
-| `d1igvjcl1gjs62.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `d370pv1i0ks4ah.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `d1mkq4fbm7j30i.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `sdkconfig.rus.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
-| `adserver-1277986481.ap-northeast-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `d2kdl5wcwrtj90.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `tracker-alb-958500657.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `freshatl.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro_plus |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `d2eyuq8th0eqll.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `events.reddit.com` | `reddit.com` | subdomain | hagezi_pro_plus |
-| `nw-umwatson.events.data.microsoft.com` | `microsoft.com` | subdomain | hagezi_pro_plus |
-| `admob.google.com` | `google.com` | subdomain | hagezi_pro_plus |
-| `daq0d0aotgq0f.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `performanceparameters.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
-| `zaklkqsdiughwxcuiwiiuqsdqsd.s3.ap-southeast-1.amazonaws.com` | `amazonaws.com` | subdomain | shadowwhisperer_malware |
-| `content-analyticsadmin.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
-| `sk.tv.global.mi.com` | `mi.com` | subdomain | hagezi_pro_plus |
-| `dczhbhtz52fpi.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `pixel-1891467427.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
-| `adsensehost.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
-| `d27x580xb9ao1l.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
-| `mon.n.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
+| `webanalytics-front-api-beyable-prod.azurewebsites.net` | `azurewebsites.net` | subdomain | hagezi_pro_plus |
+| `d2o5idwacg3gyw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `d1uw69x4c2zrim.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `diagnostics.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
+| `ei.monday.com` | `monday.com` | subdomain | hagezi_pro_plus |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d1180od816jent.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `d3kuse4dk8esyh.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, phishing_filter |
+| `d145ghnzqbsasr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d1ap9gbbf77h85.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `dfgftt4ecf1of.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `tvboss.pandora.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
+| `apiproxy-log-nlb-0dbe90394fe752bf.elb.us-west-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `d37ax1qs52h69r.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `metric.trello.com` | `trello.com` | subdomain | hagezi_pro_plus |
+| `gg.google.com` | `google.com` | subdomain | hagezi_pro_plus |
+| `d1yh10k4hi0fgx.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `ph-miuilog.sms.intl.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
+| `d2t47qpr8mdhkz.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d4el4parm0zb3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `qr-r-c72786f9.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | phishing_filter |
+| `d2keqa7g0xnve6.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `eu-r-teams.events.data.microsoft.com` | `microsoft.com` | subdomain | hagezi_pro_plus |
+| `3rdupgrade.pandora.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_pro_plus |
+| `visio-telemetry.officeapps.live.com` | `live.com` | subdomain | hagezi_pro_plus |
+| `mpk-ads.s3.eu-north-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `d2g6dhcga4weul.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `news-abroad.vivo.com` | `vivo.com` | subdomain | hagezi_pro_plus |
+| `adexchangebuyer.googleapis.com` | `googleapis.com` | subdomain | hagezi_pro_plus |
+| `analytics-vipui-alb-659721234.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `d2lzu2a5ishr7o.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d3kyk5bao1crtw.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `d2byenqwec055q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_pro_plus, shadowwhisperer_malware |
+| `dep-analytics-one-production-bc2f3a635b2ee456.elb.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `apiproxy-logging-s1-4a8c8a852b854f84.elb.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_pro_plus |
+| `clarity-ingest-eus-d-sc.eastus.cloudapp.azure.com` | `azure.com` | subdomain | hagezi_pro_plus |
 
 ## security
 
-- Candidates: 2287
+- Candidates: 2311
 - exact popular domain: 0
-- subdomain of popular: 2287
+- subdomain of popular: 2311
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -414,9 +414,9 @@ Most affected popular domains:
 
 | Popular domain | Candidates |
 | --- | ---: |
-| `cloudfront.net` | 1402 |
+| `cloudfront.net` | 1433 |
 | `googleapis.com` | 446 |
-| `amazonaws.com` | 391 |
+| `amazonaws.com` | 385 |
 | `azurewebsites.net` | 17 |
 | `substack.com` | 8 |
 | `slack.com` | 5 |
@@ -427,7 +427,6 @@ Most affected popular domains:
 | `auth0.com` | 1 |
 | `fastly.net` | 1 |
 | `gstatic.com` | 1 |
-| `monday.com` | 1 |
 | `sentry.io` | 1 |
 | `spotify.com` | 1 |
 
@@ -435,52 +434,52 @@ Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | dandelion_antimalware, hagezi_tif, ublock_badware |
-| `5130123608-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `6783194258-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `d2u2lv2h6u18yc.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d274eq41c39r2n.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d2b46e7ax2atfi.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d8mrs2p5baql5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d3q5i0g1zfzd69.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `webview-link.s3-website.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `d2oxs0429n9gfd.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d1i2v9a8xom2hy.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `homologacao-sisp.s3.sa-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `5261286564-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `d2jgp81mjwggyr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d19y03yc9s7c1c.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d301cxwfymy227.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d2a80scaiwzqau.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `acapros-app.s3-us-west-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `d128xibclnq36p.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d1198dzygjftam.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `dk45agakx3yfl.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `7382084518-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `d3rkkddryl936d.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `dgyrizngtcfck.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `dh8azcl753e1e.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `5562595389-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `d262g11wze3cwd.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d2fmogbhn5i8qg.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d1yh10k4hi0fgx.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d2g8ksx1za632p.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `the-mentor.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `d1bf1sb7ks8ojo.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d145ghnzqbsasr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
 | `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `d2lmura4qilvko.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `dp3jryp4.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `d3u8vuldqjolr7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `1133104437-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `dqv45r33u0ltv.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
-| `polandpower.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif, phishing_army |
+| `app-dimensiona.s3.sa-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `5213958333-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `8992548939-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `8862512280-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `d1rsh847opos9y.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `dm50eugvywuiu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `1250425534-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `test-permission-check-invalid-name-05b4b6e9.s3-website.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif, phishing_army |
+| `d2m6mzhbzc72b5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d10zqflh5ol9cq.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d3ngt858zasqwf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d38b9p5p6tfonb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d1dd47djskh5y8.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d2rsvcm1r8uvmf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `dm62uysn32ppt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d1hl7ya5ggieq0.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `6762330791-firmy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `unilayer4598.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif, phishing_army |
+| `d3rjsaqi5btg9e.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d6l5p6w9iib9r.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `settlingbucketconfiurationserviceprovider.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif, phishing_army |
+| `d2cmh8xu3ncrj2.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `dlmr7hpb2buud.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d2zafracf2u77q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d1qow5kxfhwlu8.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `5213963877-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `dwebwj8qthne8.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d17c5vf4t6okfg.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d1nubxdgom3wqt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `5321141965-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `d1boik8k1ctool.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d261u4g5nqprix.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d325d2mtoblkfq.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
+| `d21rpkgy8pahcu.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, shadowwhisperer_malware |
 
 ## ultimate
 
-- Candidates: 6117
+- Candidates: 6155
 - exact popular domain: 2
-- subdomain of popular: 6115
+- subdomain of popular: 6153
 - blocked ancestor of popular: 0
 - wildcard covers popular: 0
 
@@ -488,15 +487,15 @@ Most affected popular domains:
 
 | Popular domain | Candidates |
 | --- | ---: |
-| `cloudfront.net` | 2397 |
-| `amazonaws.com` | 1589 |
+| `cloudfront.net` | 2434 |
+| `amazonaws.com` | 1582 |
 | `googleapis.com` | 552 |
 | `xiaomi.com` | 209 |
 | `azurewebsites.net` | 164 |
 | `microsoft.com` | 97 |
 | `live.com` | 93 |
-| `azure.com` | 66 |
 | `apple.com` | 65 |
+| `azure.com` | 65 |
 | `mi.com` | 60 |
 | `akamaized.net` | 58 |
 | `google.com` | 48 |
@@ -504,53 +503,53 @@ Most affected popular domains:
 | `linkedin.com` | 47 |
 | `tiktok.com` | 44 |
 | `samsung.com` | 37 |
+| `epicgames.com` | 27 |
 | `fastly.net` | 26 |
 | `hubspot.com` | 26 |
 | `reddit.com` | 26 |
-| `spotify.com` | 22 |
 
 Sample candidates:
 
 | Blocked | Popular | Relation | Sources |
 | --- | --- | --- | --- |
-| `d13nu0oomnx5ti.cloudfront.net` | `cloudfront.net` | subdomain | dandelion_antimalware, hagezi_tif, hagezi_ultimate, ublock_badware |
-| `appdatas.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `analytics-attribution-va.tiktok.com` | `tiktok.com` | subdomain | hagezi_ultimate |
-| `venezia-measurements.s3-external-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `d1b3llzbo1rqxo.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
-| `5130123608-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `cdn.fds.api.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
-| `tracker-alb-958500657.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `d1bioqbsunwnrb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `6783194258-prawnicy.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
+| `d31h09ditj91uf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d1j6ynnkkyzn6b.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
+| `dfwbfr2blhmr5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d13j11nqjt0s84.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `perfopsrumapi.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate |
+| `app-dimensiona.s3.sa-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
+| `workspaces-client-logs-prod-fra.s3.eu-central-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `dxprljqoay4rt.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `clarity-ingest-eus-d-sc.eastus.cloudapp.azure.com` | `azure.com` | subdomain | hagezi_ultimate |
+| `d1mob6w0cdx3a7.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `lf0-ad-ba-private-sg.tiktok.com` | `tiktok.com` | subdomain | hagezi_ultimate |
+| `t7.market.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
+| `syndication.x.com` | `x.com` | subdomain | hagezi_ultimate |
+| `posthog.slack.com` | `slack.com` | subdomain | hagezi_ultimate |
+| `snowplow-collector-v2-1063451203.us-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `d1rsh847opos9y.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
 | `performanceparameters.googleapis.com` | `googleapis.com` | subdomain | hagezi_ultimate |
-| `adsensehost.googleapis.com` | `googleapis.com` | subdomain | hagezi_ultimate |
-| `du2uh7rq0r0d3.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
-| `ads-useast2a.tiktok.com` | `tiktok.com` | subdomain | hagezi_ultimate |
-| `d2u2lv2h6u18yc.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `d274eq41c39r2n.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `5rjmpws5csezv.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate |
-| `d2b46e7ax2atfi.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `d8mrs2p5baql5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
-| `k8s-sentry-sentry-959ccfd368-297275654.eu-central-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `d3q5i0g1zfzd69.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `webview-link.s3-website.us-east-2.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `piwik-bz.apple.com` | `apple.com` | subdomain | hagezi_ultimate |
-| `d2oxs0429n9gfd.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `images.partnersupport.samsung.com` | `samsung.com` | subdomain | hagezi_ultimate |
-| `matomo-lb-1189108675.us-east-2.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `video.intl.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
-| `rtb-eu.linkedin.com` | `linkedin.com` | subdomain | hagezi_ultimate |
-| `d1i2v9a8xom2hy.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `vn-adtech-prod-us-east-1-backend-creative.s3.ap-northeast-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `homologacao-sisp.s3.sa-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_tif |
-| `5261286564-doradztwo.storage.googleapis.com` | `googleapis.com` | subdomain | hagezi_tif, phishing_army |
-| `adweek-sales.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `d3mr7y154d2qg5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
-| `d2jgp81mjwggyr.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
-| `prod-analytics-api-1407320161.ap-east-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `cdn-guile.akamaized.net` | `akamaized.net` | subdomain | hagezi_ultimate |
-| `vn-adtech-beta-us-east-1-cortex.s3.us-east-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
-| `gb.tv.global.mi.com` | `mi.com` | subdomain | hagezi_ultimate |
-| `d19y03yc9s7c1c.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d2m6mzhbzc72b5.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d10zqflh5ol9cq.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d3ngt858zasqwf.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `locationhistoryaggregates-pa.googleapis.com` | `googleapis.com` | subdomain | hagezi_ultimate |
+| `d38b9p5p6tfonb.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d5nxst8fruw4z.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
+| `extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
+| `d1hl7ya5ggieq0.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `track-visit.monday.com` | `monday.com` | subdomain | hagezi_ultimate |
+| `seedapp-creative.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `d.xiaomi.com` | `xiaomi.com` | subdomain | hagezi_ultimate |
+| `powerpoint-logs-385759858167.s3.eu-central-1.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `advertising.staging.walmart.com` | `walmart.com` | subdomain | hagezi_ultimate |
+| `d3rjsaqi5btg9e.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d6l5p6w9iib9r.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d2cmh8xu3ncrj2.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `id.l.google.com` | `google.com` | subdomain | hagezi_ultimate |
+| `dlmr7hpb2buud.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
+| `d1miuq6afqay8u.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_ultimate |
+| `entrecard.s3.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `tf-prod-ssgtm-container-1624717518.eu-west-1.elb.amazonaws.com` | `amazonaws.com` | subdomain | hagezi_ultimate |
+| `d2zafracf2u77q.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif |
+| `d1qow5kxfhwlu8.cloudfront.net` | `cloudfront.net` | subdomain | hagezi_tif, hagezi_ultimate, shadowwhisperer_malware |
 
