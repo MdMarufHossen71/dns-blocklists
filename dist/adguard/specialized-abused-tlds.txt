@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-12-04 04:36 UTC
+! Generated: 2026-12-05 12:17 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -185,7 +185,7 @@
 ||*.loan^
 ||*.loans^
 ||*.locker^
-||*.lol^$denyallow=adsb.lol|ags.lol|animevietsub.lol|browser.lol|dankmemer.lol|fmhy.lol|guns.lol|hubcloud.lol|io.lol|kizuki.lol|lemy.lol|library.lol|mainos.lol|nexdrive.lol|nos.lol|noted.lol|objection.lol|omg.lol|paste.lol|proven.lol|sibellavia.lol|slopmop.lol|social.lol|status.lol|techaro.lol|vcloud.lol|weblog.lol|wpp.lol
+||*.lol^$denyallow=adsb.lol|ags.lol|animevietsub.lol|browser.lol|dankmemer.lol|fmhy.lol|guns.lol|hubcloud.lol|io.lol|lemy.lol|library.lol|mainos.lol|nexdrive.lol|nos.lol|noted.lol|objection.lol|omg.lol|paste.lol|proven.lol|sibellavia.lol|slopmop.lol|social.lol|status.lol|techaro.lol|vcloud.lol|weblog.lol|wpp.lol
 ||*.london^$denyallow=football.london
 ||*.love^
 ||*.ltd^$denyallow=digitalize.ltd|homebrew.ltd|picsee.ltd|swizzin.ltd
@@ -315,7 +315,7 @@
 ||*.win^$denyallow=activated.win|communities.win|debloat.win|gametoolkit.win|ios-countdown.win|patriots.win|realdeals.win|vaultcord.win
 ||*.wine^$denyallow=nostr.wine
 ||*.work^$denyallow=doesmycode.work|elphago.work|frame.work|funtuan.work|koding.work|mirror.work|schueller.work|spiegel.work|starlightnet.work
-||*.world^$denyallow=betterme.world|bevisioneers.world|bk.world|boo.world|calckey.world|camhub.world|edgecdn.world|heated.world|ift.world|juice.world|lemmings.world|lemmy.world|mastodon.world|maxwellcat.world|meming.world|mnetplus.world|mnr.world|shitposter.world|tokki.world|unidays.world|userstyles.world|welocal.world|wetdry.world|wiz.world
+||*.world^$denyallow=betterme.world|bevisioneers.world|bk.world|boo.world|calckey.world|camhub.world|edgecdn.world|heated.world|ift.world|juice.world|lemmings.world|lemmy.world|mastodon.world|maxwellcat.world|meming.world|mnetplus.world|mnr.world|reasonstobecheerful.world|shitposter.world|tokki.world|unidays.world|userstyles.world|welocal.world|wetdry.world|wiz.world
 ||*.wtf^$denyallow=akko.wtf|bgp.wtf|cyber.wtf|e-mail.wtf|fx.wtf|ip.wtf|jascha.wtf|jsdate.wtf|lemmy.wtf|myip.wtf|tigress.wtf|wxx.wtf|xo.wtf
 ||*.xin^
 ||*.xn--11b4c3d^

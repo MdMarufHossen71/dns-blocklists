@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-04 04:36 UTC
-# Entries: 9571 domain rules
+# Generated: 2026-12-05 12:17 UTC
+# Entries: 9565 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -489,6 +489,7 @@ acg.kr
 acort.me
 acorta.click
 acortar.link
+acquaintjokinglyscoring.com
 acrt.us
 acsafrica.co.za
 act.com
@@ -1211,6 +1212,7 @@ blddd.com
 ble.pl
 bleenk.co
 blink.hirebiz.com
+blinkbio.me
 blinkbreeze.com
 blinkmelink.com
 blinko.me
@@ -1358,7 +1360,6 @@ btyrd.co
 bu66.com
 bubbleurl.com
 buddn.com
-buds.fit
 budurl.com
 buff.link
 buff.ly
@@ -1516,6 +1517,7 @@ cebol.me
 ceklink.vip
 celfam.us
 centi.ai
+centratag.com
 cepat.link
 cepet.in
 certifyde.app
@@ -1930,6 +1932,7 @@ cybr.fr
 cybr.rocks
 cyonix.to
 cyrmp.com
+cyte.in
 cyunz.com
 d-sh.io
 d.halent.cn
@@ -1995,7 +1998,6 @@ ddlsu.com
 ddot.to
 ddw.nu
 de2wa.com
-dealsfindersgroup.com
 dearin.gs
 deb.li
 decat.de
@@ -2120,7 +2122,6 @@ doc2link.vercel.app
 dockr.ly
 docs.airship.com
 docthem.link
-dogelexus.win
 dogelexusin.store
 dohggte.com
 doiop.com
@@ -2721,8 +2722,8 @@ gacora.biz
 gacorbos.me
 gacortangandewa.com
 gacortexas.co
-gacortexas.org
 gafee.net
+gajukogyxywahu.com
 gallerylink.info
 gamegta.com
 gamerzchoices.com
@@ -3485,7 +3486,6 @@ intel.ly
 interc.pt
 interpride.net
 intest.ink
-intrescom.org
 intro.sentrystrategy.com
 intrudeimpolitetortoise.com
 intuit.me
@@ -5300,6 +5300,7 @@ nev.lt
 newhotlink.com
 newpowerlink.com
 newpro.io
+newquote.au
 news.ltdo.org
 newsfeedph.info
 newsletter.urcelia.com
@@ -6005,6 +6006,7 @@ qd.rs
 qdl.pw
 qdls.io
 qdrop.link
+qeejx.com
 qicute.com
 qk.lc
 qklink.ca
@@ -6053,7 +6055,6 @@ qrab.eu
 qraus.com
 qrb.us
 qrbee.net
-qrbiolink.com
 qrcaard.com
 qrcc.io
 qrcc.me
@@ -6447,7 +6448,6 @@ s-us.vercel.app
 s.accupass.com
 s.alkapida.com
 s.apc.org
-s.bimoweb.com
 s.block183.net
 s.bnpb.go.id
 s.bts-ev.de
@@ -6480,7 +6480,6 @@ s.mj.run
 s.noerr.com
 s.pnj.ac.id
 s.reinhart1010.id
-s.rin.media
 s.rlp.de
 s.sachiniyer.com
 s.sebald.com
@@ -6764,7 +6763,6 @@ short-link.co
 short-link.me
 short-link.net
 short-ly.co
-short-me.me
 short-url.co
 short-url.link
 short-url.org
@@ -6898,6 +6896,7 @@ shortin.besquares.net
 shortin.id
 shortin.in
 shortin.link
+shortingo.com
 shortino.link
 shortiny.com
 shortio.cn
@@ -7192,7 +7191,6 @@ sites.kr
 siteu.net
 siteurl.ink
 sitioz.com
-situsslotzeus.store
 siz.la
 sk.gy
 sk.in.rs
@@ -7216,7 +7214,6 @@ skrbtfb.top
 skrfabu.top
 skro.in
 skroc.pl
-skru.in
 sku.su
 skunk.im
 skx.vercel.app
@@ -8554,7 +8551,6 @@ urlday.com
 urldeclic.com
 urldn.com
 urle.me
-urlenco.de
 urlers.com
 urles.us
 urless.com
@@ -9108,7 +9104,6 @@ wisilinks.com
 wispi.ly
 wit.to
 withtask.com
-witly.online
 wiwir.cc
 wjcf.co
 wkf.ms
@@ -9566,7 +9561,6 @@ zshortner.com
 zsirkacsa.hu
 zsr.link
 zsrbr.com
-zt.ms
 zti.me
 zubbit.io
 zuitte.com

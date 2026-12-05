@@ -2,8 +2,8 @@
 # dns-blocklists — Other regions (regional)
 # Format: Domains
 # Profile: regional-other-regions
-# Generated: 2026-12-04 04:36 UTC
-# Entries: 2077 domain rules
+# Generated: 2026-12-05 12:17 UTC
+# Entries: 2068 domain rules
 # Exceptions applied: 62
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -509,7 +509,6 @@ bloggannonser.no
 bms.creativepartner.lt
 bnbmatrix.io
 bokvennen.ads.ramsalt.com
-bongeo.bonad.io
 booli-logger.prod.booli.se
 booli.containers.piwik.pro
 boorantech.com
@@ -792,7 +791,6 @@ des.smartclip.net
 desidert.no
 dev.visualwebsiteoptimizer.com
 dezhino.com
-di.insplanet.com
 digidip.net
 digitalaudience.io
 digitaliseringsinitiativet.se
@@ -875,7 +873,6 @@ exitintel.com
 expo.ads.ramsalt.com
 export.prisguiden.no
 ext.track.tappx.com
-extern.prisjakt.nu
 external.reseguiden.se
 ezodn.com
 ezoicanalytics.com
@@ -887,7 +884,6 @@ faro-collector-prod-eu-west-0.grafana.net
 farsbux.ir
 fastclick.ir
 fastlane.rubiconproject.com
-feed.aservice.tools
 feedads.feedblitz.com
 findbetterresults.com
 flag.lab.eu.amplitude.com
@@ -995,7 +991,6 @@ images-ads.aland.com
 images.mediago.io
 images.passendo.com
 images.taboola.com
-img.ascontentcloud.com
 img.revcontent.com
 img.upsales.com
 img06.en25.com
@@ -1126,7 +1121,6 @@ log-api.newrelic.com
 log.cookieyes.com
 log.medietall.no
 logapi.karbord.io
-logs.spilgames.com
 logx.optimizely.com
 look-like-star.myshopify.com
 look.ufinkln.com
@@ -1398,7 +1392,6 @@ pushcrew.com
 pushe.co
 pushq.ir
 px.blog.hu
-pxl.host
 quahl.com
 r-scale-fb.static.go3.tv
 r.denar.mk
@@ -1763,7 +1756,6 @@ tnord.qpon
 tns-gallup.dk
 to.getnitropack.com
 toboads.com
-tools.ascontentcloud.com
 tools.tradedoubler.com
 top100.lt
 toppmarkensverige.com
@@ -2052,7 +2044,6 @@ www.adverum.lt
 www.aleja.lt
 www.alphalete.com.se
 www.anrdoezrs.net
-www.aservice.tools
 www.awin1.com
 www.awltovhc.com
 www.bid.aero

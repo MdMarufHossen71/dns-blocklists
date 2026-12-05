@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-04 04:36 UTC
-# Entries: 1945 domain rules
+# Generated: 2026-12-05 12:17 UTC
+# Entries: 1946 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -126,6 +126,7 @@ almondbrady.com
 almostmy.com
 alwaraqoon.com
 americanunfinished.com
+amsprich.com
 amurt.org.uk
 anal-slavery.com
 anastasion.com

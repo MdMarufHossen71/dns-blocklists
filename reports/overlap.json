@@ -3,53 +3,53 @@
   "scope": "main profiles only; pairwise pairs are sources that co-occur in a main profile",
   "outputs": {
     "balanced": {
-      "union_entries": 240448,
-      "sum_source_entries": 243633,
-      "duplicate_entries": 3185,
-      "duplicate_ratio": 0.0131,
+      "union_entries": 251034,
+      "sum_source_entries": 254590,
+      "duplicate_entries": 3556,
+      "duplicate_ratio": 0.014,
       "sources": [
         {
           "source_id": "hagezi_pro",
-          "entries": 224064,
-          "unique": 220883,
-          "shared_with_any": 3181
+          "entries": 234924,
+          "unique": 231372,
+          "shared_with_any": 3552
         },
         {
           "source_id": "nocoin",
           "entries": 312,
-          "unique": 236,
-          "shared_with_any": 76
+          "unique": 235,
+          "shared_with_any": 77
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 13594,
-          "shared_with_any": 2395
+          "entries": 16049,
+          "unique": 13646,
+          "shared_with_any": 2403
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 572,
+          "entries": 939,
+          "unique": 574,
           "shared_with_any": 365
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 1982,
-          "shared_with_any": 349
+          "entries": 2366,
+          "unique": 1655,
+          "shared_with_any": 711
         }
       ],
       "multiplicity_histogram": {
-        "1": 237267,
-        "2": 3177,
+        "1": 247482,
+        "2": 3548,
         "3": 4
       }
     },
     "everything": {
-      "union_entries": 2241490,
-      "sum_source_entries": 3143909,
-      "duplicate_entries": 902419,
-      "duplicate_ratio": 0.287,
+      "union_entries": 2103362,
+      "sum_source_entries": 2991452,
+      "duplicate_entries": 888090,
+      "duplicate_ratio": 0.2969,
       "sources": [
         {
           "source_id": "abpindo",
@@ -65,9 +65,9 @@
         },
         {
           "source_id": "adguard_dns_filter",
-          "entries": 198622,
-          "unique": 4521,
-          "shared_with_any": 194101
+          "entries": 199094,
+          "unique": 4506,
+          "shared_with_any": 194588
         },
         {
           "source_id": "adguard_popup_hosts",
@@ -77,15 +77,15 @@
         },
         {
           "source_id": "adrules_china",
-          "entries": 220182,
-          "unique": 4514,
-          "shared_with_any": 215668
+          "entries": 220618,
+          "unique": 4523,
+          "shared_with_any": 216095
         },
         {
           "source_id": "anti_ad_china",
-          "entries": 99925,
-          "unique": 6479,
-          "shared_with_any": 93446
+          "entries": 100563,
+          "unique": 6459,
+          "shared_with_any": 94104
         },
         {
           "source_id": "awavenue",
@@ -96,8 +96,8 @@
         {
           "source_id": "dandelion_antimalware",
           "entries": 11491,
-          "unique": 2539,
-          "shared_with_any": 8952
+          "unique": 2540,
+          "shared_with_any": 8951
         },
         {
           "source_id": "dandelion_nordic",
@@ -119,27 +119,27 @@
         },
         {
           "source_id": "frellwit_swedish",
-          "entries": 1158,
-          "unique": 118,
-          "shared_with_any": 1040
+          "entries": 1149,
+          "unique": 117,
+          "shared_with_any": 1032
         },
         {
           "source_id": "hagezi_badware_hoster",
-          "entries": 1412,
+          "entries": 1393,
           "unique": 311,
-          "shared_with_any": 1101
+          "shared_with_any": 1082
         },
         {
           "source_id": "hagezi_tif",
-          "entries": 1035078,
-          "unique": 877809,
-          "shared_with_any": 157269
+          "entries": 869484,
+          "unique": 738380,
+          "shared_with_any": 131104
         },
         {
           "source_id": "hagezi_ultimate",
-          "entries": 268971,
-          "unique": 103484,
-          "shared_with_any": 165487
+          "entries": 278605,
+          "unique": 104046,
+          "shared_with_any": 174559
         },
         {
           "source_id": "hufilter",
@@ -161,15 +161,15 @@
         },
         {
           "source_id": "oisd_big",
-          "entries": 213110,
-          "unique": 18984,
-          "shared_with_any": 194126
+          "entries": 214016,
+          "unique": 20850,
+          "shared_with_any": 193166
         },
         {
           "source_id": "onehosts_xtra",
           "entries": 785851,
-          "unique": 673608,
-          "shared_with_any": 112243
+          "unique": 674028,
+          "shared_with_any": 111823
         },
         {
           "source_id": "persianblocker",
@@ -179,33 +179,33 @@
         },
         {
           "source_id": "peter_lowe",
-          "entries": 3578,
+          "entries": 3576,
           "unique": 2,
-          "shared_with_any": 3576
+          "shared_with_any": 3574
         },
         {
           "source_id": "phishing_army",
-          "entries": 145992,
-          "unique": 62070,
-          "shared_with_any": 83922
+          "entries": 146963,
+          "unique": 61920,
+          "shared_with_any": 85043
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 1135,
-          "shared_with_any": 14854
+          "entries": 16049,
+          "unique": 1148,
+          "shared_with_any": 14901
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 11,
-          "shared_with_any": 926
+          "entries": 939,
+          "unique": 20,
+          "shared_with_any": 919
         },
         {
           "source_id": "shadowwhisperer_malware",
-          "entries": 29587,
-          "unique": 5219,
-          "shared_with_any": 24368
+          "entries": 29600,
+          "unique": 5233,
+          "shared_with_any": 24367
         },
         {
           "source_id": "stalkerware",
@@ -216,14 +216,14 @@
         {
           "source_id": "steven_black",
           "entries": 80606,
-          "unique": 33466,
-          "shared_with_any": 47140
+          "unique": 33474,
+          "shared_with_any": 47132
         },
         {
           "source_id": "turk_adlist",
           "entries": 1213,
-          "unique": 305,
-          "shared_with_any": 908
+          "unique": 303,
+          "shared_with_any": 910
         },
         {
           "source_id": "turkish_ad_hosts",
@@ -239,9 +239,9 @@
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 697,
-          "shared_with_any": 1634
+          "entries": 2366,
+          "unique": 710,
+          "shared_with_any": 1656
         },
         {
           "source_id": "youslist",
@@ -251,117 +251,117 @@
         }
       ],
       "multiplicity_histogram": {
-        "1": 1802366,
-        "2": 215480,
-        "3": 108437,
-        "6": 23124,
-        "4": 50510,
-        "5": 26601,
-        "7": 9883,
-        "8": 3845,
-        "9": 985,
-        "10": 192,
-        "11": 52,
+        "1": 1665664,
+        "2": 216393,
+        "3": 106226,
+        "6": 25520,
+        "4": 51250,
+        "5": 29181,
+        "7": 4285,
+        "8": 3625,
+        "9": 964,
+        "10": 186,
+        "11": 53,
         "12": 11,
         "13": 3,
         "14": 1
       }
     },
     "family": {
-      "union_entries": 654119,
-      "sum_source_entries": 715068,
-      "duplicate_entries": 60949,
-      "duplicate_ratio": 0.0852,
+      "union_entries": 668956,
+      "sum_source_entries": 730976,
+      "duplicate_entries": 62020,
+      "duplicate_ratio": 0.0848,
       "sources": [
         {
           "source_id": "adguard_popup_hosts",
           "entries": 1008,
-          "unique": 80,
-          "shared_with_any": 928
+          "unique": 85,
+          "shared_with_any": 923
         },
         {
           "source_id": "dandelion_antimalware",
           "entries": 11491,
-          "unique": 7114,
-          "shared_with_any": 4377
+          "unique": 7124,
+          "shared_with_any": 4367
         },
         {
           "source_id": "hagezi_doh_vpn_bypass",
-          "entries": 16415,
-          "unique": 16192,
+          "entries": 16410,
+          "unique": 16187,
           "shared_with_any": 223
         },
         {
           "source_id": "hagezi_gambling_mini",
-          "entries": 55211,
-          "unique": 54861,
-          "shared_with_any": 350
+          "entries": 58490,
+          "unique": 57798,
+          "shared_with_any": 692
         },
         {
           "source_id": "hagezi_nosafesearch",
-          "entries": 102,
-          "unique": 101,
+          "entries": 103,
+          "unique": 102,
           "shared_with_any": 1
         },
         {
           "source_id": "hagezi_nsfw",
-          "entries": 102466,
-          "unique": 85515,
-          "shared_with_any": 16951
+          "entries": 103287,
+          "unique": 86303,
+          "shared_with_any": 16984
         },
         {
           "source_id": "hagezi_pro_plus",
-          "entries": 239838,
-          "unique": 212238,
-          "shared_with_any": 27600
+          "entries": 250577,
+          "unique": 221888,
+          "shared_with_any": 28689
         },
         {
           "source_id": "hagezi_urlshortener",
-          "entries": 9571,
-          "unique": 7627,
-          "shared_with_any": 1944
+          "entries": 9565,
+          "unique": 7620,
+          "shared_with_any": 1945
         },
         {
           "source_id": "nocoin",
           "entries": 312,
-          "unique": 232,
-          "shared_with_any": 80
+          "unique": 231,
+          "shared_with_any": 81
         },
         {
           "source_id": "peter_lowe",
-          "entries": 3578,
-          "unique": 516,
-          "shared_with_any": 3062
+          "entries": 3576,
+          "unique": 515,
+          "shared_with_any": 3061
         },
         {
           "source_id": "phishing_army",
-          "entries": 145992,
-          "unique": 128619,
-          "shared_with_any": 17373
+          "entries": 146963,
+          "unique": 129267,
+          "shared_with_any": 17696
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 3257,
-          "shared_with_any": 12732
+          "entries": 16049,
+          "unique": 3343,
+          "shared_with_any": 12706
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 559,
+          "entries": 939,
+          "unique": 561,
           "shared_with_any": 378
         },
         {
           "source_id": "shadowwhisperer_dating",
           "entries": 1439,
-          "unique": 940,
-          "shared_with_any": 499
+          "unique": 941,
+          "shared_with_any": 498
         },
         {
           "source_id": "shadowwhisperer_malware",
-          "entries": 29587,
-          "unique": 16899,
-          "shared_with_any": 12688
+          "entries": 29600,
+          "unique": 16910,
+          "shared_with_any": 12690
         },
         {
           "source_id": "stalkerware",
@@ -372,47 +372,47 @@
         {
           "source_id": "steven_black_porn",
           "entries": 76742,
-          "unique": 60100,
-          "shared_with_any": 16642
+          "unique": 60062,
+          "shared_with_any": 16680
         },
         {
           "source_id": "ublock_badware",
           "entries": 1130,
-          "unique": 163,
-          "shared_with_any": 967
+          "unique": 165,
+          "shared_with_any": 965
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 1978,
-          "shared_with_any": 353
+          "entries": 2366,
+          "unique": 1654,
+          "shared_with_any": 712
         }
       ],
       "multiplicity_histogram": {
-        "1": 597912,
-        "2": 51580,
-        "3": 4519,
+        "1": 611677,
+        "2": 52653,
+        "3": 4518,
         "4": 101,
         "5": 7
       }
     },
     "lite": {
-      "union_entries": 177991,
-      "sum_source_entries": 178913,
-      "duplicate_entries": 922,
-      "duplicate_ratio": 0.0052,
+      "union_entries": 181513,
+      "sum_source_entries": 182430,
+      "duplicate_entries": 917,
+      "duplicate_ratio": 0.005,
       "sources": [
         {
           "source_id": "adguard_popup_hosts",
           "entries": 1008,
-          "unique": 157,
-          "shared_with_any": 851
+          "unique": 162,
+          "shared_with_any": 846
         },
         {
           "source_id": "hagezi_normal",
-          "entries": 177593,
-          "unique": 176672,
-          "shared_with_any": 921
+          "entries": 181110,
+          "unique": 180194,
+          "shared_with_any": 916
         },
         {
           "source_id": "nocoin",
@@ -422,119 +422,119 @@
         }
       ],
       "multiplicity_histogram": {
-        "1": 177069,
-        "2": 922
+        "1": 180596,
+        "2": 917
       }
     },
     "pro": {
-      "union_entries": 282070,
-      "sum_source_entries": 300485,
-      "duplicate_entries": 18415,
-      "duplicate_ratio": 0.0613,
+      "union_entries": 292558,
+      "sum_source_entries": 311334,
+      "duplicate_entries": 18776,
+      "duplicate_ratio": 0.0603,
       "sources": [
         {
           "source_id": "dandelion_antimalware",
           "entries": 11491,
-          "unique": 7129,
-          "shared_with_any": 4362
+          "unique": 7139,
+          "shared_with_any": 4352
         },
         {
           "source_id": "hagezi_pro_plus",
-          "entries": 239838,
-          "unique": 225021,
-          "shared_with_any": 14817
+          "entries": 250577,
+          "unique": 235399,
+          "shared_with_any": 15178
         },
         {
           "source_id": "nocoin",
           "entries": 312,
-          "unique": 233,
-          "shared_with_any": 79
+          "unique": 232,
+          "shared_with_any": 80
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 13560,
-          "shared_with_any": 2429
+          "entries": 16049,
+          "unique": 13612,
+          "shared_with_any": 2437
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 562,
+          "entries": 939,
+          "unique": 564,
           "shared_with_any": 375
         },
         {
           "source_id": "shadowwhisperer_malware",
-          "entries": 29587,
-          "unique": 16953,
-          "shared_with_any": 12634
+          "entries": 29600,
+          "unique": 16962,
+          "shared_with_any": 12638
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 1981,
-          "shared_with_any": 350
+          "entries": 2366,
+          "unique": 1657,
+          "shared_with_any": 709
         }
       ],
       "multiplicity_histogram": {
-        "1": 265439,
-        "2": 14848,
-        "3": 1782,
+        "1": 275565,
+        "2": 15211,
+        "3": 1781,
         "4": 1
       }
     },
     "security": {
-      "union_entries": 1141184,
-      "sum_source_entries": 1245188,
-      "duplicate_entries": 104004,
-      "duplicate_ratio": 0.0835,
+      "union_entries": 976462,
+      "sum_source_entries": 1080656,
+      "duplicate_entries": 104194,
+      "duplicate_ratio": 0.0964,
       "sources": [
         {
           "source_id": "dandelion_antimalware",
           "entries": 11491,
-          "unique": 3979,
-          "shared_with_any": 7512
+          "unique": 3996,
+          "shared_with_any": 7495
         },
         {
           "source_id": "hagezi_badware_hoster",
-          "entries": 1412,
-          "unique": 554,
-          "shared_with_any": 858
+          "entries": 1393,
+          "unique": 552,
+          "shared_with_any": 841
         },
         {
           "source_id": "hagezi_tif",
-          "entries": 1035078,
-          "unique": 947298,
-          "shared_with_any": 87780
+          "entries": 869484,
+          "unique": 781472,
+          "shared_with_any": 88012
         },
         {
           "source_id": "nocoin",
           "entries": 312,
-          "unique": 225,
-          "shared_with_any": 87
+          "unique": 227,
+          "shared_with_any": 85
         },
         {
           "source_id": "phishing_army",
-          "entries": 145992,
-          "unique": 78881,
-          "shared_with_any": 67111
+          "entries": 146963,
+          "unique": 79236,
+          "shared_with_any": 67727
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 3008,
-          "shared_with_any": 12981
+          "entries": 16049,
+          "unique": 3102,
+          "shared_with_any": 12947
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 111,
-          "shared_with_any": 826
+          "entries": 939,
+          "unique": 109,
+          "shared_with_any": 830
         },
         {
           "source_id": "shadowwhisperer_malware",
-          "entries": 29587,
-          "unique": 6947,
-          "shared_with_any": 22640
+          "entries": 29600,
+          "unique": 6982,
+          "shared_with_any": 22618
         },
         {
           "source_id": "stalkerware",
@@ -550,78 +550,78 @@
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 1276,
-          "shared_with_any": 1055
+          "entries": 2366,
+          "unique": 1679,
+          "shared_with_any": 687
         }
       ],
       "multiplicity_histogram": {
-        "1": 1043316,
-        "2": 91774,
-        "3": 6053,
-        "4": 40,
+        "1": 878392,
+        "2": 91987,
+        "3": 6043,
+        "4": 39,
         "5": 1
       }
     },
     "ultimate": {
-      "union_entries": 1345787,
-      "sum_source_entries": 1514159,
-      "duplicate_entries": 168372,
-      "duplicate_ratio": 0.1112,
+      "union_entries": 1205048,
+      "sum_source_entries": 1359261,
+      "duplicate_entries": 154213,
+      "duplicate_ratio": 0.1135,
       "sources": [
         {
           "source_id": "dandelion_antimalware",
           "entries": 11491,
-          "unique": 3805,
-          "shared_with_any": 7686
+          "unique": 3817,
+          "shared_with_any": 7674
         },
         {
           "source_id": "hagezi_badware_hoster",
-          "entries": 1412,
+          "entries": 1393,
           "unique": 343,
-          "shared_with_any": 1069
+          "shared_with_any": 1050
         },
         {
           "source_id": "hagezi_tif",
-          "entries": 1035078,
-          "unique": 905057,
-          "shared_with_any": 130021
+          "entries": 869484,
+          "unique": 754217,
+          "shared_with_any": 115267
         },
         {
           "source_id": "hagezi_ultimate",
-          "entries": 268971,
-          "unique": 204603,
-          "shared_with_any": 64368
+          "entries": 278605,
+          "unique": 228586,
+          "shared_with_any": 50019
         },
         {
           "source_id": "nocoin",
           "entries": 312,
-          "unique": 200,
-          "shared_with_any": 112
+          "unique": 201,
+          "shared_with_any": 111
         },
         {
           "source_id": "phishing_army",
-          "entries": 145992,
-          "unique": 78615,
-          "shared_with_any": 67377
+          "entries": 146963,
+          "unique": 78909,
+          "shared_with_any": 68054
         },
         {
           "source_id": "phishing_filter",
-          "entries": 15989,
-          "unique": 2799,
-          "shared_with_any": 13190
+          "entries": 16049,
+          "unique": 2879,
+          "shared_with_any": 13170
         },
         {
           "source_id": "scamblocklist",
-          "entries": 937,
-          "unique": 106,
-          "shared_with_any": 831
+          "entries": 939,
+          "unique": 104,
+          "shared_with_any": 835
         },
         {
           "source_id": "shadowwhisperer_malware",
-          "entries": 29587,
-          "unique": 5740,
-          "shared_with_any": 23847
+          "entries": 29600,
+          "unique": 5769,
+          "shared_with_any": 23831
         },
         {
           "source_id": "stalkerware",
@@ -632,22 +632,22 @@
         {
           "source_id": "ublock_badware",
           "entries": 1130,
-          "unique": 160,
-          "shared_with_any": 970
+          "unique": 162,
+          "shared_with_any": 968
         },
         {
           "source_id": "urlhaus",
-          "entries": 2331,
-          "unique": 1100,
-          "shared_with_any": 1231
+          "entries": 2366,
+          "unique": 1088,
+          "shared_with_any": 1278
         }
       ],
       "multiplicity_histogram": {
-        "1": 1203237,
-        "2": 119255,
-        "3": 20806,
-        "4": 2452,
-        "5": 36,
+        "1": 1076784,
+        "2": 104836,
+        "3": 20944,
+        "4": 2448,
+        "5": 35,
         "6": 1
       }
     }
@@ -655,59 +655,59 @@
   "pairwise": [
     {
       "left": "hagezi_tif",
-      "right": "hagezi_ultimate",
-      "intersection": 60359,
-      "jaccard": 0.0485,
-      "overlap_of_smaller": 0.2244
+      "right": "phishing_army",
+      "intersection": 57981,
+      "jaccard": 0.0605,
+      "overlap_of_smaller": 0.3945
     },
     {
       "left": "hagezi_tif",
-      "right": "phishing_army",
-      "intersection": 57309,
-      "jaccard": 0.051,
-      "overlap_of_smaller": 0.3925
+      "right": "hagezi_ultimate",
+      "intersection": 45515,
+      "jaccard": 0.0413,
+      "overlap_of_smaller": 0.1634
     },
     {
       "left": "hagezi_tif",
       "right": "shadowwhisperer_malware",
-      "intersection": 22377,
-      "jaccard": 0.0215,
-      "overlap_of_smaller": 0.7563
+      "intersection": 22329,
+      "jaccard": 0.0255,
+      "overlap_of_smaller": 0.7544
     },
     {
       "left": "phishing_army",
       "right": "phishing_filter",
-      "intersection": 12408,
-      "jaccard": 0.083,
-      "overlap_of_smaller": 0.776
+      "intersection": 12372,
+      "jaccard": 0.0821,
+      "overlap_of_smaller": 0.7709
     },
     {
       "left": "hagezi_ultimate",
       "right": "shadowwhisperer_malware",
-      "intersection": 11058,
-      "jaccard": 0.0385,
+      "intersection": 11061,
+      "jaccard": 0.0372,
       "overlap_of_smaller": 0.3737
     },
     {
       "left": "hagezi_pro_plus",
       "right": "shadowwhisperer_malware",
-      "intersection": 10834,
-      "jaccard": 0.0419,
-      "overlap_of_smaller": 0.3662
-    },
-    {
-      "left": "dandelion_antimalware",
-      "right": "hagezi_tif",
-      "intersection": 7256,
-      "jaccard": 0.007,
-      "overlap_of_smaller": 0.6315
+      "intersection": 10837,
+      "jaccard": 0.0402,
+      "overlap_of_smaller": 0.3661
     },
     {
       "left": "hagezi_ultimate",
       "right": "phishing_army",
-      "intersection": 7060,
-      "jaccard": 0.0173,
-      "overlap_of_smaller": 0.0484
+      "intersection": 7417,
+      "jaccard": 0.0177,
+      "overlap_of_smaller": 0.0505
+    },
+    {
+      "left": "dandelion_antimalware",
+      "right": "hagezi_tif",
+      "intersection": 7213,
+      "jaccard": 0.0083,
+      "overlap_of_smaller": 0.6277
     },
     {
       "left": "dandelion_antimalware",
@@ -719,135 +719,135 @@
     {
       "left": "hagezi_tif",
       "right": "phishing_filter",
-      "intersection": 3174,
-      "jaccard": 0.003,
-      "overlap_of_smaller": 0.1985
+      "intersection": 3196,
+      "jaccard": 0.0036,
+      "overlap_of_smaller": 0.1991
     },
     {
       "left": "dandelion_antimalware",
       "right": "hagezi_ultimate",
-      "intersection": 2566,
-      "jaccard": 0.0092,
-      "overlap_of_smaller": 0.2233
+      "intersection": 2555,
+      "jaccard": 0.0089,
+      "overlap_of_smaller": 0.2223
     },
     {
       "left": "dandelion_antimalware",
       "right": "hagezi_pro_plus",
-      "intersection": 2558,
-      "jaccard": 0.0103,
-      "overlap_of_smaller": 0.2226
+      "intersection": 2547,
+      "jaccard": 0.0098,
+      "overlap_of_smaller": 0.2217
     },
     {
       "left": "hagezi_ultimate",
       "right": "phishing_filter",
-      "intersection": 2417,
-      "jaccard": 0.0086,
-      "overlap_of_smaller": 0.1512
+      "intersection": 2425,
+      "jaccard": 0.0083,
+      "overlap_of_smaller": 0.1511
     },
     {
       "left": "hagezi_pro_plus",
       "right": "phishing_filter",
-      "intersection": 2415,
-      "jaccard": 0.0095,
+      "intersection": 2423,
+      "jaccard": 0.0092,
       "overlap_of_smaller": 0.151
     },
     {
       "left": "hagezi_pro",
       "right": "phishing_filter",
-      "intersection": 2395,
-      "jaccard": 0.0101,
-      "overlap_of_smaller": 0.1498
+      "intersection": 2403,
+      "jaccard": 0.0097,
+      "overlap_of_smaller": 0.1497
     },
     {
-      "left": "hagezi_tif",
+      "left": "hagezi_ultimate",
       "right": "urlhaus",
-      "intersection": 1051,
-      "jaccard": 0.001,
-      "overlap_of_smaller": 0.4509
+      "intersection": 967,
+      "jaccard": 0.0035,
+      "overlap_of_smaller": 0.4087
     },
     {
       "left": "hagezi_ultimate",
       "right": "ublock_badware",
-      "intersection": 959,
-      "jaccard": 0.0036,
-      "overlap_of_smaller": 0.8487
+      "intersection": 956,
+      "jaccard": 0.0034,
+      "overlap_of_smaller": 0.846
     },
     {
       "left": "hagezi_badware_hoster",
       "right": "hagezi_ultimate",
-      "intersection": 953,
-      "jaccard": 0.0035,
-      "overlap_of_smaller": 0.6749
+      "intersection": 934,
+      "jaccard": 0.0033,
+      "overlap_of_smaller": 0.6705
     },
     {
       "left": "adguard_popup_hosts",
       "right": "hagezi_normal",
-      "intersection": 850,
-      "jaccard": 0.0048,
-      "overlap_of_smaller": 0.8433
-    },
-    {
-      "left": "hagezi_badware_hoster",
-      "right": "hagezi_tif",
-      "intersection": 837,
-      "jaccard": 0.0008,
-      "overlap_of_smaller": 0.5928
+      "intersection": 845,
+      "jaccard": 0.0047,
+      "overlap_of_smaller": 0.8383
     },
     {
       "left": "hagezi_tif",
       "right": "scamblocklist",
-      "intersection": 817,
-      "jaccard": 0.0008,
-      "overlap_of_smaller": 0.8719
+      "intersection": 821,
+      "jaccard": 0.0009,
+      "overlap_of_smaller": 0.8743
+    },
+    {
+      "left": "hagezi_badware_hoster",
+      "right": "hagezi_tif",
+      "intersection": 820,
+      "jaccard": 0.0009,
+      "overlap_of_smaller": 0.5887
     },
     {
       "left": "hagezi_tif",
       "right": "ublock_badware",
       "intersection": 784,
-      "jaccard": 0.0008,
+      "jaccard": 0.0009,
       "overlap_of_smaller": 0.6938
     },
     {
-      "left": "hagezi_ultimate",
+      "left": "hagezi_pro",
       "right": "urlhaus",
-      "intersection": 674,
-      "jaccard": 0.0025,
-      "overlap_of_smaller": 0.2891
+      "intersection": 711,
+      "jaccard": 0.003,
+      "overlap_of_smaller": 0.3005
+    },
+    {
+      "left": "hagezi_pro_plus",
+      "right": "urlhaus",
+      "intersection": 709,
+      "jaccard": 0.0028,
+      "overlap_of_smaller": 0.2997
+    },
+    {
+      "left": "hagezi_tif",
+      "right": "urlhaus",
+      "intersection": 683,
+      "jaccard": 0.0008,
+      "overlap_of_smaller": 0.2887
     },
     {
       "left": "hagezi_pro_plus",
       "right": "scamblocklist",
       "intersection": 366,
       "jaccard": 0.0015,
-      "overlap_of_smaller": 0.3906
+      "overlap_of_smaller": 0.3898
     },
     {
       "left": "hagezi_ultimate",
       "right": "scamblocklist",
       "intersection": 366,
-      "jaccard": 0.0014,
-      "overlap_of_smaller": 0.3906
+      "jaccard": 0.0013,
+      "overlap_of_smaller": 0.3898
     },
     {
       "left": "hagezi_pro",
       "right": "scamblocklist",
       "intersection": 365,
-      "jaccard": 0.0016,
-      "overlap_of_smaller": 0.3895
-    },
-    {
-      "left": "hagezi_pro_plus",
-      "right": "urlhaus",
-      "intersection": 350,
-      "jaccard": 0.0014,
-      "overlap_of_smaller": 0.1502
-    },
-    {
-      "left": "hagezi_pro",
-      "right": "urlhaus",
-      "intersection": 349,
       "jaccard": 0.0015,
-      "overlap_of_smaller": 0.1497
+      "overlap_of_smaller": 0.3887
     },
     {
       "left": "hagezi_tif",
@@ -866,23 +866,23 @@
     {
       "left": "hagezi_tif",
       "right": "nocoin",
-      "intersection": 86,
+      "intersection": 84,
       "jaccard": 0.0001,
-      "overlap_of_smaller": 0.2756
+      "overlap_of_smaller": 0.2692
     },
     {
       "left": "hagezi_pro_plus",
       "right": "nocoin",
-      "intersection": 78,
+      "intersection": 79,
       "jaccard": 0.0003,
-      "overlap_of_smaller": 0.25
+      "overlap_of_smaller": 0.2532
     },
     {
       "left": "hagezi_pro",
       "right": "nocoin",
-      "intersection": 76,
+      "intersection": 77,
       "jaccard": 0.0003,
-      "overlap_of_smaller": 0.2436
+      "overlap_of_smaller": 0.2468
     },
     {
       "left": "hagezi_normal",
@@ -908,16 +908,16 @@
     {
       "left": "hagezi_badware_hoster",
       "right": "shadowwhisperer_malware",
-      "intersection": 41,
+      "intersection": 39,
       "jaccard": 0.0013,
-      "overlap_of_smaller": 0.029
+      "overlap_of_smaller": 0.028
     },
     {
       "left": "hagezi_badware_hoster",
       "right": "phishing_army",
-      "intersection": 32,
+      "intersection": 30,
       "jaccard": 0.0002,
-      "overlap_of_smaller": 0.0227
+      "overlap_of_smaller": 0.0215
     },
     {
       "left": "phishing_army",
@@ -936,9 +936,9 @@
     {
       "left": "hagezi_badware_hoster",
       "right": "phishing_filter",
-      "intersection": 26,
-      "jaccard": 0.0015,
-      "overlap_of_smaller": 0.0184
+      "intersection": 25,
+      "jaccard": 0.0014,
+      "overlap_of_smaller": 0.0179
     },
     {
       "left": "phishing_filter",
@@ -978,8 +978,8 @@
     {
       "left": "phishing_army",
       "right": "shadowwhisperer_malware",
-      "intersection": 9,
-      "jaccard": 0.0001,
+      "intersection": 8,
+      "jaccard": 0.0,
       "overlap_of_smaller": 0.0003
     },
     {
@@ -997,13 +997,6 @@
       "overlap_of_smaller": 0.0053
     },
     {
-      "left": "dandelion_antimalware",
-      "right": "hagezi_badware_hoster",
-      "intersection": 3,
-      "jaccard": 0.0002,
-      "overlap_of_smaller": 0.0021
-    },
-    {
       "left": "phishing_army",
       "right": "urlhaus",
       "intersection": 3,
@@ -1016,6 +1009,13 @@
       "intersection": 3,
       "jaccard": 0.0002,
       "overlap_of_smaller": 0.0013
+    },
+    {
+      "left": "dandelion_antimalware",
+      "right": "hagezi_badware_hoster",
+      "intersection": 2,
+      "jaccard": 0.0002,
+      "overlap_of_smaller": 0.0014
     },
     {
       "left": "hagezi_badware_hoster",

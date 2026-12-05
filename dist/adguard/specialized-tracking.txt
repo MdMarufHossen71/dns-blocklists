@@ -2,8 +2,8 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-12-04 04:36 UTC
-! Entries: 134449 domain rules
+! Generated: 2026-12-05 12:17 UTC
+! Entries: 134459 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -9665,6 +9665,7 @@
 ||analytics.glitch.cool^
 ||analytics.glitchcomet.com^
 ||analytics.global-energy-transformation.eu^
+||analytics.global-websystem.net^
 ||analytics.global.sky.com^
 ||analytics.globalalzplatform.org^
 ||analytics.globalbrandcommunication.com^
@@ -15500,6 +15501,7 @@
 ||analytics.slashdev.space^
 ||analytics.slashdotmedia.com^
 ||analytics.slatersolutions.be^
+||analytics.slavecity.com^
 ||analytics.slavlee.de^
 ||analytics.slbsltd.co.uk^
 ||analytics.sleepoutfitters.com^
@@ -17261,6 +17263,7 @@
 ||analytics.vivoqui.it^
 ||analytics.vivun.com^
 ||analytics.vivy.app^
+||analytics.vixcloud.cc^
 ||analytics.vixio.support^
 ||analytics.vizcart.io^
 ||analytics.vizer.tech^
@@ -18095,6 +18098,7 @@
 ||analytics1.wehostmacs.com^
 ||analytics1.wpmudev.com^
 ||analytics10.com^
+||analytics16-normal-useast8.tiktokw.us^
 ||analytics2.audiencepsynch.com^
 ||analytics2.cajuclc.com^
 ||analytics2.databird.app^
@@ -18479,6 +18483,7 @@
 ||api-hotmart-tracking-manager.hotmart.com^
 ||api-idp.buffalowildwings.com^
 ||api-kampane.dovera.sk^
+||api-location.sunlogin.oray.com^
 ||api-log-analytics.cloud.toast.com^
 ||api-logger.curejoy.com^
 ||api-lytics.macpaw.com^
@@ -23765,6 +23770,7 @@
 ||cdna.rqt-paiement.cofidis.fr^
 ||cdna.tst-paiement.cofidis.fr^
 ||cdna.zopa.com^
+||cdnbasket.net^
 ||cdnbbl.kotak.com^
 ||cdnbbw.kotak.com^
 ||cdnbc-logs.hangseng.com^
@@ -23827,6 +23833,7 @@
 ||cdntm.rodanandfields.com^
 ||cdnvideos.sbs^
 ||cdnweb.aoscdn.com^
+||cdnwidget.com^
 ||cdnx.baiadellesirene.it^
 ||cdnx.capogrossocamerota.it^
 ||cdnx.hotelbaiadidiamante.it^
@@ -40206,6 +40213,7 @@
 ||gmn.gloo.com^
 ||gmreg5.net^
 ||gms.greatschools.org^
+||gmss.use2.prd.api.discomax.com^
 ||gmt-stape.powermatch.dk^
 ||gmt.reactuniverseconf.com^
 ||gmtr.gargiuloemaiello.com^
@@ -46129,6 +46137,7 @@
 ||hubble.remschijf.nl^
 ||hubmetrics.samsclub.com^
 ||hubspotanalytics.com^
+||hubspoteventtracking-na2.net^
 ||huckabuy.com^
 ||hudb.pl^
 ||huddly-stats.azurewebsites.net^
@@ -46570,7 +46579,6 @@
 ||idrove.it^
 ||ids-irl.abb.com^
 ||ids-irl.global.abb^
-||ids.cdnwidget.com^
 ||idsequoia.ai^
 ||idsfq.katespade.de^
 ||idsod.catholic.com^
@@ -46871,6 +46879,7 @@
 ||inconclusiveaction.com^
 ||increasingly.co^
 ||ind-aly-1.firsthive.com^
+||index-exchange-staging.workers.dev^
 ||indexa-matomo.up.railway.app^
 ||indexplorer.fr^
 ||indexstat.index.hu^
@@ -50150,6 +50159,7 @@
 ||lhst.mencrush.com^
 ||lhst.reidframed.com^
 ||lhtgm.cymbiotika.ca^
+||li.cnn.com^
 ||li2kclq.com^
 ||li3k4d70ig52.resourceya.com^
 ||lib.aniakruk.pl^
@@ -57731,6 +57741,7 @@
 ||log2.r2games.com^
 ||log2.user-clicks.com^
 ||log21.makeshop.co.kr^
+||log3.radiko.jp^
 ||log30.makeshop.co.kr^
 ||log4.nl^
 ||log7.citibusinessonline.com^
@@ -57745,6 +57756,7 @@
 ||logbase.io^
 ||logbor.com^
 ||logcenter.cupshe.com^
+||logcollect01.apl01.spmode.ne.jp^
 ||logcollector.entreda.com^
 ||logconfig.polarisoffice.com^
 ||logcounter.com^
@@ -58306,6 +58318,7 @@
 ||m.gooux.com^
 ||m.inproma.de^
 ||m.millamilla.jp^
+||m.neostarfield.com^
 ||m.nolte-internet.com^
 ||m.olympia.it^
 ||m.refriamericas.com^
@@ -61884,6 +61897,7 @@
 ||matomo.mzibo.net^
 ||matomo.n2.agency^
 ||matomo.n3xs.io^
+||matomo.n4.hu^
 ||matomo.nada.de^
 ||matomo.naehmaschinen-welt.de^
 ||matomo.nageler.info^
@@ -75202,11 +75216,7 @@
 ||optimise.net^
 ||optimix.cn^
 ||optimize.eneatec.com^
-||optimize.ly^
 ||optimizeanalytics.com^
-||optimizely-edge.com^
-||optimizely.co.uk^
-||optimizely.com^
 ||optimizely.samsara.com^
 ||optimizely.wsj.com^
 ||optimost.com^
@@ -75420,6 +75430,7 @@
 ||ota.mistergreen.nl^
 ||ota.re-covers.nl^
 ||otdor.theprofitlab.biz^
+||otel-collector.reliability.smartnews.net^
 ||otel-edge.dashapi.com^
 ||otel-gw.booking.com^
 ||otel-hfo.fareharbor.engineering^
@@ -76100,7 +76111,6 @@
 ||pcv.pariscityvision.com^
 ||pcw-data.video.iqiyi.com^
 ||pczmj.southerntide.com^
-||pd.cdnwidget.com^
 ||pd.claranet.com^
 ||pd.hyas.co.jp^
 ||pd.qsidental.com^
@@ -81098,7 +81108,6 @@
 ||piwix.kerv.fr^
 ||piwo.presspol.com^
 ||pix.airbusgroup.com^
-||pix.cdnwidget.com^
 ||pix.googletagservice.com^
 ||pix.lendingtree.com^
 ||pix.pub^
@@ -81152,7 +81161,6 @@
 ||pixel.casponline.com.br^
 ||pixel.catrts.com^
 ||pixel.ccolector.com^
-||pixel.cdnwidget.com^
 ||pixel.cefaleiaparafisioterapeutas.com^
 ||pixel.cerescanali.com^
 ||pixel.chaty.app^
@@ -85140,8 +85148,6 @@
 ||report-api.alireviews.io^
 ||report-machine.com^
 ||report-uri.cloudflare.com^
-||report-uri.com^
-||report-uri.io^
 ||report.23video.com^
 ||report.alhalalcosmetics.de^
 ||report.bansa.co.kr^
@@ -85816,6 +85822,7 @@
 ||rpbc1.smartblinds.nl^
 ||rpbpo.armra.com^
 ||rpc.bestprice.gr^
+||rpctrk.com^
 ||rpdata.mapadelareconquista.online^
 ||rpf00trk.com^
 ||rpfkgf.volksfreund.de^
@@ -85850,6 +85857,7 @@
 ||rqtgk.breathedivinity.com^
 ||rqtrk.eu^
 ||rqzpv.designstuff.com.au^
+||rr-tracksvr.com^
 ||rr.bizrate.com^
 ||rrbsb.applevacations.com^
 ||rrc.redrattlercreative.com^
@@ -87433,7 +87441,6 @@
 ||salecycle.com^
 ||salepower24.pl^
 ||sales-support.vise.com^
-||sales.accredible.com^
 ||sales.adthena.com^
 ||sales.alloy.co^
 ||sales.asayauto.com^
@@ -100960,7 +100967,6 @@
 ||sp.valumart.ca^
 ||sp.vcstar.com^
 ||sp.visaliatimesdelta.com^
-||sp.vtex.com^
 ||sp.wausaudailyherald.com^
 ||sp.wisconsinrapidstribune.com^
 ||sp.ydr.com^
@@ -101075,7 +101081,6 @@
 ||spertrk.com^
 ||spessu.mustanojankello.fi^
 ||spezc.blessed-bananas.com^
-||spfy-pxl.archive-digger.com^
 ||spghr.com^
 ||spgo.bisnow.com^
 ||spgo.io^
@@ -124846,6 +124851,7 @@
 ||titan.babytree.com^
 ||titan01.babytree.com^
 ||titoboard-ss.zavydeals.com^
+||tivan.video.yahoo.com^
 ||tivipdd.buscamed.com^
 ||tivo.gtm.agencia241.com^
 ||tiw.meublezvous.com^
@@ -125673,6 +125679,7 @@
 ||traces.ai^
 ||traces.sr.roku.com^
 ||tracify.ai^
+||tracing.squarespace.com^
 ||tracing.yelp.com^
 ||tracingsampler-events.g.ebay.com^
 ||track-app.org^
@@ -126265,6 +126272,7 @@
 ||track.mvtcorp.com.br^
 ||track.myalarmcenter1.com^
 ||track.myautosweetstats.com^
+||track.mydesi2.club^
 ||track.mysalezone.com^
 ||track.myvoice-surveys.com^
 ||track.naccas.org^
@@ -127442,6 +127450,7 @@
 ||tracking.lavazzapro.de^
 ||tracking.lcsdriven.com^
 ||tracking.lead-plus.jp^
+||tracking.leeep.jp^
 ||tracking.legalnysoft.pl^
 ||tracking.lengow.com^
 ||tracking.leoninestudios.com^
@@ -128174,7 +128183,6 @@
 ||trbohub.com^
 ||trc-us.superedge.co.jp^
 ||trc.agile-coding.net^
-||trc.archive-digger.com^
 ||trc.bikesquare.eu^
 ||trc.demobaza.com^
 ||trc.empreenderdinheiro.com.br^
@@ -128430,6 +128438,7 @@
 ||trk.rel.deals^
 ||trk.rythmworld.in^
 ||trk.sanmichelealfiume.it^
+||trk.servefilesonly.com^
 ||trk.shopstylecollective.com^
 ||trk.simbo.de^
 ||trk.software-dealz.de^
@@ -128461,6 +128470,7 @@
 ||trk2dkt.com^
 ||trkapi.impact.com^
 ||trkcliq.com^
+||trkclks.com^
 ||trkde.russellhobbs.com^
 ||trkdml.com^
 ||trkdml4.com^
