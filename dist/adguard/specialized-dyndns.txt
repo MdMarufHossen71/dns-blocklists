@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-05 12:17 UTC
-! Entries: 1946 domain rules
+! Generated: 2026-12-06 12:14 UTC
+! Entries: 1947 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -138,7 +138,6 @@
 ||apps.dj^
 ||apptechservices.com^
 ||architecturevogue.com^
-||arenaceballos.com^
 ||aressco.tv^
 ||arquivirtual.com^
 ||as14627.net^
@@ -479,6 +478,7 @@
 ||duia.ro^
 ||duia.us^
 ||duiadns.net^
+||dumb1.com^
 ||dvr-ddns.com^
 ||dvrcam.info^
 ||dvrdns.org^
@@ -1921,6 +1921,7 @@
 ||ww4.us^
 ||www1.biz^
 ||wwwhost.biz^
+||wwwhost.us^
 ||x1dns.com^
 ||x24hr.com^
 ||x443.pw^

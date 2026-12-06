@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-05 12:17 UTC
-# Entries: 9565 domain rules
+# Generated: 2026-12-06 12:14 UTC
+# Entries: 9570 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -2482,6 +2482,7 @@ facebookid.live
 faceboook-app.com
 fal.cn
 fam.ag
+famousurl.com
 famu.cc
 fandan.co
 fandom.link
@@ -2634,6 +2635,7 @@ forms.gle
 forr.com
 forsakenx.live
 fortheinfo.net
+fortunium.xyz
 fossibot.pro
 found.ee
 fourshort.com
@@ -6092,6 +6094,7 @@ qrlinkolustur.com
 qrlinky.app
 qrlit.com
 qrlnk.co.uk
+qrly.io
 qrly.uk
 qrme.be
 qrmee.ru
@@ -6179,6 +6182,7 @@ rakyat.dev
 rallytxt.com
 rantenah.com
 ranvz.co
+rapidsend.cfd
 rapurl.com
 ratemyqr.com
 raullozano.net
@@ -6404,7 +6408,6 @@ rsmonkey.com
 rss.care
 rsshort.com
 rstr.me
-rsurl.site
 rt.se
 rtc.la
 rtfo.site
@@ -6575,7 +6578,6 @@ sbz.kr
 sc.link
 sc.mp
 sc.org
-sc.ts460.com
 sc1o.com
 scalboostclub.com
 scalelink.fr
@@ -6763,6 +6765,7 @@ short-link.co
 short-link.me
 short-link.net
 short-ly.co
+short-me.me
 short-url.co
 short-url.link
 short-url.org
@@ -7339,6 +7342,7 @@ snip.ly
 snip.ng
 snipi.io
 snipify.net
+snipio.co
 snipitx.com
 sniplify.me
 sniplink.co
@@ -7442,6 +7446,7 @@ sqrx.io
 squ.re
 squadgen.com
 squarejawmedia.com
+squeez.org
 squeezelinks.com
 squid.us
 sqzr.cz
@@ -8048,6 +8053,7 @@ toolssagar.com
 topfiften.com
 topkale.me
 toplistt.com
+topsubcvelens.life
 topt.al
 topurl.cc
 tori.top
@@ -8533,7 +8539,6 @@ urlbit.co
 urlbit.io
 urlbit.online
 urlbit.pro
-urlbox.cc
 urlbrief.com
 urlbutter.link
 urlc.net
