@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-06 12:14 UTC
-! Entries: 1947 domain rules
+! Generated: 2026-12-07 13:52 UTC
+! Entries: 1946 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1115,7 +1115,6 @@
 ||kompaniet.nu^
 ||kozow.com^
 ||ksk-saratov.ru^
-||kvrddns.com^
 ||kyrgyzstan.kg^
 ||l5.ca^
 ||labradapr.com^

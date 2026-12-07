@@ -2,8 +2,8 @@
 ! dns-blocklists — Dating (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dating
-! Generated: 2026-12-06 12:14 UTC
-! Entries: 1439 domain rules
+! Generated: 2026-12-07 13:52 UTC
+! Entries: 1464 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -126,6 +126,7 @@
 ||asiafriendfinder.com^
 ||asiame.com^
 ||asian-meet.com^
+||asiandate.com^
 ||asiandating.com^
 ||asiandatingplanet.com^
 ||asianfaces.co.uk^
@@ -134,6 +135,7 @@
 ||asianhearts.com^
 ||asianlovesearch.com^
 ||asianmatching.com^
+||asiannext.com^
 ||asianpeoplemeet.com^
 ||asiansingles.co.za^
 ||asianwomendate.com^
@@ -160,6 +162,7 @@
 ||bbwdate.net^
 ||bbwdating.co.za^
 ||bbwlove.ca^
+||bbwsingles.net^
 ||be2.at^
 ||be2.ch^
 ||be2.com^
@@ -184,6 +187,7 @@
 ||bicupid.com^
 ||bigchurch.com^
 ||bikerdatelink.com^
+||bikernext.com^
 ||bikerplanet.com^
 ||bikerplanet.com.au^
 ||bildkontakte.de^
@@ -241,6 +245,7 @@
 ||celibparis.com^
 ||chatdate.app^
 ||chatevangelica.it^
+||chatjapan.net^
 ||chattijd.be^
 ||chemistry.com^
 ||chinesedating.co.nz^
@@ -277,6 +282,7 @@
 ||cougar.mx^
 ||countrysinglesplace.com^
 ||couplesdating.co.nz^
+||cowboymate.com^
 ||crossdressinglover.com^
 ||csajokespasik.hu^
 ||cuckold-lovers.com^
@@ -344,6 +350,7 @@
 ||dateseniors.co.za^
 ||dateseniorukrainian.com^
 ||datesforyou.org^
+||datesomebody.com^
 ||datesuffolksingles.co.uk^
 ||datetheuk.com^
 ||datetonight.in^
@@ -413,6 +420,7 @@
 ||delawareflirt.com^
 ||democraticpeoplemeet.com^
 ||derya.com^
+||deutschchat.net^
 ||dfg.co.za^
 ||dial01.fr^
 ||dial02.fr^
@@ -536,6 +544,7 @@
 ||e-amour.ch^
 ||easternhoneys.com^
 ||easy-chat.net^
+||ebonymatches.com^
 ||edarling.fr^
 ||edate.com^
 ||edating.dk^
@@ -549,6 +558,7 @@
 ||elitemate.com^
 ||elitesingles.co.za^
 ||elovedates.com^
+||elvaltrandi.com^
 ||encount.com^
 ||encounters.uk^
 ||encuentroadulto.es^
@@ -599,6 +609,8 @@
 ||flirthits.com^
 ||flirtic.ee^
 ||flirtingbuddies.com^
+||flirtmax.com^
+||flirtmax.ph^
 ||flirtmoi.com^
 ||flirtpiraten.com^
 ||flirtschiff.com^
@@ -666,6 +678,7 @@
 ||happysingles.fr^
 ||harmonylove.com^
 ||hasimausi.de^
+||hawaiiflirt.com^
 ||heavenly-match.com^
 ||heliumdating.com^
 ||herkert.name^
@@ -725,6 +738,7 @@
 ||interracialgaydating.com^
 ||interracialism.com^
 ||interracialmatcher.com^
+||iowaflirt.com^
 ||italianpeoplemeet.com^
 ||itocd.net^
 ||iwantu.com^
@@ -795,6 +809,7 @@
 ||lexa.nl^
 ||lgbt-dating.com^
 ||libimseti.cz^
+||likesingles.com^
 ||lilaherzen.de^
 ||lipsticklesbians.net^
 ||localgilfs.com^
@@ -822,6 +837,7 @@
 ||lovearts.com^
 ||loveasians.com^
 ||loveawake.com^
+||lovechatme.com^
 ||lovedating.be^
 ||lovedesir.fr^
 ||loveismatch.com^
@@ -848,6 +864,7 @@
 ||maatje.net^
 ||madacherie.com^
 ||madurabuscajoven.com.mx^
+||maineflirt.com^
 ||makelove.co.il^
 ||manwoman.com.au^
 ||mariadating.com^
@@ -874,9 +891,11 @@
 ||maxi-offerte.com^
 ||mazaltov.org^
 ||mcdating.dk^
+||mdates.com^
 ||mecacroquer.com^
 ||meet-dating.com^
 ||meeta-img.com^
+||meetacowboy.com^
 ||meetarabic.com^
 ||meetasiangirls.com^
 ||meetattheairport.com^
@@ -920,6 +939,7 @@
 ||mixeddating.net^
 ||mon-bled.com^
 ||monsecretsexy.com^
+||motordating.net^
 ||mtch.com^
 ||muslimdatingplanet.com^
 ||muslimsingles.co.za^
@@ -1201,6 +1221,7 @@
 ||seekeo.com^
 ||seekingcougars.com^
 ||seeklovenet.s3.amazonaws.com^
+||seekmeetdate.com^
 ||sekscamera.nl^
 ||senior-love-match.co.uk^
 ||seniorbdsmusa.us^
@@ -1321,6 +1342,8 @@
 ||tantanapp.com^
 ||tattoolovers.com^
 ||tchatche.com^
+||tchatmature.com^
+||tchatonline.net^
 ||teamo.ru^
 ||teendatingplanet.com^
 ||teendatingsite.net^
@@ -1393,6 +1416,7 @@
 ||ultrarichmatch.com^
 ||unefemmeronde.com^
 ||upforit.com^
+||upoznaj-me.com^
 ||uppdating.com^
 ||upward-app.com^
 ||urbansocial.com^
@@ -1459,6 +1483,7 @@
 ||yourfirstdating.com^
 ||yourjewishdate.com^
 ||yoursecrethookup.com^
+||zabavazaodrasle.com^
 ||zabido.com^
 ||zarf.com^
 ||zhenai91.com^

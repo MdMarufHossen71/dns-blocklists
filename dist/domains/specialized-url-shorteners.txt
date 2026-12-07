@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-06 12:14 UTC
-# Entries: 9570 domain rules
+# Generated: 2026-12-07 13:52 UTC
+# Entries: 9573 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1315,7 +1315,6 @@ brg.mobi
 bridg.ee
 bridge.dev
 brief.ly
-briefen.me
 brightestbeginning.me
 brightsci.io
 briidge.life
@@ -1561,6 +1560,7 @@ chogan.store
 chogoon.com
 chooze.me
 chop.ad
+choply.co
 chopurl.io
 chort.me
 chts.tw
@@ -2559,7 +2559,6 @@ fitz.ms
 fiuhkt.com
 fixi.me
 fiy.no
-fjr24.com
 fkjp.5ab.xyz
 fl-y.com
 flameurl.com
@@ -3365,6 +3364,7 @@ ic9.in
 icanhaz.com
 ice.bio
 ice.bz
+ice.lol
 ichini.me
 icit.fr
 ick.li
@@ -3446,6 +3446,7 @@ inddrive.com
 indeedhi.re
 indexure.com
 inds.me
+induknaga.xyz
 indvix.com
 indy.st
 inf.money
@@ -6057,6 +6058,7 @@ qrab.eu
 qraus.com
 qrb.us
 qrbee.net
+qrbiolink.com
 qrcaard.com
 qrcc.io
 qrcc.me
@@ -6150,6 +6152,7 @@ qxa.me
 qxp.cz
 qxp.sk
 qzr2.com
+qzxva.com
 r-7.co
 r.babscon.com
 r.bioinfweb.info
@@ -6412,6 +6415,7 @@ rt.se
 rtc.la
 rtfo.site
 rtk.tools
+rtr.sh
 rtube.nl
 rtvote.com
 rtxt.co
@@ -6765,7 +6769,6 @@ short-link.co
 short-link.me
 short-link.net
 short-ly.co
-short-me.me
 short-url.co
 short-url.link
 short-url.org
@@ -7354,6 +7357,7 @@ snipp.dev
 snipqr.com
 snipr.com
 snipurl.com
+snipurl.me
 snipurl.net
 snipy.co
 snipzr.com
@@ -8176,7 +8180,6 @@ tsz4.me
 tt.gt
 tt.vg
 ttad.me
-ttbad.com
 ttc.is
 ttcclear.io
 ttco.io

@@ -2,8 +2,8 @@
 ! dns-blocklists — Indonesia (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-indonesia
-! Generated: 2026-12-06 12:14 UTC
-! Entries: 131 domain rules
+! Generated: 2026-12-07 13:52 UTC
+! Entries: 133 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -102,6 +102,7 @@
 ||jagoiklan.com^
 ||jagopromo.com^
 ||jasaiklan.com^
+||jsc.mgid.com^
 ||klik4.me^
 ||klikajadeh.com^
 ||layarotaku.id^
@@ -132,6 +133,7 @@
 ||scripts.jixie.media^
 ||see-work.info^
 ||serbada.com^
+||servedby.mgid.com^
 ||sitti.co.id^
 ||statics1.tceru134gsur.ru^
 ||sv.sleeklyyallaer.com^
