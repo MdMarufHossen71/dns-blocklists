@@ -2,7 +2,7 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-12-07 13:52 UTC
+! Generated: 2026-12-08 14:43 UTC
 ! Entries: 134512 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
@@ -22277,7 +22277,6 @@
 ||bs.yandex.ru^
 ||bsbho.randco.com^
 ||bsd.brandschutzdozenten.de^
-||bsg.brave.com^
 ||bsgnw.astoria-activewear.com^
 ||bshlk.boutiquebb.co^
 ||bshntrk.com^
@@ -129655,6 +129654,7 @@
 ||umami.futurearchi.io^
 ||umami.gafner.swiss^
 ||umami.galaxybot.app^
+||umami.galgamebox.top^
 ||umami.gaohangip.com^
 ||umami.gbsl.website^
 ||umami.gcc.lennons.xyz^

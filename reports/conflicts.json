@@ -79,17 +79,6 @@
           ]
         },
         {
-          "allowed": "ad.cityu.edu.hk",
-          "kind": "source_allow",
-          "conflicting_block": "ad.cityu.edu.hk",
-          "blocking_sources": [
-            "hagezi_ultimate"
-          ],
-          "allows_covering_block": [
-            "ad.cityu.edu.hk"
-          ]
-        },
-        {
           "allowed": "ad.mallingeiendommer.no",
           "kind": "source_allow",
           "conflicting_block": "mallingeiendommer.no",
@@ -391,7 +380,7 @@
         }
       ],
       "project_allow_count": 4,
-      "source_allow_count": 28,
+      "source_allow_count": 27,
       "denylist_added": 0,
       "denylist_removed_allows": 0,
       "flat_exception_cascades": 18
@@ -538,7 +527,7 @@
   },
   "source_exception_removals": {
     "hagezi_nsfw": {
-      "removed": 17,
+      "removed": 16,
       "added": 0
     },
     "steven_black_porn": {
