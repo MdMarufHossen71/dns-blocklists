@@ -2,8 +2,8 @@
 ! dns-blocklists — Korea (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-korea
-! Generated: 2026-12-08 14:43 UTC
-! Entries: 942 domain rules
+! Generated: 2026-12-09 17:02 UTC
+! Entries: 943 domain rules
 ! Exceptions emitted: 43
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -899,6 +899,7 @@
 ||tagtree.co.kr^
 ||tapioni.com^
 ||targetpush.co.kr^
+||tblcontent.com^
 ||teads.tv^
 ||tenping.kr^
 ||tg1.aniview.com^

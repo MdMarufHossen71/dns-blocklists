@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-08 14:43 UTC
-# Entries: 1903 domain rules
+# Generated: 2026-12-09 17:02 UTC
+# Entries: 1905 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -890,6 +890,7 @@ humorvisite.eu
 hunnur.com
 hyperhost.icu
 iamallama.com
+iamgr.com
 iask.in
 ics.tw
 id.web.id
@@ -1434,6 +1435,7 @@ peanutbox.com
 pedie.info
 peiseler.us
 pendulumaudio.com
+peoplepower.hk
 peregrineair.com
 perezsecurity.com
 petrimex.com

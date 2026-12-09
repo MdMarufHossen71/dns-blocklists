@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-12-08 14:43 UTC
+! Generated: 2026-12-09 17:02 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -218,7 +218,7 @@
 ||*.ooo^$denyallow=term.ooo|toast.ooo
 ||*.partners^$denyallow=1password.partners|nvidia.partners|stripe.partners|xh.partners
 ||*.parts^$denyallow=r.parts
-||*.party^$denyallow=ducks.party|mstdn.party|ntc.party|searchengine.party|spankbang.party|sukonbu.party|thrown.party|wmars.party
+||*.party^$denyallow=ducks.party|megadance.party|mstdn.party|ntc.party|searchengine.party|spankbang.party|sukonbu.party|thrown.party|wmars.party
 ||*.pet^$denyallow=kickthespy.pet|kuma.pet
 ||*.pharmacy^$denyallow=safe.pharmacy
 ||*.phd^$denyallow=rafael.phd

@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-08 14:43 UTC
-! Entries: 9397 domain rules
+! Generated: 2026-12-09 17:02 UTC
+! Entries: 9399 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -317,7 +317,6 @@
 ||5url.net^
 ||5v-v.com^
 ||5w.fit^
-||5z8.info^
 ||6.gp^
 ||6.ly^
 ||60.dk^
@@ -363,7 +362,6 @@
 ||7news.link^
 ||7ny.tv^
 ||7oi.de^
-||7or.net^
 ||7vd.cn^
 ||7z.si^
 ||8.ly^
@@ -873,6 +871,7 @@
 ||avl.mx^
 ||avlne.ws^
 ||avlr.co^
+||avtk.io^
 ||avtub.pw^
 ||avyc.io^
 ||avydn.co^
@@ -1667,6 +1666,7 @@
 ||clps.app^
 ||clr.tax^
 ||clsks.space^
+||clubhouse.it.com^
 ||clvr.rocks^
 ||clybi.us^
 ||cme.sh^
@@ -2736,7 +2736,6 @@
 ||getbio.co^
 ||getbiolink.com^
 ||getbiolink.me^
-||getbitly.pro^
 ||getblue.me^
 ||getf.ly^
 ||getlasso.co^
@@ -3259,6 +3258,7 @@
 ||hurl.it^
 ||hurl.ws^
 ||husband92.com^
+||hutbz.com^
 ||hutmat.in^
 ||hux.link^
 ||huxley.social^
@@ -3503,6 +3503,7 @@
 ||itapipo.ca^
 ||itari.co^
 ||itdad.info^
+||itdmusic.top^
 ||iterasi.net^
 ||ithuxi.com^
 ||iti.bz^
@@ -6594,7 +6595,6 @@
 ||share.goingsocial.gr^
 ||share.uplifted.ai^
 ||share2.io^
-||shareease.link^
 ||sharein.com^
 ||sharelinkpro.com^
 ||sharem.tech^
@@ -8032,7 +8032,6 @@
 ||tt.gt^
 ||tt.vg^
 ||ttad.me^
-||ttbad.com^
 ||ttc.is^
 ||ttcclear.io^
 ||ttco.io^
@@ -8369,6 +8368,7 @@
 ||url5.org^
 ||url50.com^
 ||url56x.com^
+||url647.xyz^
 ||url666x.com^
 ||url6x.com^
 ||url724.link^
@@ -8540,6 +8540,7 @@
 ||urlx.graphicwallet.com^
 ||urlx.ie^
 ||urlx.org^
+||urlxh.com^
 ||urlxray.com^
 ||urly.co^
 ||urly.fi^
@@ -9236,6 +9237,7 @@
 ||yourls.newstargeted.com^
 ||yourls.org^
 ||yourls.ph-freiburg.de^
+||yourls.website^
 ||yourwish.es^
 ||yous.ee^
 ||youweepingt.org^
