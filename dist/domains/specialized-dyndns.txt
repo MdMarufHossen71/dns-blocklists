@@ -2,7 +2,7 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-09 17:02 UTC
+# Generated: 2026-12-10 18:35 UTC
 # Entries: 1905 domain rules
 # Exceptions applied: 42
 # Risk level: medium
@@ -1212,7 +1212,6 @@ mrbonus.com
 mrface.com
 mrnorris.com
 mrslove.com
-msof.us
 mtrstore.com
 mudchute.com
 musterihizmetleri.com
@@ -1657,6 +1656,7 @@ spdns.org
 spdyn.de
 spectrumnet.bg
 spelar.se
+spottt.com
 spr.io
 sql01.com
 sqlconcepts.com

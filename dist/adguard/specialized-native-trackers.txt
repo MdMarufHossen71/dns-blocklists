@@ -2,8 +2,8 @@
 ! dns-blocklists — Native trackers (all vendors) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-trackers
-! Generated: 2026-12-09 17:02 UTC
-! Entries: 2544 domain rules
+! Generated: 2026-12-10 18:35 UTC
+! Entries: 2543 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -273,7 +273,6 @@
 ||appconf-ocs-us.heytapdl.com^
 ||appconf-sgp.heytapdl.com^
 ||appconf.heytapdownload.com^
-||applemediaservices.com^
 ||applicationinsights.azure.com^
 ||applicationinsights.microsoft.com^
 ||appstore-trace-h5sdk.vivo.com.cn^

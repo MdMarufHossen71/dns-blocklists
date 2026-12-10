@@ -2,7 +2,7 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-09 17:02 UTC
+! Generated: 2026-12-10 18:35 UTC
 ! Entries: 1905 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
@@ -1211,7 +1211,6 @@
 ||mrface.com^
 ||mrnorris.com^
 ||mrslove.com^
-||msof.us^
 ||mtrstore.com^
 ||mudchute.com^
 ||musterihizmetleri.com^
@@ -1656,6 +1655,7 @@
 ||spdyn.de^
 ||spectrumnet.bg^
 ||spelar.se^
+||spottt.com^
 ||spr.io^
 ||sql01.com^
 ||sqlconcepts.com^

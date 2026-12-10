@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-12-09 17:02 UTC
+! Generated: 2026-12-10 18:35 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -79,7 +79,7 @@
 ||*.claims^
 ||*.click^$denyallow=buybox.click|fibra.click|popcat.click|popdog.click|porsche.click|qr-code.click|ravelin.click|wmg.click
 ||*.clothing^
-||*.club^$denyallow=1kb.club|1mb.club|250kb.club|512kb.club|acstuff.club|assettocorsa.club|baby-beamup.club|chinaq.club|ctrl-c.club|debian.club|digipres.club|hack.club|hd-olimpo.club|hopium.club|j-novel.club|mbcherohub.club|no-js.club|nocss.club|readme.club|rwinfo.club|skin.club|thelemmy.club|tilde.club|tmdb.club|xhtml.club
+||*.club^$denyallow=1kb.club|1mb.club|250kb.club|512kb.club|acstuff.club|assettocorsa.club|baby-beamup.club|chinaq.club|circulovicioso.club|ctrl-c.club|debian.club|digipres.club|hack.club|hd-olimpo.club|hopium.club|j-novel.club|mbcherohub.club|no-js.club|nocss.club|readme.club|rwinfo.club|skin.club|thelemmy.club|tilde.club|tmdb.club|xhtml.club
 ||*.cm^$denyallow=google.cm|prop.cm
 ||*.co.com^
 ||*.college^
