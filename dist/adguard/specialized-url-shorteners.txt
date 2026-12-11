@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-10 18:35 UTC
-! Entries: 9399 domain rules
+! Generated: 2026-12-11 19:53 UTC
+! Entries: 9402 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -432,7 +432,6 @@
 ||abbriv.net^
 ||abbriv.org^
 ||abbrr.com^
-||abbybrickner.com^
 ||abc.li^
 ||abc11.tv^
 ||abc13.co^
@@ -4969,6 +4968,7 @@
 ||moovit.me^
 ||more.sh^
 ||moreluck.xyz^
+||morganchris.com^
 ||morimo.info^
 ||mork.ro^
 ||morphurl.com^
@@ -6704,6 +6704,7 @@
 ||shortcut.ac^
 ||shortduck.com^
 ||shorte.ink^
+||shorte.net^
 ||shorte.st^
 ||shortearner.in^
 ||shorteasy.com^
@@ -7458,6 +7459,7 @@
 ||swi.nu^
 ||swiftation.com^
 ||swiftlink.app^
+||swiftlnx.com^
 ||swifttopia.com^
 ||swifturl-1bdc.vercel.app^
 ||swig.gs^
@@ -9256,6 +9258,7 @@
 ||yuk.nu^
 ||yukibio.com^
 ||yul.is^
+||yun.ir^
 ||yusite.my.id^
 ||yvjycr.com^
 ||yweb.com^
