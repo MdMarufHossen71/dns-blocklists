@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-11 19:53 UTC
-! Entries: 9402 domain rules
+! Generated: 2026-12-12 18:35 UTC
+! Entries: 9404 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -317,6 +317,7 @@
 ||5url.net^
 ||5v-v.com^
 ||5w.fit^
+||5z8.info^
 ||6.gp^
 ||6.ly^
 ||60.dk^
@@ -505,7 +506,6 @@
 ||adf.ly^
 ||adfly.cc^
 ||adfoc.us^
-||adfractal.com^
 ||adialerts.com^
 ||adil.win^
 ||adjh.pt^
@@ -1004,6 +1004,7 @@
 ||beree.io^
 ||bersatu.me^
 ||beshort.io^
+||betaloop.io^
 ||betaxfree.net^
 ||beteshis.com^
 ||beth.games^
@@ -1877,6 +1878,7 @@
 ||cuttify.io^
 ||cuttly.io^
 ||cuttly.pro^
+||cutto.io^
 ||cutts.in^
 ||cuturl.com^
 ||cuturl.net^
@@ -2308,7 +2310,6 @@
 ||eminvergil.vercel.app^
 ||emirat.es^
 ||emixon.pro^
-||emmelinebrickner.com^
 ||emojied.net^
 ||emp.onl^
 ||empukjeru.site^
@@ -2484,7 +2485,6 @@
 ||ffxiv.link^
 ||fgurl.net^
 ||fhurl.com^
-||fi9.ir^
 ||fiatconnect.app^
 ||fibr.ai^
 ||fic.my.id^
@@ -5057,6 +5057,7 @@
 ||my.taptoconnect.app^
 ||my1.ca^
 ||my3777.app^
+||myanlink.com^
 ||myaz.tech^
 ||mybio.bio^
 ||mybiotree.com^
@@ -6452,6 +6453,7 @@
 ||sayfn.com^
 ||sayhi.bio^
 ||sazi.to^
+||sbgo.io^
 ||sbily.ncontiero.com^
 ||sbird.co^
 ||sbirds.us^
@@ -8160,7 +8162,6 @@
 ||ufcqc.link^
 ||ufflink.com^
 ||ufg.to^
-||ufjqt.com^
 ||ug.cz^
 ||ugm.id^
 ||ugp.io^
@@ -8583,6 +8584,7 @@
 ||usf.services^
 ||usglife.com^
 ||usheethe.com^
+||usherjusticefalling.com^
 ||ushort.me^
 ||ushort.my^
 ||ushort.xyz^
