@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-12 18:35 UTC
-! Entries: 9404 domain rules
+! Generated: 2026-12-13 18:02 UTC
+! Entries: 9409 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -2210,6 +2210,7 @@
 ||earl.sh^
 ||earn4link.in^
 ||earn4url.com^
+||earnesst.website^
 ||earnestwiles.com^
 ||earnfly.net^
 ||earnpays.com^
@@ -6124,6 +6125,7 @@
 ||read.bi^
 ||readb.io^
 ||readeach.com^
+||readfor.us^
 ||readhacker.news^
 ||readserie.com^
 ||readthis.ca^
@@ -6164,6 +6166,7 @@
 ||redtolnk.com^
 ||redu.it^
 ||reducelnk.com^
+||redvt.cc^
 ||reel.io^
 ||reelsdownload.net^
 ||ref.gs^
@@ -8102,6 +8105,7 @@
 ||txeduofficial.com^
 ||txpl.us^
 ||txtpass.com^
+||txtr.cc^
 ||txul.cn^
 ||ty.gy^
 ||tyasd.com^
@@ -8379,6 +8383,7 @@
 ||url77xx.com^
 ||url7x.com^
 ||urla.ru^
+||urladda.com^
 ||urlah.com^
 ||urlao.com^
 ||urlaz.com^

@@ -2,8 +2,8 @@
 # dns-blocklists — Other regions (regional)
 # Format: Domains
 # Profile: regional-other-regions
-# Generated: 2026-12-12 18:35 UTC
-# Entries: 2068 domain rules
+# Generated: 2026-12-13 18:02 UTC
+# Entries: 2069 domain rules
 # Exceptions applied: 62
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1960,6 +1960,7 @@ upsales.com
 upsbezahlung.com
 userneeds.dk
 utbyte.io
+utmmanager.net
 utt.impactcdn.com
 valentinosverige.com
 valspe.com.br
