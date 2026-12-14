@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-13 18:02 UTC
-# Entries: 1905 domain rules
+# Generated: 2026-12-14 19:42 UTC
+# Entries: 1902 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -36,7 +36,6 @@
 0x.no
 100mountain.com
 10dv.com
-10x.es
 120v.ac
 123ddns.com
 1337.cx
@@ -1524,7 +1523,6 @@ ridespirals.com
 ro.lt
 robinhud.com
 robot-armies.com
-rockingwranchinc.com
 ron.si
 root.sx
 root64.de
@@ -1766,7 +1764,6 @@ tzo.org
 ucvradio.cl
 udp64.de
 ufcfan.org
-ufodns.com
 ugo.si
 uicp.cn
 uicp.fun

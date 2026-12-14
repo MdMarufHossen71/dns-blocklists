@@ -2,8 +2,8 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-12-13 18:02 UTC
-! Entries: 134554 domain rules
+! Generated: 2026-12-14 19:42 UTC
+! Entries: 134568 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -3860,6 +3860,7 @@
 ||afzph.myarthaus.com^
 ||ag3z58htek.execute-api.us-west-2.amazonaws.com^
 ||agaso.de^
+||agb60wl.com^
 ||agcs-knowledge.allianz.com^
 ||agenciaplanner.arenaeletromusic.com.br^
 ||agency.elevationservicesllc.com^
@@ -22341,6 +22342,7 @@
 ||bucklemail.com^
 ||bucksiteanalytics.com^
 ||budapest.imprenditore-vero.com^
+||buddy-shops.com^
 ||buddy.skipbuddy.com.au^
 ||buddystat.com^
 ||budgetingsolutions.co.uk^
@@ -22422,6 +22424,7 @@
 ||butterbulb.com^
 ||butterburst.com^
 ||butterfly.rfortherestofus.com^
+||button.click^
 ||buttonladybug.com^
 ||buukm.asarai.com^
 ||buwal.uni-wuppertal.de^
@@ -24340,6 +24343,7 @@
 ||ck.matratzen-nach-mass.de^
 ||ck.wohnwagenmatratzen.com^
 ||ck.zzipps.com^
+||ck8a6iad.com^
 ||ckclick.com^
 ||ckfkzn.dubz.com^
 ||ckhfv.bangnbody.com^
@@ -27861,6 +27865,7 @@
 ||ct.capterra.com^
 ||ct.cariitti.fi^
 ||ct.clectiq.com^
+||ct.ddc.venmo.com^
 ||ct.fastpasslearning.com^
 ||ct.imagine.io^
 ||ct.inkkari.net^
@@ -33309,6 +33314,7 @@
 ||datastape.hometexbd.com^
 ||datastape.institutoexaltere.com.br^
 ||datastape.macronadlan.co.il^
+||datastat.me^
 ||datatechone.com^
 ||datatechonert.com^
 ||datatrack.congressocied.com.br^
@@ -33348,6 +33354,7 @@
 ||datorum.wb-fernstudium.de^
 ||datos.internationalcoverpool.es^
 ||datos.miaudifono.com^
+||datosly.com^
 ||datum.jsdelivr.com^
 ||daufv.sher.vc^
 ||daughterstone.com^
@@ -33373,6 +33380,7 @@
 ||db.cord-tie.com^
 ||db4objects.com^
 ||db4objects.org^
+||db5po4lk.com^
 ||db6gbm9trk.com^
 ||dback.work^
 ||dbcru.ryka.com^
@@ -37462,6 +37470,7 @@
 ||ezrcd.uniforms4healthcare.com^
 ||ezsok.mokumono.com^
 ||ezstat.ru^
+||ezwheels.com^
 ||ezzdk.lectricebikes.com^
 ||f-log-at.grammarly.io^
 ||f-log-extension.grammarly.io^
@@ -39624,6 +39633,7 @@
 ||geo.battle.net^
 ||geo.clients.config.office.akadns.net^
 ||geo.cnbc.com^
+||geo.ddc.venmo.com^
 ||geo.dealsontips.com^
 ||geo.digitalpoint.com^
 ||geo.emol.cl^
@@ -121968,6 +121978,7 @@
 ||symphonyretailai.com^
 ||syn.ebilet.pl^
 ||synametrics.com^
+||synapoe.com^
 ||synapticdigital.com^
 ||sync-a8.cocolocala.jp^
 ||sync-usor.tidaltv.com.akadns.net^
@@ -126342,6 +126353,7 @@
 ||track.mrjet.se^
 ||track.mspmagtracking.com^
 ||track.mtasrv.net^
+||track.muddymats.com^
 ||track.mueen-mkh.com^
 ||track.muhammod.com^
 ||track.multicrediario.com.br^
@@ -130311,6 +130323,7 @@
 ||up.juicysneakers.com.br^
 ||up.nytimes.com^
 ||up.rttshop.com.br^
+||up.swordflake.com^
 ||up.upficient.com^
 ||upa-logger.east.aws.openshift.bestbuy.com^
 ||upalytics.com^
@@ -132999,6 +133012,7 @@
 ||wonderflow.ai^
 ||wondersofwildlifenews.com^
 ||wondersofwildlifenews.org^
+||wonprises.com^
 ||wood.theoakbedstore.co.uk^
 ||woodpecker.ember.ly^
 ||woodpecker.mikehalliday.com^

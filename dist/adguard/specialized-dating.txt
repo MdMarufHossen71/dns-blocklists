@@ -2,8 +2,8 @@
 ! dns-blocklists — Dating (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dating
-! Generated: 2026-12-13 18:02 UTC
-! Entries: 1464 domain rules
+! Generated: 2026-12-14 19:42 UTC
+! Entries: 1465 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -853,6 +853,7 @@
 ||lovespiritually.com^
 ||lovestruck.com^
 ||lovetest.com^
+||lovewhilepregnant.com^
 ||lovez.jp^
 ||lovinga.com^
 ||lovoo.com^

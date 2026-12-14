@@ -2,8 +2,8 @@
 ! dns-blocklists — Korea (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-korea
-! Generated: 2026-12-13 18:02 UTC
-! Entries: 943 domain rules
+! Generated: 2026-12-14 19:42 UTC
+! Entries: 944 domain rules
 ! Exceptions emitted: 43
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -414,6 +414,7 @@
 ||cad.donga.com^
 ||cadvv.heraldm.com^
 ||cafe-ads-api.daum.net^
+||cafe24hosting.weblog.cafe24.com^
 ||candyjelly.com^
 ||cas.criteo.com^
 ||casalemedia.com^

@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-13 18:02 UTC
-# Entries: 9409 domain rules
+# Generated: 2026-12-14 19:42 UTC
+# Entries: 9403 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -55,7 +55,6 @@
 0vo.me
 0x.re
 0x3.me
-0xy.me
 1000ps.to
 1001giris.com
 100freeonlinetools.vercel.app
@@ -136,7 +135,6 @@
 1u2.ru
 1un.fr
 1url.co.uk
-1url.com
 1url.cz
 1url.it
 1url.my
@@ -2335,7 +2333,6 @@ enter.id.vn
 entm.ag
 eohelp.link
 epicureanrecipevault.one
-eplt.net
 epmlnk.io
 epochtim.es
 ept.ms
@@ -2585,7 +2582,6 @@ forms.gle
 forr.com
 forsakenx.live
 fortheinfo.net
-fortunium.xyz
 fossibot.pro
 found.ee
 fourshort.com
@@ -2974,7 +2970,6 @@ goo.vc
 goodmoejo.art
 goodpics.net
 goodwinlink.com
-googl.my.id
 google-url.com
 googleidmaps.live
 goolink.cc
@@ -3080,6 +3075,7 @@ h5bio.com
 ha4l.com
 haa.su
 hab.cx
+hadej.co
 hadshq.com
 hala.li
 halloit.eu
@@ -6259,7 +6255,6 @@ rli.io
 rls.my
 rlu.ru
 rmmlink.com
-rmocy.com
 rmsc.io
 rmuti.me
 rmv.io
@@ -7529,7 +7524,6 @@ t2mio.pulsem.me
 t2r.lv
 t77reg.click
 ta.co
-ta.gd
 taajir.me
 taam.io
 taap.it
@@ -9256,6 +9250,7 @@ yrawf.com
 yrkus.com
 ysear.ch
 yt.cool
+yt.vu
 yts.nu
 ytube.io
 ytubl.ink
@@ -9337,7 +9332,6 @@ zig.ht
 zight-shortner.replit.app
 zight.com
 zik.link
-zim.ad
 zimy.pw
 zinlly.pro
 zip.link
