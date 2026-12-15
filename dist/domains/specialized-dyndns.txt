@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-14 19:42 UTC
-# Entries: 1902 domain rules
+# Generated: 2026-12-15 23:29 UTC
+# Entries: 1887 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -152,7 +152,6 @@ asuscomm.com
 at-band-camp.net
 ath.cx
 atholdinginc.com
-atlantatruckdrivingschool.us
 auraria.org
 authorizeddns.net
 authorizeddns.org
@@ -292,7 +291,6 @@ con-ip.com
 conditsis.com
 contepsa.com
 coolpage.biz
-coplien.org
 corbina.ru
 coreytech.com
 couchpotatofries.org
@@ -452,7 +450,6 @@ dray-dns.de
 drayddns.com
 draydns.de
 dream.org.il
-dropfiles.net
 drunkensailor.org
 dsmtp.com
 dtdns.com
@@ -605,7 +602,6 @@ eolicatalinay.cl
 epac.to
 epicgamer.org
 epicmilk.com
-eptechguys.com
 esmtp.biz
 essentialventure.com
 essexregional.org
@@ -661,7 +657,6 @@ flashhub.net
 flashserv.net
 flat4free.com
 flazzard.com
-fleetmanagement.biz
 flexiblegeeks.com
 flick2.me
 flick2.net
@@ -821,7 +816,6 @@ ham-radio-op.net
 ham.gd
 hamshack.info
 happyforever.com
-hatenboer.org
 hbmc.net
 health-carereform.com
 her.name
@@ -887,7 +881,6 @@ hulichicken.com
 humboldtoils.com
 humorvisite.eu
 hunnur.com
-hyperhost.icu
 iamallama.com
 iamgr.com
 iask.in
@@ -1389,7 +1382,6 @@ onmypc.us
 onthewifi.com
 ooguy.com
 opik.net
-opior.com
 oray.com
 oray.com.cn
 oray.in
@@ -1514,7 +1506,6 @@ recruitment7.com
 recyclesolutionsllc.com
 redirectme.net
 redundantdns.com
-reijn.org
 remoteaccess.me
 remotecam.nu
 remotewire.net
@@ -1569,7 +1560,6 @@ sendsmtp.com
 seo.id.lv
 sequoiapartners.com
 serendipityshores.com
-serprise.com
 servebbs.com
 servebbs.net
 servebbs.org
@@ -1716,18 +1706,15 @@ tekkennetwork.com
 tempors.com
 texasdollies.com
 tftpd.net
-tgssys.com
 thatip.com
 thddns.net
 the-button.com
 thehomeserver.net
-themcmillans.org
 thenest.org
 thenme.net
 theoceanforest.com
 thesemmels.com
 theworkpc.com
-thingsnewandused.com
 thruhere.net
 ticp.net
 ticp.vip
@@ -1778,7 +1765,6 @@ undo.it
 uni.cx
 unibutton.com
 unitedhardwood.com
-universalonline.com
 unusualperson.com
 updatecache.net
 upperrealm.com
@@ -1900,7 +1886,6 @@ ydns.eu
 ydns.io
 ygto.com
 yi.org
-yiannamarie.com
 yicp.fun
 yiff.fi
 yn.lt

@@ -2,8 +2,8 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-12-14 19:42 UTC
-! Entries: 134568 domain rules
+! Generated: 2026-12-15 23:29 UTC
+! Entries: 134574 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -15862,6 +15862,7 @@
 ||analytics.stevewalesch.lu^
 ||analytics.stg.online.xl.pt^
 ||analytics.stickup.bg^
+||analytics.stickysites.ch^
 ||analytics.stifter-haus.at^
 ||analytics.stifter-haus.eu^
 ||analytics.stifter-haus.org^
@@ -22688,6 +22689,7 @@
 ||c615.denverpost.com^
 ||c6cmgvtrk.com^
 ||c6orlterk.com^
+||c6rjclk.com^
 ||c705.trentonian.com^
 ||c729.autoexpress.co.uk^
 ||c7bwtrk.com^
@@ -29059,6 +29061,7 @@
 ||d2n92a4bi8klzf.cloudfront.net^
 ||d2na2p72vtqyok.cloudfront.net^
 ||d2nj2idkddbtuj.cloudfront.net^
+||d2nysvt2e2u12u.cloudfront.net^
 ||d2o5idwacg3gyw.cloudfront.net^
 ||d2o9p5vky89u4e.cloudfront.net^
 ||d2oarllo6tn86.cloudfront.net^
@@ -76336,6 +76339,7 @@
 ||personalive.ai^
 ||personalizado.caicobrindes.net.br^
 ||personalization-api.delta.com^
+||personalization-speedtest.omega.maestra.io^
 ||personalization-web-stable.mindbox.ru^
 ||personalization.bloomberg.com^
 ||personalization.centech.glulive.com^
@@ -111804,6 +111808,7 @@
 ||starman.fathomdns.com^
 ||starmatrix11.com^
 ||starry-galaxy.com^
+||start.aftersell.app^
 ||start.dahausdigital.com^
 ||start.ef.com^
 ||start.ewicenter.pl^
@@ -125473,6 +125478,7 @@
 ||topichawaii.com^
 ||toplist.cz^
 ||toplist.eu^
+||toplist.sk^
 ||topofferlink.com^
 ||topofthehill.brynje.no^
 ||topspin.npo.nl^

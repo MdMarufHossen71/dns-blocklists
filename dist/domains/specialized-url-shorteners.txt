@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-14 19:42 UTC
-# Entries: 9403 domain rules
+# Generated: 2026-12-15 23:29 UTC
+# Entries: 9366 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -146,7 +146,6 @@
 1xregister.vip
 1z.lc
 1zr.in
-1zx.ir
 2.gd
 2.gp
 2.ht
@@ -191,7 +190,6 @@
 2qr.bz
 2qyq.vip
 2s.gg
-2sap.com
 2scan.co
 2short.ai
 2tea.ch
@@ -270,7 +268,6 @@
 48l.ir
 49r.de
 49rs.co
-4a.lol
 4alink.net
 4b.is
 4bio.cc
@@ -581,7 +578,6 @@ aishorterlink.com
 aisurl.com
 aitwwl.co
 aiurl.app
-aje.biz.id
 aje.io
 ajher.com
 ajn.me
@@ -960,7 +956,6 @@ bc.tc
 bc.vc
 bca.id
 bcene.ws
-bcfyi.ca
 bch.gg
 bchf.life
 bckr.club
@@ -1112,7 +1107,6 @@ bitfy.cc
 biti.pw
 bitigee.com
 bitily.com.br
-bitl.app
 bitl.to
 bitlee.site
 bitley.in
@@ -1134,7 +1128,6 @@ bitly.to
 bitly.weballtools.com
 bitly.ws
 bitlyli.com
-bitlylinks.com
 bitlyshort.com
 bitlz.cc
 bitq.link
@@ -1184,7 +1177,6 @@ bladisnel.com
 blap.net
 blbrd.cm
 blck.by
-blddd.com
 ble.pl
 bleenk.co
 blink.hirebiz.com
@@ -1292,7 +1284,6 @@ bridge.dev
 brief.ly
 brightestbeginning.me
 brightsci.io
-briidge.life
 brisktopia.com
 briurl.com
 brk.im
@@ -1502,7 +1493,6 @@ cfre.in
 cga.marketing
 cga.social
 cgatx.com
-cgvoice.live
 ch.run
 cha.ms
 change-erp.com
@@ -1694,7 +1684,6 @@ coachingtree.com
 coba.la
 cockroa.ch
 cocn.in
-codango.run
 codegood.net
 codesm.com
 codewithcode.com
@@ -2129,7 +2118,6 @@ dr-lisa.life
 drag.li
 dre.li
 dreamshigh.life
-drect.net
 drinks.me
 dripurl.com
 drnx.ir
@@ -2293,7 +2281,6 @@ el1nk.com
 el32.com
 ela.st
 elaxima.pro
-eliasbrickner.com
 elink.ly
 elinks.bio
 elivr.in
@@ -2360,7 +2347,6 @@ esqr.co
 esun.co
 esyurl.com
 et2.top
-etinyurl.com
 etkt.fr
 etoro.tw
 etp.tw
@@ -2530,7 +2516,6 @@ flink.is
 flinkio.com
 flip.it
 fliplink.eu
-fliplink.io
 fll.sh
 fllk.io
 fllw.link
@@ -2922,7 +2907,6 @@ go1.day
 go2.do
 go2.me
 go2ct.pro
-go2cut.com
 go2l.ir
 go2ln.com
 go2my.info
@@ -3220,7 +3204,6 @@ hpvk.com
 hrbl.me
 hrbrg.co
 href.ar
-href.in
 href.li
 href.pw
 hs-uk.co
@@ -3240,7 +3223,6 @@ htxt.it
 hu.berlin
 hub.fm
 hub.theciu.vn
-hubet.run
 hubs.la
 hubs.li
 hubs.ly
@@ -3383,7 +3365,6 @@ indahnyaberbagi.shop
 indeedhi.re
 indexure.com
 inds.me
-induknaga.xyz
 indvix.com
 indy.st
 inf.money
@@ -3594,7 +3575,6 @@ jieee.sbs
 jijr.com
 jilitrick.live
 jinrizuiyouhui.com
-jio.sh
 jio.to
 jiourl.com
 jitlinks.therichonline.com
@@ -3949,6 +3929,7 @@ lb.cm
 lbtw.tw
 lc-s.co
 lc.cx
+lc.net.br
 lccs.ovh
 lckyrll.com
 lcp.ovh
@@ -4447,7 +4428,6 @@ linqry.com
 linqup.in
 lintlink.com
 linxonly.com
-linxy.pro
 lionl.ink
 liquid.loans
 lisar.lisaraeswan.com
@@ -4700,7 +4680,6 @@ machess.org
 maejo.link
 maga.lu
 magatxt.us
-magnet-mind.com
 mah.to
 maha77.site
 maicowa.xyz
@@ -4711,7 +4690,6 @@ make.my
 makeashorterlink.com
 makemyl.ink
 makeshort.top
-makeshorturl.com
 makeurlshorter.com
 making.party
 makyo.io
@@ -4812,7 +4790,6 @@ megapay.online
 megasite.link
 megritools.com
 meindl-shoes.de
-melchiorbrenneman.com
 melissahotdeals.com
 mely.me
 menang.win
@@ -5807,7 +5784,6 @@ projycto.com
 prolink168.com
 prolinks.me
 promo-visits.site
-promtric.com
 pronat360.com
 proof.click
 proofstuff.com
@@ -5947,7 +5923,6 @@ qrab.eu
 qraus.com
 qrb.us
 qrbee.net
-qrbiolink.com
 qrcaard.com
 qrcc.io
 qrcc.me
@@ -6081,7 +6056,6 @@ rawabty.com
 rayburn.link
 rayzershort.com
 rb.gy
-rb6.me
 rbcz.io
 rbit.vision
 rblx.co
@@ -6112,7 +6086,6 @@ rdrclk.com
 rdrt.cc
 rds.ovh
 rdsaid.com
-rdt.li
 rdv.az
 rdy.cz
 rdz.me
@@ -6155,7 +6128,6 @@ redirectools.com
 redirects.ca
 redirigere.com
 redirme.com
-redirx.com
 redly.vip
 redr.me
 redsend.net
@@ -6514,7 +6486,6 @@ sdr168.site
 sdsdoc.org
 sdu.sk
 sdut.us
-sdwone.us
 se1.me
 seagate.media
 seamlessqrcode.com
@@ -6708,7 +6679,6 @@ shorte.ink
 shorte.net
 shorte.st
 shortearner.in
-shorteasy.com
 shortedge.pro
 shortedge.pro.cutestat.com
 shorten-url-professional-url-shortener.en.softonic.com
@@ -6898,7 +6868,6 @@ shorturl.ly
 shorturl.re
 shorturl.ru
 shorturl.vtcode.vn
-shorturl.win
 shorturl.ws
 shorturlapp.com
 shorturlbot.com
@@ -7048,7 +7017,6 @@ simp.ly
 simpleurl.link
 simpleurl.tech
 simpltrk.com
-simurl.com
 sina.lt
 sincere.ly
 sindo.me
@@ -7250,6 +7218,7 @@ socxo.io
 softyfy.com
 sokrati.ru
 solink.in
+solinks.com.br
 solsn.se
 sonoran.link
 soo.gd
@@ -7648,7 +7617,6 @@ the-bithub.com
 the-link.me
 the360tools.com
 the818challenge.com
-thebindaas.com
 thebiolinks.com
 thecamphb.com
 thedave.link
@@ -7802,13 +7770,11 @@ tinyurl.se
 tinyurl.smart-home.com.co
 tinyurlforbusiness.com
 tinyurll.io
-tinyurls.biz
 tinyurls.io
 tinyurlwebsite.com
 tinyurlz.co
 tinyvid.io
 tinyvnn.com
-tinywebz.com
 tinyy.xyz
 tipeos.com
 tiplink.ru
@@ -8049,6 +8015,7 @@ ttt.name
 ttt.onl
 tu.bongobd.com
 tu4.me
+tuasy.com
 tuckers.link
 tufts.au
 tulink.mx
@@ -8082,7 +8049,6 @@ twimgv.com
 twirl.otee.dev
 twishx.com
 twitspin.win
-twitterpan.com
 twitthis.com
 twiturl.de
 twixar.com
@@ -8818,7 +8784,6 @@ w1p.fr
 w2link.com
 w3dv.com
 w3n.us
-w3t.org
 w411.co
 w5n.co
 wa.gl
@@ -9034,7 +8999,6 @@ wx.pn
 wy.si
 wyyw.de
 wz.my
-x-d.me
 x-i.me
 x.co
 x.gd
@@ -9400,7 +9364,6 @@ zshortner.com
 zsirkacsa.hu
 zsr.link
 zsrbr.com
-zti.me
 zubbit.io
 zuitte.com
 zuitte.io

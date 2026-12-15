@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-14 19:42 UTC
-! Entries: 1902 domain rules
+! Generated: 2026-12-15 23:29 UTC
+! Entries: 1887 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -151,7 +151,6 @@
 ||at-band-camp.net^
 ||ath.cx^
 ||atholdinginc.com^
-||atlantatruckdrivingschool.us^
 ||auraria.org^
 ||authorizeddns.net^
 ||authorizeddns.org^
@@ -291,7 +290,6 @@
 ||conditsis.com^
 ||contepsa.com^
 ||coolpage.biz^
-||coplien.org^
 ||corbina.ru^
 ||coreytech.com^
 ||couchpotatofries.org^
@@ -451,7 +449,6 @@
 ||drayddns.com^
 ||draydns.de^
 ||dream.org.il^
-||dropfiles.net^
 ||drunkensailor.org^
 ||dsmtp.com^
 ||dtdns.com^
@@ -604,7 +601,6 @@
 ||epac.to^
 ||epicgamer.org^
 ||epicmilk.com^
-||eptechguys.com^
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
@@ -660,7 +656,6 @@
 ||flashserv.net^
 ||flat4free.com^
 ||flazzard.com^
-||fleetmanagement.biz^
 ||flexiblegeeks.com^
 ||flick2.me^
 ||flick2.net^
@@ -820,7 +815,6 @@
 ||ham.gd^
 ||hamshack.info^
 ||happyforever.com^
-||hatenboer.org^
 ||hbmc.net^
 ||health-carereform.com^
 ||her.name^
@@ -886,7 +880,6 @@
 ||humboldtoils.com^
 ||humorvisite.eu^
 ||hunnur.com^
-||hyperhost.icu^
 ||iamallama.com^
 ||iamgr.com^
 ||iask.in^
@@ -1388,7 +1381,6 @@
 ||onthewifi.com^
 ||ooguy.com^
 ||opik.net^
-||opior.com^
 ||oray.com^
 ||oray.com.cn^
 ||oray.in^
@@ -1513,7 +1505,6 @@
 ||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
-||reijn.org^
 ||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
@@ -1568,7 +1559,6 @@
 ||seo.id.lv^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||servebbs.com^
 ||servebbs.net^
 ||servebbs.org^
@@ -1715,18 +1705,15 @@
 ||tempors.com^
 ||texasdollies.com^
 ||tftpd.net^
-||tgssys.com^
 ||thatip.com^
 ||thddns.net^
 ||the-button.com^
 ||thehomeserver.net^
-||themcmillans.org^
 ||thenest.org^
 ||thenme.net^
 ||theoceanforest.com^
 ||thesemmels.com^
 ||theworkpc.com^
-||thingsnewandused.com^
 ||thruhere.net^
 ||ticp.net^
 ||ticp.vip^
@@ -1777,7 +1764,6 @@
 ||uni.cx^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unusualperson.com^
 ||updatecache.net^
 ||upperrealm.com^
@@ -1899,7 +1885,6 @@
 ||ydns.io^
 ||ygto.com^
 ||yi.org^
-||yiannamarie.com^
 ||yicp.fun^
 ||yiff.fi^
 ||yn.lt^
