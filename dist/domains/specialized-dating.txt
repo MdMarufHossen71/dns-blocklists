@@ -2,8 +2,8 @@
 # dns-blocklists — Dating (specialized)
 # Format: Domains
 # Profile: specialized-dating
-# Generated: 2026-12-15 23:29 UTC
-# Entries: 1465 domain rules
+# Generated: 2026-12-16 14:38 UTC
+# Entries: 1466 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -416,6 +416,7 @@ datingwebsite.co.za
 datingwithherpes.org
 datingzero.com
 datingzest.com
+datingzone.shop
 deafdatingzone.com
 deailinks.com
 delawareflirt.com

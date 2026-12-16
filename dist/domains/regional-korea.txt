@@ -2,8 +2,8 @@
 # dns-blocklists — Korea (regional)
 # Format: Domains
 # Profile: regional-korea
-# Generated: 2026-12-15 23:29 UTC
-# Entries: 944 domain rules
+# Generated: 2026-12-16 14:38 UTC
+# Entries: 945 domain rules
 # Exceptions applied: 43
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -677,6 +677,7 @@ marketingking.co.kr
 md.r114.co.kr
 media.adpnut.com
 media.adrcdn.com
+media.by.camp
 mediabp.kr
 mediacategory.com
 mediaindex.co.kr
