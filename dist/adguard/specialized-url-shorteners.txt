@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-16 14:38 UTC
-! Entries: 9357 domain rules
+! Generated: 2026-12-17 10:08 UTC
+! Entries: 9344 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -798,7 +798,6 @@
 ||arurl.us^
 ||arus.cc^
 ||aryenmotors.com^
-||as1ansl0t88.site^
 ||asap.to^
 ||asc.cool^
 ||ase.ink^
@@ -1223,7 +1222,6 @@
 ||boldphoto.link^
 ||bolstr.online^
 ||boltsly.com^
-||bom.so^
 ||bom.to^
 ||bom88.store^
 ||bonai.re^
@@ -2194,7 +2192,6 @@
 ||earnestwiles.com^
 ||earnfly.net^
 ||earnpays.com^
-||earnshort.site^
 ||earnshorter.com^
 ||earnshortly.com^
 ||earnwithlink.com^
@@ -2611,7 +2608,6 @@
 ||fuxx.us^
 ||fvrr.co^
 ||fw.ax^
-||fwb4me.us^
 ||fwd-2.com^
 ||fwd4.me^
 ||fwdme.info^
@@ -3107,7 +3103,6 @@
 ||hhbb.info^
 ||hhbw.io^
 ||hi.fan^
-||hi.kktv.to^
 ||hi.sat.cool^
 ||hi4.in^
 ||hibastyle.com^
@@ -3473,7 +3468,6 @@
 ||itapipo.ca^
 ||itari.co^
 ||itdad.info^
-||itdmusic.top^
 ||iterasi.net^
 ||ithuxi.com^
 ||iti.bz^
@@ -3818,7 +3812,6 @@
 ||kutt.ar-email.com.br^
 ||kutt.cengo.dev^
 ||kutt.chatforma.com^
-||kutt.co.in^
 ||kutt.comodo.com^
 ||kutt.crmgroup.ru^
 ||kutt.csweb.cloud^
@@ -6261,7 +6254,6 @@
 ||rsshort.com^
 ||rstr.me^
 ||rtc.la^
-||rtfo.site^
 ||rtk.tools^
 ||rtr.sh^
 ||rtube.nl^
@@ -6687,7 +6679,6 @@
 ||shorten.tv^
 ||shorten.world^
 ||shortened.website^
-||shortenedlinks.com^
 ||shortenedurl.me^
 ||shortener-url.com^
 ||shortener.amplittlegiant.com^
@@ -6767,7 +6758,6 @@
 ||shortlink.is^
 ||shortlink.net^
 ||shortlink.one^
-||shortlink.ovh^
 ||shortlink.sbs^
 ||shortlink.uk^
 ||shortlink1.com^
@@ -7752,7 +7742,6 @@
 ||tinyuri.com^
 ||tinyurl.com^
 ||tinyurl.dev^
-||tinyurl.direct^
 ||tinyurl.ee^
 ||tinyurl.hu^
 ||tinyurl.mobi^
@@ -8327,7 +8316,6 @@
 ||url5.org^
 ||url50.com^
 ||url56x.com^
-||url647.xyz^
 ||url666x.com^
 ||url6x.com^
 ||url724.link^
@@ -8832,7 +8820,6 @@
 ||webcataloger.com^
 ||webcut.net^
 ||webdevtutor.net^
-||webi.li^
 ||webinfos.info^
 ||weblink.biz^
 ||webmienphi.net^

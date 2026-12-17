@@ -2,8 +2,8 @@
 # dns-blocklists — Tracking / telemetry (specialized)
 # Format: Domains
 # Profile: specialized-tracking
-# Generated: 2026-12-16 14:38 UTC
-# Entries: 134811 domain rules
+# Generated: 2026-12-17 10:08 UTC
+# Entries: 134806 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -22009,7 +22009,6 @@ boar.indieweb.org
 board.de
 boavista.ondec.com.br
 bob.budgetthing.nl
-bob.dmpxs.com
 bobcat.pronounce.technology
 bobcat.snapshooter.io
 bobcat.wdng-fotograf.de
@@ -112022,8 +112021,6 @@ starget.airmiles.ca
 starget.beneplace.com
 starget.bestoforlando.com
 starget.bestofvegas.com
-starget.dev15plumbenefits.ebgaffiliates.com
-starget.dev8plumbenefits.ebgaffiliates.com
 starget.huntington.com
 starget.ladbrokes.be
 starget.latrobe.edu.au
@@ -123236,7 +123233,6 @@ t.zukr.co.uk
 t066.anwb.nl
 t0wrp0ob.com
 t1.edm.greencrossvets.com.au
-t1.gstatic.com
 t1.tacdn.com
 t1.wodboard.com
 t11.identity.aikyam.com
@@ -123262,7 +123258,6 @@ t13.thetravel.com
 t13.upworthy.com
 t13.venturebeat.com
 t133.sun-sentinel.com
-t2.gstatic.com
 t2.huluim.com
 t2.plino.ai
 t2.savvycal.com
