@@ -2,8 +2,8 @@
 # dns-blocklists — Indonesia (regional)
 # Format: Domains
 # Profile: regional-indonesia
-# Generated: 2026-12-17 10:08 UTC
-# Entries: 132 domain rules
+# Generated: 2026-12-18 09:52 UTC
+# Entries: 134 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -51,6 +51,7 @@ atgroup-link.id
 aurum.tirto.id
 berangkasilmu.com
 bergurukecina.fun
+bmadss.com
 bondeddarkenedswerve.com
 brand.ad
 c-stat.eu
@@ -62,11 +63,13 @@ cfs.uzone.id
 cfs1.uzone.id
 cfs2.uzone.id
 code.global.giraff.io
+colyoneabassin.com
 csf.uzone.id
 dairouzy.net
 decafeligiblyhad.com
 digiads.co.id
 doathair.com
+driverhugoverblown.com
 edomz.com
 embed.dugout.com
 etoads.net
@@ -103,7 +106,6 @@ iwtserve.com
 jagoiklan.com
 jagopromo.com
 jasaiklan.com
-jsc.mgid.com
 klik4.me
 klikajadeh.com
 layarotaku.id
@@ -133,7 +135,6 @@ sarapbeh.com
 scripts.jixie.media
 see-work.info
 serbada.com
-servedby.mgid.com
 sitti.co.id
 statics1.tceru134gsur.ru
 sv.sleeklyyallaer.com
@@ -158,6 +159,7 @@ villainoussession.com
 vkwaeo.com
 vm.ydstinkle.com
 webiklan.com
+whalpacceded.com
 xg.maidismsnackle.com
 yesads.com
 yllix.com

@@ -2,7 +2,7 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-17 10:08 UTC
+! Generated: 2026-12-18 09:52 UTC
 ! Entries: 9344 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
@@ -5132,6 +5132,7 @@
 ||nav.cx^
 ||naver.me^
 ||nawala.my^
+||nawalaku.com^
 ||nbanner.link^
 ||nbc4dc.com^
 ||nbcbay.com^
@@ -6424,7 +6425,6 @@
 ||sc.link^
 ||sc.mp^
 ||sc.org^
-||sc.ts460.com^
 ||sc1o.com^
 ||scalboostclub.com^
 ||scalelink.fr^
