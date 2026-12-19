@@ -2,8 +2,8 @@
 ! dns-blocklists — OPPO / Realme native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-oppo-realme
-! Generated: 2026-12-18 09:52 UTC
-! Entries: 514 domain rules
+! Generated: 2026-12-19 09:27 UTC
+! Entries: 512 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -77,8 +77,6 @@
 ||appconf-ocs-us.heytapdl.com^
 ||appconf-sgp.heytapdl.com^
 ||appconf.heytapdownload.com^
-||bdapi-ads-in.heytapmobile.com^
-||bdapi-ads-sg.heytapmobile.com^
 ||br.ekatox.com^
 ||browser-api-au.heytapmobile.com^
 ||browser-api-br.heytapmobile.com^

@@ -386,9 +386,21 @@
       "flat_exception_cascades": 18
     },
     "family": {
-      "project_allow_conflicts": [],
+      "project_allow_conflicts": [
+        {
+          "allowed": "mangaplus.shueisha.co.jp",
+          "kind": "project_allow",
+          "conflicting_block": "mangaplus.shueisha.co.jp",
+          "blocking_sources": [
+            "hagezi_nsfw"
+          ],
+          "allows_covering_block": [
+            "mangaplus.shueisha.co.jp"
+          ]
+        }
+      ],
       "source_allow_conflicts": [],
-      "project_allow_count": 0,
+      "project_allow_count": 1,
       "source_allow_count": 0,
       "denylist_added": 0,
       "denylist_removed_allows": 0,

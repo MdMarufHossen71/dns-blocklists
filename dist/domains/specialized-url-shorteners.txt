@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2026-12-18 09:52 UTC
-# Entries: 9344 domain rules
+# Generated: 2026-12-19 09:27 UTC
+# Entries: 9345 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1058,6 +1058,7 @@ biolink.blog
 biolink.cloud
 biolink.com.do
 biolink.domestic.com.tr
+biolink.page
 biolink.palcurr.com
 biolink.webtena.com
 biolinkexp.com
@@ -1645,7 +1646,6 @@ cloudnairy.net
 cloudnary.net
 cloudnery.net
 cloudradar.net
-cloudshrinker.com
 clourls.com
 clpr.tn
 clps.app
@@ -2111,6 +2111,7 @@ dr-lisa.life
 drag.li
 dre.li
 dreamshigh.life
+drect.net
 drinks.me
 dripurl.com
 drnx.ir
@@ -5259,6 +5260,7 @@ nsu.pe.cutestat.com
 nswroads.work
 ntalij.com
 ntap.com
+ntbk.io
 ntbk.tr
 ntbx.ir
 ntck.co
@@ -6826,7 +6828,6 @@ shortslinks.com
 shortslinks.site
 shortstat.com
 shortster.net
-shortsurl.site
 shortswitch.com
 shortthis.app
 shortturl.co
@@ -8144,7 +8145,6 @@ unapologeticzionist.org
 unc.live
 unclic.info
 undrarmr.co
-unelma.io
 unesa.me
 unesa.xyz
 uni.cf
@@ -9183,6 +9183,7 @@ yourls.net
 yourls.newstargeted.com
 yourls.org
 yourls.ph-freiburg.de
+yourls.pro
 yourls.website
 yourwish.es
 yous.ee

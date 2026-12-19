@@ -2,8 +2,8 @@
 ! dns-blocklists — Native trackers (all vendors) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-trackers
-! Generated: 2026-12-18 09:52 UTC
-! Entries: 2479 domain rules
+! Generated: 2026-12-19 09:27 UTC
+! Entries: 2477 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -41,7 +41,6 @@
 ||11-c3.bigdata.ctc.neo.xiaomi.com^
 ||3rdupgrade.pandora.xiaomi.com^
 ||5-c3.bigdata.ctc.neo.xiaomi.com^
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
 ||a.hl.mi.com^
@@ -362,8 +361,6 @@
 ||bd-ad-lgsmartad-com.aws-prd.net^
 ||bd-info-lgsmartad-com.aws-prd.net^
 ||bd-rdx2-lgtvsdp-com.aws-prd.net^
-||bdapi-ads-in.heytapmobile.com^
-||bdapi-ads-sg.heytapmobile.com^
 ||be-ad-lgsmartad-com.aws-prd.net^
 ||be-info-lgsmartad-com.aws-prd.net^
 ||be-rdx2-lgtvsdp-com.aws-prd.net^
@@ -1139,7 +1136,6 @@
 ||iadmoo.apple.com^
 ||iadsdk.apple.com^
 ||iadsdk.apple.com.akadns.net^
-||iadsdk.apple.com.edgekey.net^
 ||iadworkbench.apple.com^
 ||icosa-service-eu.allawnos.com^
 ||icosa-service-fr-01.allawnos.com^
@@ -1300,6 +1296,7 @@
 ||jp-rdx2-lgtvsdp-com.aws-prd.net^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
+||js.monitor.azure.com.homeonair.net^
 ||js0.cdn.applicationinsights.io^
 ||js0.tst.applicationinsights.io^
 ||js1.cdn.applicationinsights.io^
@@ -1529,10 +1526,12 @@
 ||measure.microsoft.com^
 ||measure.office.com^
 ||measure.office.com.akamaized.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
 ||measure.office.net.intern.schreinereistumpf.de^
+||measure.office.net.wifi.microdoc.com^
 ||media.pre.pandora.xiaomi.com^
 ||metok.sys.miui.com^
 ||metric.appex-rf.msn.com^
@@ -2257,7 +2256,6 @@
 ||sys.tv.india.xiaomi.com^
 ||sz-ad-lgsmartad-com.aws-prd.net^
 ||sz-info-lgsmartad-com.aws-prd.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^

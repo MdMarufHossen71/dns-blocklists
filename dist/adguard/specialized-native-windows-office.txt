@@ -2,8 +2,8 @@
 ! dns-blocklists — Windows / Office native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-windows-office
-! Generated: 2026-12-18 09:52 UTC
-! Entries: 400 domain rules
+! Generated: 2026-12-19 09:27 UTC
+! Entries: 401 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -28,7 +28,6 @@
 ! projects and are not responsible for their content.
 ! ==============================================================================
 
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
 ||a4.bing.com^
@@ -226,6 +225,7 @@
 ||ism-telemetry.trafficmanager.net^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
+||js.monitor.azure.com.homeonair.net^
 ||js0.cdn.applicationinsights.io^
 ||js0.tst.applicationinsights.io^
 ||js1.cdn.applicationinsights.io^
@@ -246,10 +246,12 @@
 ||measure.microsoft.com^
 ||measure.office.com^
 ||measure.office.com.akamaized.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
 ||measure.office.net.intern.schreinereistumpf.de^
+||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
 ||mobileleads.msn.com^
@@ -372,7 +374,6 @@
 ||statsfe2.ws.microsoft.com^
 ||stjjp.msn.com^
 ||swiftanalyticsprod.servicebus.windows.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^

@@ -2,8 +2,8 @@
 # dns-blocklists — Tracking / telemetry (specialized)
 # Format: Domains
 # Profile: specialized-tracking
-# Generated: 2026-12-18 09:52 UTC
-# Entries: 134806 domain rules
+# Generated: 2026-12-19 09:27 UTC
+# Entries: 134809 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -92202,6 +92202,7 @@ setup.dcu.dk
 sev.seevilla.at
 seva.sevasatkar.com
 seven.com
+sevenlytics.com
 sever.clodoaldopinho.com.br
 sever.shilpomoy.com
 severspate.jhonizini.com.br
@@ -127977,6 +127978,7 @@ tracking.psecu.com
 tracking.psychicoz.com
 tracking.puglia.network
 tracking.pulsehealth.tech
+tracking.punt.com
 tracking.puredigitalmarketing.com
 tracking.rabbits.world
 tracking.rainrebel.de
@@ -133304,6 +133306,7 @@ wowoferty.pl
 wowoffers24.com
 wowpromo.pl
 wowpromo24.com
+wowtraffic.pl
 wowtrendy.pl
 wowxmedia.com
 wowzi.co
