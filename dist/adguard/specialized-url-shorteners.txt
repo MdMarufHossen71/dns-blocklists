@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-19 09:27 UTC
-! Entries: 9345 domain rules
+! Generated: 2026-12-20 09:36 UTC
+! Entries: 9348 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -338,6 +338,7 @@
 ||711.is^
 ||71a.xyz^
 ||73.nu^
+||733s.com^
 ||74i.de^
 ||777online.life^
 ||77url.com^
@@ -1137,7 +1138,6 @@
 ||bittylink.com^
 ||bittyurl.co^
 ||bittyvi.com^
-||biturl.app^
 ||biturl.in^
 ||biturl.site^
 ||biturl.top^
@@ -1337,6 +1337,7 @@
 ||bung.ie^
 ||buoydeparturediscontent.com^
 ||burl.me^
+||buu.lat^
 ||buufjf.com^
 ||buy.interagio.com^
 ||buybitcoinsworldwide.com^
@@ -1635,7 +1636,6 @@
 ||cllab.co^
 ||clmp.me^
 ||clotplaynews.live^
-||cloudfare.icu^
 ||cloudfronte.net^
 ||cloudinaryy.net^
 ||cloudinery.net^
@@ -2309,6 +2309,7 @@
 ||enter.bestbody.com.au^
 ||enter.id.vn^
 ||entm.ag^
+||envs.sh^
 ||eohelp.link^
 ||epicureanrecipevault.one^
 ||epmlnk.io^
@@ -8047,7 +8048,6 @@
 ||txeduofficial.com^
 ||txpl.us^
 ||txtpass.com^
-||txtr.cc^
 ||txul.cn^
 ||ty.gy^
 ||tyasd.com^
@@ -8228,6 +8228,7 @@
 ||url-shortener-two-ashen.vercel.app^
 ||url-shortener.freebusinessapps.net^
 ||url-shortener.in^
+||url-shortener.info^
 ||url-shortener.me^
 ||url-shortening-api-challenge-intermediate.vercel.app^
 ||url-shortening.com^
@@ -8375,6 +8376,7 @@
 ||urlifypoint.com^
 ||urlifys.com^
 ||urlin.bio^
+||urlin.it^
 ||urlink-short.vercel.app^
 ||urlintel.com^
 ||urlio.co^
@@ -8920,6 +8922,7 @@
 ||work.ink^
 ||worldpay.live^
 ||worrysolve.com^
+||wounofoarausooy.net^
 ||wow.doctor^
 ||wow.link^
 ||wowly.co.in^

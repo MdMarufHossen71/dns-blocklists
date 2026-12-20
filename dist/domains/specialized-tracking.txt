@@ -2,8 +2,8 @@
 # dns-blocklists — Tracking / telemetry (specialized)
 # Format: Domains
 # Profile: specialized-tracking
-# Generated: 2026-12-19 09:27 UTC
-# Entries: 134809 domain rules
+# Generated: 2026-12-20 09:36 UTC
+# Entries: 134811 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -38056,7 +38056,6 @@ financialservices.nada.org
 financialservices.teranet.ca
 finch.condita.co.uk
 find-ip.net
-findfiles.net
 findmydevice-pa.googleapis.com
 findmyip.org
 findologic.com
@@ -131015,6 +131014,7 @@ vampirebat.jake8n.com
 vampirebat.tinamrak.com
 vampiresqu.minimanaged.com
 vampn.calpaktravel.com
+vandorise.com
 vandra.ai
 vanfireworks.com
 vanillaforums.com
@@ -133367,8 +133367,10 @@ ws4rfx8hjk.com
 ws5cujkl.com
 wsainc.com
 wsassets.sincrod.com
+wsd5sn5p.com
 wsgeoip.pdf-suite.com
 wsknow.net
+wslqob32asi.com
 wss.hrs.de
 wss.media
 wsstm.4gvn.com

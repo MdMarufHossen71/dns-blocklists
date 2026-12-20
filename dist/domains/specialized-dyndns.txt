@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-19 09:27 UTC
-# Entries: 1887 domain rules
+# Generated: 2026-12-20 09:36 UTC
+# Entries: 1889 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -286,6 +286,7 @@ compress.to
 compuinter.com
 computersforpeace.net
 compy.ca
+comsui.com
 comxa.com
 con-ip.com
 conditsis.com
@@ -1443,6 +1444,7 @@ pihpc.com
 pihpc.net
 pihq.net
 pii.at
+piii.net
 piroge.com
 pishell.com
 pishell.net
