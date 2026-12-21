@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-12-20 09:36 UTC
+! Generated: 2026-12-21 10:55 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -207,7 +207,7 @@
 ||*.mov^$denyallow=david.mov|peerflix.mov|pstream.mov
 ||*.name^$denyallow=chaosfunk.name|chris.boyle.name|crt.name|davidwalsh.name|hostaan.name|keenetic.name|stefvanbuuren.name|vlo.name
 ||*.navy^
-||*.new^$denyallow=bolt.new|doc.new|docs.new|drawing.new|drawings.new|form.new|forms.new|git.new|lecture.new|postgres.new|sheet.new|sheets.new|site.new|sites.new|slide.new|slides.new|vids.new
+||*.new^$denyallow=bolt.new|cal.new|doc.new|docs.new|document.new|drawing.new|drawings.new|form.new|forms.new|git.new|keep.new|lecture.new|meeting.new|postgres.new|presentation.new|sheet.new|sheets.new|site.new|sites.new|slide.new|slides.new|spreadsheet.new|vids.new
 ||*.ng^$denyallow=coupa.ng|google.com.ng|origami.ng
 ||*.ninja^$denyallow=cape.ninja|clash.ninja|dts.ninja|flashscore.ninja|giveaway.ninja|poe.ninja|protomedia.ninja|tgtg.ninja
 ||*.observer^$denyallow=project2025.observer
@@ -272,7 +272,7 @@
 ||*.sport^$denyallow=dyn.sport
 ||*.srl^
 ||*.store^$denyallow=adidashardware.store|benz.store|beyondagency.store|bigtimerush.store|bigtimerushuk.store|cleanmasters.store|cnckitchen.store|ergomech.store|ettoresoftware.store|fbits.store|g-h.store|glitchproductions.store|hacksmith.store|heavysaurus.store|hom.store|immich.store|iqunix.store|mchose.store|myexpresscarwash.store|myshopline.store|pbshop.store|peugeot.store|pyrocynical.store|roble.store|rokomari.store|shoplazza.store|shopware.store|sofascore.store|stan.store|stromae.store|tatemcrae.store|tatemcraeeu.store|timberjacks.store|xqc.store
-||*.studio^$denyallow=affinity.studio|ai.studio|firebase.studio|flourish.studio|inart.studio|starapps.studio|tivio.studio|woodsea.studio|zenn.studio
+||*.studio^$denyallow=affinity.studio|ai.studio|firebase.studio|flourish.studio|inart.studio|starapps.studio|tivio.studio|uisato.studio|woodsea.studio|zenn.studio
 ||*.style^$denyallow=nebula.style|primer.style|shiki.style
 ||*.su^$denyallow=encode.su|jpg4.su|jpg5.su|jpg6.su|promportal.su|saint2.su
 ||*.support^$denyallow=ada.support|jitsi.support|windrose.support

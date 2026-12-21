@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-20 09:36 UTC
-! Entries: 1889 domain rules
+! Generated: 2026-12-21 10:55 UTC
+! Entries: 1892 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -261,6 +261,7 @@
 ||cloudns.cc^
 ||cloudns.ch^
 ||cloudns.cl^
+||cloudns.club^
 ||cloudns.cx^
 ||cloudns.eu^
 ||cloudns.in^
@@ -269,6 +270,8 @@
 ||cloudns.org^
 ||cloudns.ph^
 ||cloudns.pro^
+||cloudns.pw^
+||cloudns.us^
 ||cloudwatch.net^
 ||cloudxns.net^
 ||cmirg.com^
@@ -559,7 +562,6 @@
 ||dynu.systems^
 ||dynuddns.com^
 ||dynuddns.net^
-||dynup.net^
 ||dynv4.net^
 ||dynv6.com^
 ||dynv6.net^
@@ -916,6 +918,7 @@
 ||inc.gs^
 ||independentonline.ro^
 ||indevs.in^
+||inet2.org^
 ||inflict.us^
 ||info.tm^
 ||inkcat.net^
