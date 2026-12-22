@@ -2,9 +2,9 @@
   "schema_version": 1,
   "project": "dns-blocklists",
   "repository": "MdMarufHossen71/dns-blocklists",
-  "build_timestamp": "2026-12-21T10:55:14+00:00",
+  "build_timestamp": "2026-12-22T10:32:43+00:00",
   "config_hash": "e1bab80a06a55a89c3c57614231a05a359a0d908a870ef0a4aa55d0898afb480",
-  "content_fingerprint": "4fbeed6fdc409b7266304a22683e3d1cd253f9dbf4ad3dc9dec84967365cd4e1",
+  "content_fingerprint": "71179408a771c98ee88af7fdd368011194cd3d4994d7e01db8cf41838b315a93",
   "license": "GPL-3.0-only",
   "disclaimer": "Blocklists can produce false positives. Review and test before use. No warranty is provided.",
   "outputs": [
@@ -14,11 +14,11 @@
       "label": "Balanced",
       "format": "adguard",
       "path": "adguard/balanced.txt",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5957125,
-      "sha256": "f59b2d25d0f85a98548458827570f7c14e9fbc4bcad585c0e170b826044f9db3",
+      "size_bytes": 6011152,
+      "sha256": "4faab77057db1d94c5e5e49726ad44203c153247c63a47f1e89f68ad6a736c3e",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -27,15 +27,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "everything",
@@ -43,11 +43,11 @@
       "label": "Everything",
       "format": "adguard",
       "path": "adguard/everything.txt",
-      "entries": 2192237,
+      "entries": 2150857,
       "wildcards": 2,
       "allows": 120,
-      "size_bytes": 46116528,
-      "sha256": "d1d6c50cc12ee87627912eae4b3a3cded8bc1e7393c1fb93d41f53e087856a63",
+      "size_bytes": 45362752,
+      "sha256": "d82adf698d19a25fc3e5b3a2660fa0a22e9a52f39f1b1b0880c74d51b4e3117c",
       "sources": [
         "adguard_dns_filter",
         "adguard_popup_hosts",
@@ -85,42 +85,42 @@
       ],
       "source_attribution": {
         "abpindo": 4,
-        "abpvn": 5442,
-        "adguard_dns_filter": 207441,
+        "abpvn": 5439,
+        "adguard_dns_filter": 207827,
         "adguard_popup_hosts": 148,
-        "adrules_china": 11410,
-        "anti_ad_china": 6643,
+        "adrules_china": 11424,
+        "anti_ad_china": 6647,
         "awavenue": 782,
-        "dandelion_antimalware": 2857,
+        "dandelion_antimalware": 2856,
         "dandelion_nordic": 67,
         "easylist_lithuania": 30,
         "filterslist_ko": 16,
         "frellwit_swedish": 154,
-        "hagezi_badware_hoster": 418,
-        "hagezi_tif": 809110,
-        "hagezi_ultimate": 174382,
+        "hagezi_badware_hoster": 422,
+        "hagezi_tif": 768020,
+        "hagezi_ultimate": 173497,
         "hufilter": 2,
         "macedonian": 34,
         "nocoin": 80,
-        "oisd_big": 103453,
+        "oisd_big": 103713,
         "onehosts_xtra": 731969,
         "persianblocker": 5,
         "peter_lowe": 1953,
-        "phishing_army": 62954,
-        "phishing_filter": 3853,
-        "scamblocklist": 13,
-        "shadowwhisperer_malware": 5930,
+        "phishing_army": 62655,
+        "phishing_filter": 3911,
+        "scamblocklist": 11,
+        "shadowwhisperer_malware": 5926,
         "stalkerware": 693,
-        "steven_black": 60559,
-        "turk_adlist": 330,
+        "steven_black": 60734,
+        "turk_adlist": 331,
         "turkish_ad_hosts": 495,
         "ublock_badware": 80,
-        "urlhaus": 865,
+        "urlhaus": 867,
         "youslist": 157
       },
       "risk": "high",
       "description": "Maximum union of every enabled general, security and regional source.",
-      "drop_from_previous": -53517
+      "drop_from_previous": 41380
     },
     {
       "id": "family",
@@ -128,11 +128,11 @@
       "label": "Family (Strict)",
       "format": "adguard",
       "path": "adguard/family.txt",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 19631339,
-      "sha256": "da3d5c49c7485ab3247d9005b3ff3e9b844c9633d764276f21cdf4cbfdae8fd6",
+      "size_bytes": 19362137,
+      "sha256": "946a5e96ca1ebdfbc5f82a05d6ad89769e464529aa736063752914fc2e743648",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -156,28 +156,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -185,24 +185,24 @@
       "label": "Lite",
       "format": "adguard",
       "path": "adguard/lite.txt",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 4180864,
-      "sha256": "40488ffa9529e82d31abe578bd3196f1b7b0585e36598ca5634c1fd7538a8d38",
+      "size_bytes": 4529388,
+      "sha256": "724b6f48305a4cdf50116d681923e6d210716a2741624ceb10509ada21ddb589",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -210,11 +210,11 @@
       "label": "Pro",
       "format": "adguard",
       "path": "adguard/pro.txt",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 7032776,
-      "sha256": "8d6573dd79bf08c1d66ef59379a5790b91798f45ff9fcc6ec729369e1652c83c",
+      "size_bytes": 7067432,
+      "sha256": "682e560f29338c055de060a7df70b944ed8fb341e952362807b62bd8a544b7b1",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -225,17 +225,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     },
     {
       "id": "regional-china",
@@ -243,24 +243,24 @@
       "label": "China (regional)",
       "format": "adguard",
       "path": "adguard/regional-china.txt",
-      "entries": 244823,
+      "entries": 245238,
       "wildcards": 2,
       "allows": 88,
-      "size_bytes": 5791977,
-      "sha256": "86a4059d7a938b2b0991ae80bca25c3b4a29185d0fdbadec62b48b1170d6e414",
+      "size_bytes": 5801312,
+      "sha256": "edca0066ec1ce42fe1e64d637e7614b2500a25e07dd9a4ed3a2664e77888f6bb",
       "sources": [
         "adrules_china",
         "anti_ad_china",
         "awavenue"
       ],
       "source_attribution": {
-        "adrules_china": 229215,
+        "adrules_china": 229630,
         "anti_ad_china": 15385,
         "awavenue": 254
       },
       "risk": "medium",
       "description": "Chinese regional advertising, tracking and malware domains.",
-      "drop_from_previous": -383
+      "drop_from_previous": -415
     },
     {
       "id": "regional-indonesia",
@@ -272,7 +272,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 4836,
-      "sha256": "a110accc61da79a166551f1f0b7fe60f5f724cc9e6d96a5a1ebd7822e81a6bfc",
+      "sha256": "a91f5d028dd7a319952840d5483816edb1ffb471e1a482cd0ac3230985792a20",
       "sources": [
         "abpindo"
       ],
@@ -293,7 +293,7 @@
       "wildcards": 0,
       "allows": 43,
       "size_bytes": 21872,
-      "sha256": "07b4163b0c3dc9f8f8906c0e7019cb51bdbc336e5e6023a14f287fbb92de9649",
+      "sha256": "7c25d97b89fec335f85abd4fac1ae065a4f4e159ab4ab3257a2fdcf028df738a",
       "sources": [
         "filterslist_ko",
         "youslist"
@@ -316,7 +316,7 @@
       "wildcards": 0,
       "allows": 62,
       "size_bytes": 48949,
-      "sha256": "c72d18cea1b05f384b4812019d6085820069c1a44150020071835569edb3e0ae",
+      "sha256": "708fb4912b9a7546e5cef95509748739d8426d8d8173c462efd15a29d956af0c",
       "sources": [
         "hufilter",
         "persianblocker",
@@ -347,7 +347,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 70499,
-      "sha256": "dd71855493e18595dbb196ccaacde18206998452d65c3ceb6939fb4e66a119ba",
+      "sha256": "7a47910e692c642b74acfc334d130d0cf166fa1661db985b55b44bb99c1b4be9",
       "sources": [
         "turk_adlist",
         "turkish_ad_hosts"
@@ -366,20 +366,20 @@
       "label": "Vietnam (regional)",
       "format": "adguard",
       "path": "adguard/regional-vietnam.txt",
-      "entries": 19342,
+      "entries": 19359,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 422125,
-      "sha256": "456f58dd4f85751cd5256c400b49758229f0b37411526bb3f9ce90325307abbf",
+      "size_bytes": 422573,
+      "sha256": "f5467a8d2edb9bf1661fa50f8aa58c9a23102d3b75347dd9aa748d3f71f91bd2",
       "sources": [
         "abpvn"
       ],
       "source_attribution": {
-        "abpvn": 19349
+        "abpvn": 19366
       },
       "risk": "medium",
       "description": "Vietnamese regional advertising domains.",
-      "drop_from_previous": 0
+      "drop_from_previous": -17
     },
     {
       "id": "security",
@@ -387,11 +387,11 @@
       "label": "Security",
       "format": "adguard",
       "path": "adguard/security.txt",
-      "entries": 1032154,
+      "entries": 990934,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 21987170,
-      "sha256": "f39a4f9c653fe84dd1c7a2c93c6ddd76223119c52fe49a33e37f5126a8fe7944",
+      "size_bytes": 21244880,
+      "sha256": "cdfb10d817b76dcc69d8348ffd671e25aa03cf8461e3e53e8b06104d2675e447",
       "sources": [
         "phishing_filter",
         "phishing_army",
@@ -406,21 +406,21 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 4675,
-        "hagezi_badware_hoster": 566,
-        "hagezi_tif": 861075,
-        "nocoin": 272,
-        "phishing_army": 137670,
-        "phishing_filter": 15569,
+        "dandelion_antimalware": 4685,
+        "hagezi_badware_hoster": 564,
+        "hagezi_tif": 819914,
+        "nocoin": 270,
+        "phishing_army": 137754,
+        "phishing_filter": 15400,
         "scamblocklist": 153,
-        "shadowwhisperer_malware": 8367,
-        "stalkerware": 723,
-        "ublock_badware": 313,
-        "urlhaus": 2771
+        "shadowwhisperer_malware": 8355,
+        "stalkerware": 722,
+        "ublock_badware": 314,
+        "urlhaus": 2803
       },
       "risk": "high",
       "description": "Security-only list; designed to be used alongside Lite, Balanced or Pro.",
-      "drop_from_previous": -53604
+      "drop_from_previous": 41220
     },
     {
       "id": "specialized-abused-tlds",
@@ -432,7 +432,7 @@
       "wildcards": 446,
       "allows": 42,
       "size_bytes": 24311,
-      "sha256": "dbc4cf48ef231c04176184e8002d51f68cb99ee59fe5c080fde7ecd6c0b4def4",
+      "sha256": "167a1fc9b9d06a923dd325060c7b654664bbcfdc2a03a76f077aa2c5df01386e",
       "sources": [
         "hagezi_spam_tlds"
       ],
@@ -449,22 +449,22 @@
       "label": "Adult / NSFW (specialized)",
       "format": "adguard",
       "path": "adguard/specialized-adult-nsfw.txt",
-      "entries": 381720,
+      "entries": 369411,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 7333036,
-      "sha256": "e5a65d5d5d51c1c337617fb2c03139deba48c8ae5f16d00a0174e1217df1c80d",
+      "size_bytes": 7122958,
+      "sha256": "e4bfea840eb07f8a9413324f3338c2b955d683c023e77c5f653f9fd198b21e5a",
       "sources": [
         "hagezi_nsfw",
         "steven_black_porn"
       ],
       "source_attribution": {
-        "hagezi_nsfw": 327537,
-        "steven_black_porn": 54183
+        "hagezi_nsfw": 315181,
+        "steven_black_porn": 54230
       },
       "risk": "high",
       "description": "Adult content, including adult anime and hentai domains. Opt-in only.",
-      "drop_from_previous": -217948
+      "drop_from_previous": 12309
     },
     {
       "id": "specialized-dating",
@@ -476,7 +476,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 30525,
-      "sha256": "7376bc6ae90fa412b3ab98f2938cffa8a088a744edf97e51cafceca7e7e6d07d",
+      "sha256": "0518b355599fbf7ebe6bcdfd9a1f1ef5e70c626c08bf34ca525162154b8705b3",
       "sources": [
         "shadowwhisperer_dating"
       ],
@@ -493,20 +493,20 @@
       "label": "DoH / VPN / Tor / proxy bypass (specialized)",
       "format": "adguard",
       "path": "adguard/specialized-doh-vpn-bypass.txt",
-      "entries": 15443,
+      "entries": 15457,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 321860,
-      "sha256": "570ab1f013360fbf3def351bf60fd57be2504a00a3994e9d7d1972409a9dc6bb",
+      "size_bytes": 322232,
+      "sha256": "f9c9cf4ad1dcbac69be2662b89b86ee4981efc1bcfba8ca88b9472e1885d4116",
       "sources": [
         "hagezi_doh_vpn_bypass"
       ],
       "source_attribution": {
-        "hagezi_doh_vpn_bypass": 15443
+        "hagezi_doh_vpn_bypass": 15457
       },
       "risk": "high",
       "description": "Encrypted-DNS, VPN, Tor and proxy services.",
-      "drop_from_previous": -16
+      "drop_from_previous": -14
     },
     {
       "id": "specialized-dyndns",
@@ -518,7 +518,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 31801,
-      "sha256": "a7fb42b63cca2bd1ec86d0a7ab8f982ce6809fb884ec815063af144e84b476bd",
+      "sha256": "3f50e1f6548968f5909a86a2b39ed3c0c17bcf89c9731d356f40321e275fabe8",
       "sources": [
         "hagezi_dyndns"
       ],
@@ -527,7 +527,7 @@
       },
       "risk": "medium",
       "description": "Dynamic DNS providers abused for phishing. Can break remote access.",
-      "drop_from_previous": -3
+      "drop_from_previous": 0
     },
     {
       "id": "specialized-gambling",
@@ -538,8 +538,8 @@
       "entries": 733878,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 15179118,
-      "sha256": "b8b2634d3d1457ac22ca0fa50e8b60fbd861125230b80ecd27898d19cf55e208",
+      "size_bytes": 15184461,
+      "sha256": "b82e37b4c67a4c16576b0c2bb7d5c3933823f516b041a8090ba85910303c5742",
       "sources": [
         "hagezi_gambling"
       ],
@@ -548,7 +548,7 @@
       },
       "risk": "high",
       "description": "Gambling and betting domains.",
-      "drop_from_previous": -1619
+      "drop_from_previous": 0
     },
     {
       "id": "specialized-gaming",
@@ -560,7 +560,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 2843,
-      "sha256": "6c165127009c4d7c85c1f49f98459dd528165edf3e2b0ae6b40d66fd6ff03ef7",
+      "sha256": "3296f8cb56076ff3fe3ef574e9a67e3d12604810d4ea65e49c43d92ae0c9f8d7",
       "sources": [
         "dandelion_game_console"
       ],
@@ -581,7 +581,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 5256,
-      "sha256": "58824c272aa2aef4db6bf5464fb2e5fb3112ed281db62b609042fc9f4fe9adcc",
+      "sha256": "b039fa51de1053f656261f899511a1beda237003bd97ca72e623e633597ef7db",
       "sources": [
         "hagezi_native_apple"
       ],
@@ -602,7 +602,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 8311,
-      "sha256": "72108078aaf8c09270b70f0b368c94def4cf81176ba5ae96e9a0937825a5ae3d",
+      "sha256": "49546c7e0a9d1cc7b00e9a172652b6570ac981953c33b5740cdc2357ffc85420",
       "sources": [
         "hagezi_native_huawei"
       ],
@@ -623,7 +623,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 18663,
-      "sha256": "cdb12b8605b37d02f37aa40fc7dc8b1d3680cf63ee602aaa12246ab399c9967b",
+      "sha256": "d20db8f0bb9336b47ea98a2fe7d8058711b72ba61671d1575c8bf5e249818ecf",
       "sources": [
         "hagezi_native_lgwebos"
       ],
@@ -644,7 +644,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 18942,
-      "sha256": "0e4ea01121281532951cb369160013f1b6596cd00d6fca13e73ca4d2971103e7",
+      "sha256": "63575b06a5391db849ab3a8cbd5db9d9ccff4370dcc5323a835f0b7a6cea656f",
       "sources": [
         "hagezi_native_oppo_realme"
       ],
@@ -665,7 +665,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 8414,
-      "sha256": "ec58244759950bf7017295db55f0cf8deb49b3c3f0c2e0245d692acf3c433392",
+      "sha256": "94cddbe62922303e170b2d60de152d7665d70ea624d8c113d7ce117eaa0694d9",
       "sources": [
         "hagezi_native_samsung"
       ],
@@ -686,7 +686,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 84330,
-      "sha256": "2b9bbc71e284734d3d3d416b085f16eba2cc4547b5391673b00bdf080b57ef45",
+      "sha256": "f86c73f2151e7c0016cb6d1b2990a9dace67935b43fa13ea676bbb8167074942",
       "sources": [
         "hagezi_native_apple",
         "hagezi_native_samsung",
@@ -721,7 +721,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 11923,
-      "sha256": "885a50323a44a0eff2b0574bf4f4417aba822cdba11503a7d037f83e75cdb47c",
+      "sha256": "5c482627ff1add7f29a870d7218c05e55a4913cec69b1789ca12cd9ee8c00c83",
       "sources": [
         "hagezi_native_vivo"
       ],
@@ -742,7 +742,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 16086,
-      "sha256": "26c80702e6ca4b8e74e718d0b98149a2c133f2e36b77548fc26adf4e71027d36",
+      "sha256": "0f035ce827e5f625e00b3ca18376ad1e8c04b0c5a940f0ff7556d587e71e9492",
       "sources": [
         "hagezi_native_winoffice"
       ],
@@ -763,7 +763,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 12224,
-      "sha256": "ae45b4d1b9f7b046decf369834908c98ec875c08403133dfe4e612ac3fba861e",
+      "sha256": "0b660d2539791c52f7b258aa0ccc411bc3efeedbe9a5d2e91c2220ed8be0acb5",
       "sources": [
         "hagezi_native_xiaomi"
       ],
@@ -784,7 +784,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 10414,
-      "sha256": "02ba9f547c65e208d0f50e28bd74d8fe64131a63e6e83cf250c0d661442c9e36",
+      "sha256": "88dc5e6e2ab6037f98a1bf90f16a13dcb58dffe458bfff2e8a6a43bdc55b73b7",
       "sources": [
         "dandelion_notifications"
       ],
@@ -801,20 +801,20 @@
       "label": "Piracy (specialized)",
       "format": "adguard",
       "path": "adguard/specialized-piracy.txt",
-      "entries": 63942,
+      "entries": 63882,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 1472766,
-      "sha256": "a16e789f6e19ca0e254c7b1908b1ca6320f1c06bdf0ced741fdda1e4e3499e1c",
+      "size_bytes": 1471569,
+      "sha256": "118fce56961146afbd419d8ffd327b20519631a2540c64332f5d90c5055e76ff",
       "sources": [
         "hagezi_anti_piracy"
       ],
       "source_attribution": {
-        "hagezi_anti_piracy": 63945
+        "hagezi_anti_piracy": 63885
       },
       "risk": "medium",
       "description": "Piracy and copyright-infringement domains.",
-      "drop_from_previous": -175
+      "drop_from_previous": 60
     },
     {
       "id": "specialized-smart-tv",
@@ -826,7 +826,7 @@
       "wildcards": 0,
       "allows": 51,
       "size_bytes": 6413,
-      "sha256": "e6d356703bea522fc1fe7914b30f65ce8ae522010afa866fd19fdc83c8137a59",
+      "sha256": "c6e632929161fcf9d644cd7253586df892d12b273cc3794281c5cf99e94d22bc",
       "sources": [
         "smart_tv"
       ],
@@ -847,7 +847,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 82951,
-      "sha256": "1035f5c07fedbaf78bb941168522869b4a0f5e6383154d964e543a1a0d918826",
+      "sha256": "e12ec95628ef3748fb72664689ec5cf5dc48e9b5ab12a83d83666e0595e3cc72",
       "sources": [
         "no_google"
       ],
@@ -864,20 +864,20 @@
       "label": "Tracking / telemetry (specialized)",
       "format": "adguard",
       "path": "adguard/specialized-tracking.txt",
-      "entries": 134811,
+      "entries": 134810,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 3307788,
-      "sha256": "4f44c7ed4684dbd931f935528cca2f17868f98df5d4a3f063d18949044011294",
+      "size_bytes": 3307775,
+      "sha256": "c1f60a0b6d268dbccbb10c13e3d26f481ff3e420d4996c3cdbe44894888fad86",
       "sources": [
         "shadowwhisperer_tracking"
       ],
       "source_attribution": {
-        "shadowwhisperer_tracking": 134832
+        "shadowwhisperer_tracking": 134831
       },
       "risk": "medium",
       "description": "Third-party tracking and telemetry domains.",
-      "drop_from_previous": 0
+      "drop_from_previous": 1
     },
     {
       "id": "specialized-url-shorteners",
@@ -888,8 +888,8 @@
       "entries": 9353,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 133645,
-      "sha256": "3d0c44781f4631c570ec3f8e5b6f1ac6f9cd798c492662b06536b7fbfe28e4cd",
+      "size_bytes": 133648,
+      "sha256": "ca186187a6d4f3e9a6e83a3800b94e7f1db3089f94317ea4dc27fb054b54cb79",
       "sources": [
         "hagezi_urlshortener"
       ],
@@ -898,7 +898,7 @@
       },
       "risk": "high",
       "description": "Link shorteners. This will break shortened links.",
-      "drop_from_previous": -5
+      "drop_from_previous": 0
     },
     {
       "id": "ultimate",
@@ -906,11 +906,11 @@
       "label": "Ultimate",
       "format": "adguard",
       "path": "adguard/ultimate.txt",
-      "entries": 1281829,
+      "entries": 1240176,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 27848284,
-      "sha256": "4397e4164bf7b1c2a62fe75a1d95d57385177dd28ba271f5ea3a15a1ef03a51d",
+      "size_bytes": 27087369,
+      "sha256": "430e28308a5d240e5971b96c7b4775b636fc02196745ae9c04b13288d98b979a",
       "sources": [
         "hagezi_ultimate",
         "hagezi_tif",
@@ -926,22 +926,22 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 4404,
-        "hagezi_badware_hoster": 342,
-        "hagezi_tif": 880424,
-        "hagezi_ultimate": 294551,
-        "nocoin": 203,
-        "phishing_army": 81485,
-        "phishing_filter": 11015,
+        "dandelion_antimalware": 4416,
+        "hagezi_badware_hoster": 346,
+        "hagezi_tif": 839401,
+        "hagezi_ultimate": 293874,
+        "nocoin": 202,
+        "phishing_army": 81529,
+        "phishing_filter": 10934,
         "scamblocklist": 145,
-        "shadowwhisperer_malware": 7013,
+        "shadowwhisperer_malware": 7018,
         "stalkerware": 714,
-        "ublock_badware": 154,
-        "urlhaus": 1425
+        "ublock_badware": 157,
+        "urlhaus": 1486
       },
       "risk": "high",
       "description": "Aggressive privacy and security coverage with large threat-intelligence feeds.",
-      "drop_from_previous": -53529
+      "drop_from_previous": 41653
     },
     {
       "id": "balanced",
@@ -949,11 +949,11 @@
       "label": "Balanced",
       "format": "dnsmasq",
       "path": "dnsmasq/balanced.txt",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 7222623,
-      "sha256": "7ddf3dc700871008c12e2f87b10c013fd4b0651710836d792e7bcea980be971f",
+      "size_bytes": 7289320,
+      "sha256": "f58ea852b1b0b61d011c2c8423ded8cdd671201048b1a09109890a4fbe007f64",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -962,15 +962,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "family",
@@ -978,11 +978,11 @@
       "label": "Family (Strict)",
       "format": "dnsmasq",
       "path": "dnsmasq/family.txt",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 24236542,
-      "sha256": "423f658b28faeaafc0fa0092ea76ed8f6906c95a95b25c0f41cd7469979e5bc0",
+      "size_bytes": 23892250,
+      "sha256": "b0efca323c65ddd75c18998a563544f03b8ef78f7f35cce2d5dc5f24121faa0a",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -1006,28 +1006,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -1035,24 +1035,24 @@
       "label": "Lite",
       "format": "dnsmasq",
       "path": "dnsmasq/lite.txt",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5083727,
-      "sha256": "0014a73ef13144b6b714cd15076fbe796023c10d5723a73cfd58048ea8d1680f",
+      "size_bytes": 5515531,
+      "sha256": "baefbd991ea84d0e8e06080be7a0b3ff41479b9b5bc1a30e4928f926968bba08",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -1060,11 +1060,11 @@
       "label": "Pro",
       "format": "dnsmasq",
       "path": "dnsmasq/pro.txt",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 8567954,
-      "sha256": "af07b07c15693c9b26b1411e3eb419f5bd54e48fef5d886e73d9d622cc2550dc",
+      "size_bytes": 8611290,
+      "sha256": "a82721643d6341e19402d0ab0c3a9f718f2695cdbbf6fc6cac112dbb3fa8337b",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -1075,17 +1075,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     },
     {
       "id": "balanced",
@@ -1093,11 +1093,11 @@
       "label": "Balanced",
       "format": "domains",
       "path": "domains/balanced.txt",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5196673,
-      "sha256": "632217c602823da0ef19cba6b94db09a06a376c647160ba1d01b5f01aeddb619",
+      "size_bytes": 5243098,
+      "sha256": "6ca4ad0874941af8632a0c01659c02140d1cf6750aa829d7643e965ade937917",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -1106,15 +1106,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "everything",
@@ -1122,11 +1122,11 @@
       "label": "Everything",
       "format": "domains",
       "path": "domains/everything.txt",
-      "entries": 2191639,
+      "entries": 2150259,
       "wildcards": 2,
       "allows": 120,
-      "size_bytes": 39525064,
-      "sha256": "ea34a041f558a542720cb107a1c5500c9e00bb06fc725abf33286a7366dc3560",
+      "size_bytes": 38895428,
+      "sha256": "0b76f6d2ea6d77529a39a95af56b21ba858a1e7455f5df6cf5fbad0952a41bee",
       "sources": [
         "adguard_dns_filter",
         "adguard_popup_hosts",
@@ -1164,42 +1164,42 @@
       ],
       "source_attribution": {
         "abpindo": 4,
-        "abpvn": 5442,
-        "adguard_dns_filter": 207441,
+        "abpvn": 5439,
+        "adguard_dns_filter": 207827,
         "adguard_popup_hosts": 148,
-        "adrules_china": 11410,
-        "anti_ad_china": 6643,
+        "adrules_china": 11424,
+        "anti_ad_china": 6647,
         "awavenue": 782,
-        "dandelion_antimalware": 2857,
+        "dandelion_antimalware": 2856,
         "dandelion_nordic": 67,
         "easylist_lithuania": 30,
         "filterslist_ko": 16,
         "frellwit_swedish": 154,
-        "hagezi_badware_hoster": 418,
-        "hagezi_tif": 809110,
-        "hagezi_ultimate": 174382,
+        "hagezi_badware_hoster": 422,
+        "hagezi_tif": 768020,
+        "hagezi_ultimate": 173497,
         "hufilter": 2,
         "macedonian": 34,
         "nocoin": 80,
-        "oisd_big": 103453,
+        "oisd_big": 103713,
         "onehosts_xtra": 731969,
         "persianblocker": 5,
         "peter_lowe": 1953,
-        "phishing_army": 62954,
-        "phishing_filter": 3853,
-        "scamblocklist": 13,
-        "shadowwhisperer_malware": 5930,
+        "phishing_army": 62655,
+        "phishing_filter": 3911,
+        "scamblocklist": 11,
+        "shadowwhisperer_malware": 5926,
         "stalkerware": 693,
-        "steven_black": 60559,
-        "turk_adlist": 330,
+        "steven_black": 60734,
+        "turk_adlist": 331,
         "turkish_ad_hosts": 495,
         "ublock_badware": 80,
-        "urlhaus": 865,
+        "urlhaus": 867,
         "youslist": 157
       },
       "risk": "high",
       "description": "Maximum union of every enabled general, security and regional source.",
-      "drop_from_previous": -53517
+      "drop_from_previous": 41380
     },
     {
       "id": "family",
@@ -1207,11 +1207,11 @@
       "label": "Family (Strict)",
       "format": "domains",
       "path": "domains/family.txt",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 16867064,
-      "sha256": "611b337b241837dcd401e9a00bcd46b5d2829f2037edaff700ea77e566f3d469",
+      "size_bytes": 16642916,
+      "sha256": "3372b73ed3b58e44065b1d23747b491b30d177b30af29dad453e8f49ee0f9077",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -1235,28 +1235,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -1264,24 +1264,24 @@
       "label": "Lite",
       "format": "domains",
       "path": "domains/lite.txt",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 3637993,
-      "sha256": "77d95cc97bc03d2f6c85d90f8a84f6f88d1883059d9cb180ff05885e5ed1d6fa",
+      "size_bytes": 3936549,
+      "sha256": "f8bbe6162ff0310327b68712d268e32cb9e17a604dddfd1c9ffab8c5b15230bb",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -1289,11 +1289,11 @@
       "label": "Pro",
       "format": "domains",
       "path": "domains/pro.txt",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 6110516,
-      "sha256": "c453c3a7703387775859b359ede44a90fe48165f0cc202ea809fb436377adf50",
+      "size_bytes": 6139964,
+      "sha256": "542b7f670b16a883f1efa46267e383b1c9c3b17cd10db21ac84dadf86ef91f71",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -1304,17 +1304,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     },
     {
       "id": "regional-china",
@@ -1322,24 +1322,24 @@
       "label": "China (regional)",
       "format": "domains",
       "path": "domains/regional-china.txt",
-      "entries": 244794,
+      "entries": 245209,
       "wildcards": 2,
       "allows": 88,
-      "size_bytes": 5055183,
-      "sha256": "e8679ba3397ac066b5181359effc9a10954c045e4b7290bf5f9a32247adc1473",
+      "size_bytes": 5063273,
+      "sha256": "ce57357fcfbee4578c89923b398c5b57ec9631f5a2e5faf4315b01c97bfc9bc4",
       "sources": [
         "adrules_china",
         "anti_ad_china",
         "awavenue"
       ],
       "source_attribution": {
-        "adrules_china": 229215,
+        "adrules_china": 229630,
         "anti_ad_china": 15385,
         "awavenue": 254
       },
       "risk": "medium",
       "description": "Chinese regional advertising, tracking and malware domains.",
-      "drop_from_previous": -383
+      "drop_from_previous": -415
     },
     {
       "id": "regional-indonesia",
@@ -1351,7 +1351,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 3675,
-      "sha256": "5584c77660d27715f479a878da06bc20807f63a6284d817d037977fd0952f0d6",
+      "sha256": "c7aa1e5b20f82a07b499c794cc181cbd5bc6ffb1c803721a92dc8429313b1111",
       "sources": [
         "abpindo"
       ],
@@ -1372,7 +1372,7 @@
       "wildcards": 0,
       "allows": 43,
       "size_bytes": 18249,
-      "sha256": "f85c4b9aa6ec7c648413ce5ac4fcb58a6ba8e50a798e6aa6dc65e2b687d4f838",
+      "sha256": "e240d7b5bac6af595d6c023fb411f7e2bd7e7ca0c7997f63f204b89ff84e80ef",
       "sources": [
         "filterslist_ko",
         "youslist"
@@ -1395,7 +1395,7 @@
       "wildcards": 0,
       "allows": 62,
       "size_bytes": 41537,
-      "sha256": "28c8a057c897842ac8b24df91171bd640a5f1fd32b7a522dc5e0acc4ad57e59d",
+      "sha256": "40c8b9a51dbb3cde1a59ffc05aeae0f493d28d822506947673f7db4f617bab89",
       "sources": [
         "hufilter",
         "persianblocker",
@@ -1426,7 +1426,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 60494,
-      "sha256": "de3140a011b2424762b2629d71c112099e90cc1b1e1362496e96433a49d7b42d",
+      "sha256": "cf1d3c269070c30bb3507385f398efcc9e059e5c70c84bd5e0d48abeb745e408",
       "sources": [
         "turk_adlist",
         "turkish_ad_hosts"
@@ -1445,20 +1445,20 @@
       "label": "Vietnam (regional)",
       "format": "domains",
       "path": "domains/regional-vietnam.txt",
-      "entries": 19342,
+      "entries": 19359,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 363340,
-      "sha256": "d5d5d3c23fd6c438b754b8ca7e7202d1f06760febea85f8da9e114bbcaf9d3cd",
+      "size_bytes": 363737,
+      "sha256": "6d2a39fcc1220b48a6ae367c1b4a2a1ddbec8659a7bc22429896863ca60dccf6",
       "sources": [
         "abpvn"
       ],
       "source_attribution": {
-        "abpvn": 19349
+        "abpvn": 19366
       },
       "risk": "medium",
       "description": "Vietnamese regional advertising domains.",
-      "drop_from_previous": 0
+      "drop_from_previous": -17
     },
     {
       "id": "security",
@@ -1466,11 +1466,11 @@
       "label": "Security",
       "format": "domains",
       "path": "domains/security.txt",
-      "entries": 1032154,
+      "entries": 990934,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 18889949,
-      "sha256": "a824e4d481ab605fd7ad1be841e5effca955fcb2a5f4f547858ef51574be3599",
+      "size_bytes": 18271319,
+      "sha256": "1d49d0ed829fc6a5d7015643f93f18fc3566c093f6dc6af36774c3c2bab71f7a",
       "sources": [
         "phishing_filter",
         "phishing_army",
@@ -1485,21 +1485,21 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 4675,
-        "hagezi_badware_hoster": 566,
-        "hagezi_tif": 861075,
-        "nocoin": 272,
-        "phishing_army": 137670,
-        "phishing_filter": 15569,
+        "dandelion_antimalware": 4685,
+        "hagezi_badware_hoster": 564,
+        "hagezi_tif": 819914,
+        "nocoin": 270,
+        "phishing_army": 137754,
+        "phishing_filter": 15400,
         "scamblocklist": 153,
-        "shadowwhisperer_malware": 8367,
-        "stalkerware": 723,
-        "ublock_badware": 313,
-        "urlhaus": 2771
+        "shadowwhisperer_malware": 8355,
+        "stalkerware": 722,
+        "ublock_badware": 314,
+        "urlhaus": 2803
       },
       "risk": "high",
       "description": "Security-only list; designed to be used alongside Lite, Balanced or Pro.",
-      "drop_from_previous": -53604
+      "drop_from_previous": 41220
     },
     {
       "id": "specialized-adult-nsfw",
@@ -1507,22 +1507,22 @@
       "label": "Adult / NSFW (specialized)",
       "format": "domains",
       "path": "domains/specialized-adult-nsfw.txt",
-      "entries": 381720,
+      "entries": 369411,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 6187117,
-      "sha256": "a12018ef3fa0b9b69fbd549b4adc415653666ecc761388844e436d0584d84ed3",
+      "size_bytes": 6013966,
+      "sha256": "5da3970771bc975559a177856e1b08b66ee25a8f9bdeb24891f3dcd78a7c5f40",
       "sources": [
         "hagezi_nsfw",
         "steven_black_porn"
       ],
       "source_attribution": {
-        "hagezi_nsfw": 327537,
-        "steven_black_porn": 54183
+        "hagezi_nsfw": 315181,
+        "steven_black_porn": 54230
       },
       "risk": "high",
       "description": "Adult content, including adult anime and hentai domains. Opt-in only.",
-      "drop_from_previous": -217948
+      "drop_from_previous": 12309
     },
     {
       "id": "specialized-dating",
@@ -1534,7 +1534,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 25368,
-      "sha256": "3fc3547f0d4e8a20a51bc5bfb3a39507b17e763e0394d81758cb75040aaf8952",
+      "sha256": "132366bf2945373351484f7e318a9ac3cf94da5ffa44155cc0f4b7b39c63903f",
       "sources": [
         "shadowwhisperer_dating"
       ],
@@ -1551,20 +1551,20 @@
       "label": "DoH / VPN / Tor / proxy bypass (specialized)",
       "format": "domains",
       "path": "domains/specialized-doh-vpn-bypass.txt",
-      "entries": 15443,
+      "entries": 15457,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 274772,
-      "sha256": "378b47c766eb054069c017ca12f5015bb56a072eb1ae9d3753514943c4ac1e58",
+      "size_bytes": 275102,
+      "sha256": "2f5a6d12a378e3c324e8159caf9f28379f8f5a772bb11a689086eec4e48d2e8a",
       "sources": [
         "hagezi_doh_vpn_bypass"
       ],
       "source_attribution": {
-        "hagezi_doh_vpn_bypass": 15443
+        "hagezi_doh_vpn_bypass": 15457
       },
       "risk": "high",
       "description": "Encrypted-DNS, VPN, Tor and proxy services.",
-      "drop_from_previous": -16
+      "drop_from_previous": -14
     },
     {
       "id": "specialized-dyndns",
@@ -1576,7 +1576,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 25366,
-      "sha256": "e5f0289635f7daf8a10ba646c76d2439932e800e91011026aa68c09a60b5d812",
+      "sha256": "a3c1ed8c18a16e5e720f67efa4632934192d27fe3fcff19ad2ef0bcacd8bf15d",
       "sources": [
         "hagezi_dyndns"
       ],
@@ -1585,7 +1585,7 @@
       },
       "risk": "medium",
       "description": "Dynamic DNS providers abused for phishing. Can break remote access.",
-      "drop_from_previous": -3
+      "drop_from_previous": 0
     },
     {
       "id": "specialized-gambling",
@@ -1596,8 +1596,8 @@
       "entries": 733878,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 12976725,
-      "sha256": "413160a45ff69c48eea3cf97bd24015b99dc8eb0561256792e70462f0cd867d9",
+      "size_bytes": 12982068,
+      "sha256": "fb1b296d1218afdfe183724c6594d6774a82d23e44a960167dcec5262c9230d3",
       "sources": [
         "hagezi_gambling"
       ],
@@ -1606,7 +1606,7 @@
       },
       "risk": "high",
       "description": "Gambling and betting domains.",
-      "drop_from_previous": -1619
+      "drop_from_previous": 0
     },
     {
       "id": "specialized-gaming",
@@ -1618,7 +1618,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 2036,
-      "sha256": "56153ac1429b35c7aeb61e9f63abe7d11729d226f67c0bab2cd126fc0c6ecd85",
+      "sha256": "17af95296294b0e713fbfafbad3b0647f5fba614be20a64a7076fe798d8b1242",
       "sources": [
         "dandelion_game_console"
       ],
@@ -1639,7 +1639,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 4206,
-      "sha256": "ae6de0e72a5447b648a5d6af981a85f4b384fc29c9dd249d7babfa5e5757e122",
+      "sha256": "266944602c31462970bc3cee51a1865610a7d7aab84d0e5f0f2972f21dd4392b",
       "sources": [
         "hagezi_native_apple"
       ],
@@ -1660,7 +1660,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 7111,
-      "sha256": "a4a91a1c9b9d3539c219437c4ebef8ab95846430d2f3aa0bab3b1400761bff2f",
+      "sha256": "e02a2df25da39ff6d9013213d784719fb47dbfe5fada10d4cac926a6ea40d98d",
       "sources": [
         "hagezi_native_huawei"
       ],
@@ -1681,7 +1681,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 16515,
-      "sha256": "a6db67d44ebae92406d0d5b1f1b1470a20c5184c64ad9041017d233f43d9141d",
+      "sha256": "413a1fb3ba619027dbe39c5a534423f773726bf8bf622aa4387df022af07596b",
       "sources": [
         "hagezi_native_lgwebos"
       ],
@@ -1702,7 +1702,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 16647,
-      "sha256": "5cfca603c660421e24fdcdf0704bbb826b728d075da4546005fad188aca434e8",
+      "sha256": "c4e266f2fd180c8e62334f0de5da2709a7cbb21b64c7828949cabc9f857a1294",
       "sources": [
         "hagezi_native_oppo_realme"
       ],
@@ -1723,7 +1723,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 7073,
-      "sha256": "de89137dc8dacaf7011771b1983acf72afc2dd8d6bdd82263cfa5042a9163dd4",
+      "sha256": "c0177c991efa66085c094e1941a110eb7ab0755bc28180e7ffb119c4bf79ee20",
       "sources": [
         "hagezi_native_samsung"
       ],
@@ -1744,7 +1744,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 76137,
-      "sha256": "bf94d81a997c3072ff98b34302ec2228c2dad96137dc142cf283b75ba6d50bd9",
+      "sha256": "aeceb20110503e88e6f22660a470bbd41ed027588e5c504659d41f47bef1a8ba",
       "sources": [
         "hagezi_native_apple",
         "hagezi_native_samsung",
@@ -1779,7 +1779,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 10267,
-      "sha256": "545e31055ec986ce76e3641dde972a729f900ca1e738481911fce72765c701e7",
+      "sha256": "6981e41576703ed5f27511ab09d7286906eb1f752fa989a0cdd70bafe404e3d5",
       "sources": [
         "hagezi_native_vivo"
       ],
@@ -1800,7 +1800,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 14124,
-      "sha256": "4632bc595bf5606ef749bbeec95574b62aa6a78296ac31d825856cb0c9b8ef1b",
+      "sha256": "96fd238aca931c9f6cfc7923d5aedec820e241c94a79526e98cea8f76c5e807c",
       "sources": [
         "hagezi_native_winoffice"
       ],
@@ -1821,7 +1821,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 10370,
-      "sha256": "b3d0672ca30d6c6da6743aa7621b92907ff3db0ebbbe5696f4c1eb1ddef19219",
+      "sha256": "dc37461012da8df81383d8322565d6567019f7fe9578292d44fc366b2df77d38",
       "sources": [
         "hagezi_native_xiaomi"
       ],
@@ -1842,7 +1842,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 8317,
-      "sha256": "11427bb2efd803b68a616c27a55e917995c198995c2466cd98861e90a0cfc0ef",
+      "sha256": "4bb0ab91102444faaeacea589ed35d87ecb1ddc81e0e8723f747b63b7f6648de",
       "sources": [
         "dandelion_notifications"
       ],
@@ -1859,20 +1859,20 @@
       "label": "Piracy (specialized)",
       "format": "domains",
       "path": "domains/specialized-piracy.txt",
-      "entries": 63942,
+      "entries": 63882,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 1280181,
-      "sha256": "58696012ff5fc425ec43ee0360e460f89db980c2c1308adbac15be9c80e1ee77",
+      "size_bytes": 1279164,
+      "sha256": "0cb573abc9f5036a2c616eb9502877dd049baeef498b565fa06015193604c4be",
       "sources": [
         "hagezi_anti_piracy"
       ],
       "source_attribution": {
-        "hagezi_anti_piracy": 63945
+        "hagezi_anti_piracy": 63885
       },
       "risk": "medium",
       "description": "Piracy and copyright-infringement domains.",
-      "drop_from_previous": -175
+      "drop_from_previous": 60
     },
     {
       "id": "specialized-smart-tv",
@@ -1884,7 +1884,7 @@
       "wildcards": 0,
       "allows": 51,
       "size_bytes": 4960,
-      "sha256": "5c4abaabc44353bae278434d92f57276fdde9d86f2687319083a5ba6d76abc45",
+      "sha256": "df86b567a7c44db85cb950dd6a88e85d4364c44e35bd27510a8d29e100fcef94",
       "sources": [
         "smart_tv"
       ],
@@ -1905,7 +1905,7 @@
       "wildcards": 0,
       "allows": 42,
       "size_bytes": 72696,
-      "sha256": "dbf958e5b186cfeace1bbeb7891eb93b288760a680872f60f19d7e50ec707522",
+      "sha256": "132b96632a6eb96f787e76458bb37c7087c548d5a6906236de0c1a70d3b920e0",
       "sources": [
         "no_google"
       ],
@@ -1922,20 +1922,20 @@
       "label": "Tracking / telemetry (specialized)",
       "format": "domains",
       "path": "domains/specialized-tracking.txt",
-      "entries": 134811,
+      "entries": 134810,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 2902596,
-      "sha256": "0ab1240ea8f4a0dfeddea0ca8ee5f2e4e42b49d05c065aa32575333e7dd2084a",
+      "size_bytes": 2902586,
+      "sha256": "b26ac79b930ec700ed52bd5e59a6c2ca58f85fbd06646b9e5dc0c425802de777",
       "sources": [
         "shadowwhisperer_tracking"
       ],
       "source_attribution": {
-        "shadowwhisperer_tracking": 134832
+        "shadowwhisperer_tracking": 134831
       },
       "risk": "medium",
       "description": "Third-party tracking and telemetry domains.",
-      "drop_from_previous": 0
+      "drop_from_previous": 1
     },
     {
       "id": "specialized-url-shorteners",
@@ -1946,8 +1946,8 @@
       "entries": 9353,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 104827,
-      "sha256": "b5c78d5ef6318580840e7376c65cc27b432e97ceefee4fa40a28a40f69c329aa",
+      "size_bytes": 104830,
+      "sha256": "03745f9a45bdd2290c3677d46b80fb3071f0cb9db1615e7d0b6e31b053661fe2",
       "sources": [
         "hagezi_urlshortener"
       ],
@@ -1956,7 +1956,7 @@
       },
       "risk": "high",
       "description": "Link shorteners. This will break shortened links.",
-      "drop_from_previous": -5
+      "drop_from_previous": 0
     },
     {
       "id": "ultimate",
@@ -1964,11 +1964,11 @@
       "label": "Ultimate",
       "format": "domains",
       "path": "domains/ultimate.txt",
-      "entries": 1281829,
+      "entries": 1240176,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 24002038,
-      "sha256": "9c8ccc644fcd6129d7245d7eacb4030976781a47a75b54e3c56364bcd17fdad8",
+      "size_bytes": 23366082,
+      "sha256": "07093b5de775899d58b759a72b7175b0da16173945ede5951fd64ffd2c467bf9",
       "sources": [
         "hagezi_ultimate",
         "hagezi_tif",
@@ -1984,22 +1984,22 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 4404,
-        "hagezi_badware_hoster": 342,
-        "hagezi_tif": 880424,
-        "hagezi_ultimate": 294551,
-        "nocoin": 203,
-        "phishing_army": 81485,
-        "phishing_filter": 11015,
+        "dandelion_antimalware": 4416,
+        "hagezi_badware_hoster": 346,
+        "hagezi_tif": 839401,
+        "hagezi_ultimate": 293874,
+        "nocoin": 202,
+        "phishing_army": 81529,
+        "phishing_filter": 10934,
         "scamblocklist": 145,
-        "shadowwhisperer_malware": 7013,
+        "shadowwhisperer_malware": 7018,
         "stalkerware": 714,
-        "ublock_badware": 154,
-        "urlhaus": 1425
+        "ublock_badware": 157,
+        "urlhaus": 1486
       },
       "risk": "high",
       "description": "Aggressive privacy and security coverage with large threat-intelligence feeds.",
-      "drop_from_previous": -53529
+      "drop_from_previous": 41653
     },
     {
       "id": "balanced",
@@ -2007,11 +2007,11 @@
       "label": "Balanced",
       "format": "hosts",
       "path": "hosts/balanced.txt",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 7222604,
-      "sha256": "cd43ca288deb5b10b110c2f943260cc2fda6e6917d1c96d7054467ffcceb75ca",
+      "size_bytes": 7289301,
+      "sha256": "94e617175265bd6591f6bb0b354db214811bfaadd6f394ed05fb63f57c94f6dd",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -2020,15 +2020,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "family",
@@ -2036,11 +2036,11 @@
       "label": "Family (Strict)",
       "format": "hosts",
       "path": "hosts/family.txt",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 24236523,
-      "sha256": "aa22a982873f194d8ad9da5abdb4c3461020a01421130a70fd46a518003c13d7",
+      "size_bytes": 23892231,
+      "sha256": "fceb2563201f76bd6d1e183fe716cfba525253a2298bbf5795552ffdec097297",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -2064,28 +2064,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -2093,24 +2093,24 @@
       "label": "Lite",
       "format": "hosts",
       "path": "hosts/lite.txt",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5083708,
-      "sha256": "1ec62a8d82ce66c9cab54401ef6084b3bd66863c1609e0a3230991c9a1e019cf",
+      "size_bytes": 5515512,
+      "sha256": "44e88d070f7bbe77968e7c2e3f7c5dbb4fbae3fb7b02901d21dc9b4d8ba17c81",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -2118,11 +2118,11 @@
       "label": "Pro",
       "format": "hosts",
       "path": "hosts/pro.txt",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 8567935,
-      "sha256": "c3eed728bedf97fb6cb2f924e6cef90def4e26f4fed39ccbcc148a51dccd2b07",
+      "size_bytes": 8611271,
+      "sha256": "246eb670342c828b71629d5f5989aab8b340a52e0908ad18237da97a1ace8098",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -2133,17 +2133,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     },
     {
       "id": "balanced",
@@ -2151,11 +2151,11 @@
       "label": "Balanced",
       "format": "pihole",
       "path": "pihole/balanced.txt",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5196736,
-      "sha256": "d6ad7de23da422a8e1775d6221d67a78c966465efb3d0fdf6fab26a2055043c0",
+      "size_bytes": 5243161,
+      "sha256": "2bcc4aed3a2a8e1f2ecf87ed72eaed1f0c9a09aaa3d383ed3d61f9ab5be36da8",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -2164,15 +2164,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "family",
@@ -2180,11 +2180,11 @@
       "label": "Family (Strict)",
       "format": "pihole",
       "path": "pihole/family.txt",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 16867127,
-      "sha256": "12c697eebe8f6e3741aed6b6b26df49071397da198c0a65e62c3135f50bac523",
+      "size_bytes": 16642979,
+      "sha256": "badd9e95823e6b950dfbe1fb2cfad0968b489130f75f6905b2396160ae01477e",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -2208,28 +2208,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -2237,24 +2237,24 @@
       "label": "Lite",
       "format": "pihole",
       "path": "pihole/lite.txt",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 3638056,
-      "sha256": "1e95aad6eb1bac864fe46beae0e2bd4ecd31cac2dfb0756a1cbbe863324d90c3",
+      "size_bytes": 3936612,
+      "sha256": "de7ffa759c76d8503761095ad6dde06e7fa60888e636006e26410533a785f58f",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -2262,11 +2262,11 @@
       "label": "Pro",
       "format": "pihole",
       "path": "pihole/pro.txt",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 6110579,
-      "sha256": "d9d6670e6fcd14fa6332a5476478fedbec1d04319b72a5260c24d2d69edaebda",
+      "size_bytes": 6140027,
+      "sha256": "77a68706ab71d3fb7a04471cd54a2fc8d60e320f35a0e38f7c2b692e35a67db0",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -2277,17 +2277,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     },
     {
       "id": "balanced",
@@ -2295,11 +2295,11 @@
       "label": "Balanced",
       "format": "rpz",
       "path": "rpz/balanced.zone",
-      "entries": 253231,
+      "entries": 255765,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 7222819,
-      "sha256": "d9777d14e5c8d6de00e1f62b2fc7011d4b78afae2e781ea8bb041c195d276a16",
+      "size_bytes": 7289516,
+      "sha256": "f20576010c6dffb53a4fcb9d3ca4dddcce8eff008c0c6e7a0e3f0052daf3285b",
       "sources": [
         "hagezi_pro",
         "phishing_filter",
@@ -2308,15 +2308,15 @@
         "nocoin"
       ],
       "source_attribution": {
-        "hagezi_pro": 236776,
-        "nocoin": 228,
-        "phishing_filter": 13549,
-        "scamblocklist": 595,
-        "urlhaus": 2120
+        "hagezi_pro": 239478,
+        "nocoin": 214,
+        "phishing_filter": 13369,
+        "scamblocklist": 594,
+        "urlhaus": 2148
       },
       "risk": "low",
       "description": "Recommended everyday profile with ads, trackers, phishing, malware and common scams.",
-      "drop_from_previous": 44
+      "drop_from_previous": -2534
     },
     {
       "id": "family",
@@ -2324,11 +2324,11 @@
       "label": "Family (Strict)",
       "format": "rpz",
       "path": "rpz/family.zone",
-      "entries": 921172,
+      "entries": 906154,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 24236738,
-      "sha256": "fd4038484c0cf9bfd9ebb8d76c5db752f198b4f8796bad294b9a16c079e1daa5",
+      "size_bytes": 23892446,
+      "sha256": "2962fd324dff30224fd328b7a2a37c350aa140220a43d01a864039278e98b336",
       "sources": [
         "hagezi_pro_plus",
         "peter_lowe",
@@ -2352,28 +2352,28 @@
       ],
       "source_attribution": {
         "adguard_popup_hosts": 143,
-        "dandelion_antimalware": 7672,
-        "hagezi_doh_vpn_bypass": 15212,
-        "hagezi_gambling_mini": 75817,
+        "dandelion_antimalware": 7688,
+        "hagezi_doh_vpn_bypass": 15223,
+        "hagezi_gambling_mini": 71212,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 326568,
-        "hagezi_pro_plus": 264764,
-        "hagezi_urlshortener": 7476,
-        "nocoin": 224,
-        "peter_lowe": 607,
-        "phishing_army": 133273,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
+        "hagezi_nsfw": 314234,
+        "hagezi_pro_plus": 266618,
+        "hagezi_urlshortener": 7478,
+        "nocoin": 210,
+        "peter_lowe": 609,
+        "phishing_army": 133423,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
         "shadowwhisperer_dating": 40,
-        "shadowwhisperer_malware": 18289,
+        "shadowwhisperer_malware": 18298,
         "stalkerware": 921,
-        "steven_black_porn": 53715,
-        "ublock_badware": 156,
-        "urlhaus": 2122
+        "steven_black_porn": 53736,
+        "ublock_badware": 157,
+        "urlhaus": 2150
       },
       "risk": "high",
       "description": "Strict family safety profile with adult/NSFW, gambling, dating, SafeSearch enforcement, ads and security.",
-      "drop_from_previous": -213995
+      "drop_from_previous": 15018
     },
     {
       "id": "lite",
@@ -2381,24 +2381,24 @@
       "label": "Lite",
       "format": "rpz",
       "path": "rpz/lite.zone",
-      "entries": 180704,
+      "entries": 197360,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 5083923,
-      "sha256": "ee670cd096dd763d7dfd33f4d9ddf36412effaf66daf74dec62111cb0a6fe971",
+      "size_bytes": 5515727,
+      "sha256": "556861408f56286937618512868123aa2a6dc25f4f2509f78b27f4af18129954",
       "sources": [
         "hagezi_normal",
         "adguard_popup_hosts",
         "nocoin"
       ],
       "source_attribution": {
-        "adguard_popup_hosts": 161,
-        "hagezi_normal": 180338,
-        "nocoin": 240
+        "adguard_popup_hosts": 162,
+        "hagezi_normal": 197017,
+        "nocoin": 217
       },
       "risk": "low",
       "description": "Conservative everyday blocking with a low false-positive rate.",
-      "drop_from_previous": -886
+      "drop_from_previous": -16656
     },
     {
       "id": "pro",
@@ -2406,11 +2406,11 @@
       "label": "Pro",
       "format": "rpz",
       "path": "rpz/pro.zone",
-      "entries": 307167,
+      "entries": 308903,
       "wildcards": 0,
       "allows": 42,
-      "size_bytes": 8568150,
-      "sha256": "fecd8e03b74c5216d6b5b5d4e0f88b8189a6b8bca17756b28887bd024aef981f",
+      "size_bytes": 8611486,
+      "sha256": "57d5345b0e7e766e81c917099657d8e814abcac12434f992aace4c89d0b0be85",
       "sources": [
         "hagezi_pro_plus",
         "phishing_filter",
@@ -2421,17 +2421,17 @@
         "nocoin"
       ],
       "source_attribution": {
-        "dandelion_antimalware": 7676,
-        "hagezi_pro_plus": 264764,
-        "nocoin": 225,
-        "phishing_filter": 13522,
-        "scamblocklist": 594,
-        "shadowwhisperer_malware": 18304,
-        "urlhaus": 2123
+        "dandelion_antimalware": 7692,
+        "hagezi_pro_plus": 266618,
+        "nocoin": 211,
+        "phishing_filter": 13365,
+        "scamblocklist": 593,
+        "shadowwhisperer_malware": 18314,
+        "urlhaus": 2152
       },
       "risk": "medium",
       "description": "Stronger ad, tracker, analytics and security coverage.",
-      "drop_from_previous": 88
+      "drop_from_previous": -1736
     }
   ],
   "sha256sums": "SHA256SUMS"
