@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-22 10:32 UTC
-! Entries: 1892 domain rules
+! Generated: 2026-12-23 10:28 UTC
+! Entries: 1890 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1350,7 +1350,6 @@
 ||now-dns.net^
 ||now-dns.org^
 ||nowddns.com^
-||ns01.biz^
 ||ns01.info^
 ||ns01.us^
 ||ns02.biz^
@@ -1901,7 +1900,6 @@
 ||yoursupport.biz^
 ||yourtrap.com^
 ||z0d.eu^
-||z86.ru^
 ||zaibar.ro^
 ||zanity.net^
 ||zapto.live^
