@@ -2,7 +2,7 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-23 10:28 UTC
+! Generated: 2026-12-24 10:42 UTC
 ! Entries: 1890 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
@@ -87,7 +87,6 @@
 ||688.org^
 ||6bc.us^
 ||7766.org^
-||77uam.com^
 ||7dns.org^
 ||8005566.com^
 ||8005566.net^
@@ -428,7 +427,6 @@
 ||dnsoray.cn^
 ||dnsoray.com^
 ||dnsoray.net^
-||dnspod.cn^
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
@@ -920,10 +918,12 @@
 ||indevs.in^
 ||inet2.org^
 ||inflict.us^
+||info.gf^
 ||info.tm^
 ||inkcat.net^
 ||innograph.com^
 ||inovasi.co.id^
+||insidedns.com^
 ||instanthq.com^
 ||invitee.net^
 ||iok.la^
@@ -1354,6 +1354,7 @@
 ||ns01.us^
 ||ns02.biz^
 ||ns02.info^
+||ns02.us^
 ||ns1.name^
 ||ns2.name^
 ||ns3.name^
@@ -1506,7 +1507,6 @@
 ||reason.org.nz^
 ||rebatesrule.net^
 ||recruitment7.com^
-||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
 ||remoteaccess.me^

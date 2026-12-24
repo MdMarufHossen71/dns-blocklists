@@ -2,8 +2,8 @@
 ! dns-blocklists — Tracking / telemetry (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-tracking
-! Generated: 2026-12-23 10:28 UTC
-! Entries: 134810 domain rules
+! Generated: 2026-12-24 10:42 UTC
+! Entries: 134819 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -22083,6 +22083,7 @@
 ||bot.rubix.com^
 ||botfaqtor.ru^
 ||botheralfa.com^
+||botnot.io^
 ||botsc.cloud^
 ||bott-matomo.vircon.net^
 ||botta.hostnin.com^
@@ -25396,6 +25397,7 @@
 ||collect-vsl.safetias.online^
 ||collect.abdullahincubatorai.com^
 ||collect.abercrombie.com^
+||collect.accessibilityspark.com^
 ||collect.achieve.com^
 ||collect.adplogger.no^
 ||collect.aerjournal.com^
@@ -46960,6 +46962,7 @@
 ||infinity-tracking.net^
 ||infinitybusinessinsights.com^
 ||infisecure.com^
+||inflection.io^
 ||inflektioncdn.com^
 ||inflektiondirect.com^
 ||inflektionpartnerships.com^
@@ -47521,6 +47524,7 @@
 ||inmobi-choice.io^
 ||innae.mftstamps.com^
 ||innertrends.com^
+||innkeepr.ai^
 ||innlog.app^
 ||innlog.fr^
 ||innocentinvention.com^
@@ -49436,6 +49440,7 @@
 ||kkyly.thefatbutcher.co.uk^
 ||kl.gentjazz.com^
 ||klangoo.com^
+||klarinsights.net^
 ||klavjn.niawigs.com^
 ||klaymediatrk.com^
 ||klcmq.cbdmd.com^
@@ -58343,6 +58348,7 @@
 ||lytcs.makerz.me^
 ||lytcs.welcome-erzgebirge.de^
 ||lytcs.wfe-erzgebirge.de^
+||lytics.com^
 ||lytics.io^
 ||lytics.urosstok.com^
 ||lyypty8trk.com^
@@ -76342,6 +76348,7 @@
 ||personalization.bloomberg.com^
 ||personalization.centech.glulive.com^
 ||personalization.dell.com^
+||personalize-edge.contentstack.com^
 ||personalize.hindustantimes.com^
 ||personalize.ml.dhx.autodesk.com^
 ||personalizer.io^
@@ -83050,6 +83057,7 @@
 ||postano.com^
 ||postclickmarketing.com^
 ||posthog.com^
+||posthog.discovercarhire.com^
 ||posthog.greeks.live^
 ||posthog.hydralauncher.gg^
 ||posthog.populix.co^
@@ -89135,6 +89143,7 @@
 ||semtracker.de^
 ||send.globalance.com^
 ||sendergen.com^
+||sendhark.com^
 ||sendpulse.thestartupweekly.com^
 ||sendtr4ffic.com^
 ||sendupfluence.com^
