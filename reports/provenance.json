@@ -12,21 +12,21 @@
         "nocoin"
       ],
       "source_entries": {
-        "hagezi_pro": 240122,
-        "phishing_filter": 14767,
-        "urlhaus": 2915,
-        "scamblocklist": 921,
+        "hagezi_pro": 240864,
+        "phishing_filter": 14497,
+        "urlhaus": 2931,
+        "scamblocklist": 923,
         "nocoin": 312
       },
       "unique_contribution": {
-        "hagezi_pro": 240122,
+        "hagezi_pro": 240864,
         "nocoin": 214,
-        "phishing_filter": 12793,
-        "scamblocklist": 593,
-        "urlhaus": 2249
+        "phishing_filter": 12550,
+        "scamblocklist": 597,
+        "urlhaus": 2262
       },
-      "effective_entries": 255933,
-      "duplicate_entries": 3066
+      "effective_entries": 256449,
+      "duplicate_entries": 3040
     },
     "everything": {
       "format": "all generated formats",
@@ -66,15 +66,15 @@
         "urlhaus"
       ],
       "source_entries": {
-        "adguard_dns_filter": 208207,
-        "adguard_popup_hosts": 1007,
+        "adguard_dns_filter": 208552,
+        "adguard_popup_hosts": 1009,
         "awavenue": 977,
         "peter_lowe": 3579,
         "onehosts_xtra": 785851,
-        "hagezi_ultimate": 293263,
-        "oisd_big": 218151,
+        "hagezi_ultimate": 295045,
+        "oisd_big": 218145,
         "steven_black": 91972,
-        "adrules_china": 230013,
+        "adrules_china": 230379,
         "anti_ad_china": 103945,
         "hufilter": 92,
         "abpindo": 134,
@@ -88,55 +88,55 @@
         "turk_adlist": 1213,
         "turkish_ad_hosts": 2070,
         "abpvn": 19366,
-        "phishing_filter": 14767,
+        "phishing_filter": 14497,
         "dandelion_antimalware": 11541,
-        "hagezi_badware_hoster": 1375,
-        "hagezi_tif": 871548,
+        "hagezi_badware_hoster": 1376,
+        "hagezi_tif": 870078,
         "nocoin": 312,
-        "phishing_army": 148494,
-        "scamblocklist": 921,
+        "phishing_army": 147954,
+        "scamblocklist": 923,
         "shadowwhisperer_malware": 27239,
         "stalkerware": 929,
-        "ublock_badware": 1056,
-        "urlhaus": 2915
+        "ublock_badware": 1058,
+        "urlhaus": 2931
       },
       "unique_contribution": {
         "abpindo": 4,
         "abpvn": 5438,
-        "adguard_dns_filter": 208207,
+        "adguard_dns_filter": 208552,
         "adguard_popup_hosts": 148,
-        "adrules_china": 11425,
-        "anti_ad_china": 6654,
+        "adrules_china": 11422,
+        "anti_ad_china": 6653,
         "awavenue": 782,
         "dandelion_antimalware": 2854,
-        "dandelion_nordic": 67,
+        "dandelion_nordic": 66,
         "easylist_lithuania": 30,
         "filterslist_ko": 16,
         "frellwit_swedish": 154,
-        "hagezi_badware_hoster": 420,
-        "hagezi_tif": 760327,
-        "hagezi_ultimate": 173018,
+        "hagezi_badware_hoster": 421,
+        "hagezi_tif": 759475,
+        "hagezi_ultimate": 174806,
         "hufilter": 2,
         "macedonian": 34,
         "nocoin": 80,
-        "oisd_big": 104035,
+        "oisd_big": 103963,
         "onehosts_xtra": 732123,
         "persianblocker": 5,
         "peter_lowe": 1952,
-        "phishing_army": 61935,
-        "phishing_filter": 3351,
+        "phishing_army": 61981,
+        "phishing_filter": 3224,
         "scamblocklist": 11,
-        "shadowwhisperer_malware": 5935,
+        "shadowwhisperer_malware": 5942,
         "stalkerware": 693,
-        "steven_black": 61269,
-        "turk_adlist": 331,
+        "steven_black": 61494,
+        "turk_adlist": 332,
         "turkish_ad_hosts": 494,
-        "ublock_badware": 82,
-        "urlhaus": 876,
+        "ublock_badware": 83,
+        "urlhaus": 892,
         "youslist": 157
       },
-      "effective_entries": 2142817,
-      "duplicate_entries": 901082
+      "effective_entries": 2144191,
+      "duplicate_entries": 899938
     },
     "family": {
       "format": "all generated formats",
@@ -162,49 +162,49 @@
         "hagezi_urlshortener"
       ],
       "source_entries": {
-        "hagezi_pro_plus": 267589,
+        "hagezi_pro_plus": 252979,
         "peter_lowe": 3579,
-        "adguard_popup_hosts": 1007,
-        "phishing_filter": 14767,
-        "phishing_army": 148494,
-        "urlhaus": 2915,
-        "scamblocklist": 921,
+        "adguard_popup_hosts": 1009,
+        "phishing_filter": 14497,
+        "phishing_army": 147954,
+        "urlhaus": 2931,
+        "scamblocklist": 923,
         "shadowwhisperer_malware": 27239,
         "dandelion_antimalware": 11541,
-        "ublock_badware": 1056,
+        "ublock_badware": 1058,
         "stalkerware": 929,
         "nocoin": 312,
-        "hagezi_nsfw": 317499,
+        "hagezi_nsfw": 315520,
         "steven_black_porn": 76770,
-        "hagezi_gambling_mini": 77965,
+        "hagezi_gambling_mini": 78051,
         "shadowwhisperer_dating": 1466,
         "hagezi_nosafesearch": 100,
-        "hagezi_doh_vpn_bypass": 15433,
-        "hagezi_urlshortener": 9346
+        "hagezi_doh_vpn_bypass": 15415,
+        "hagezi_urlshortener": 9339
       },
       "unique_contribution": {
         "adguard_popup_hosts": 145,
-        "dandelion_antimalware": 7717,
-        "hagezi_doh_vpn_bypass": 15200,
-        "hagezi_gambling_mini": 77596,
+        "dandelion_antimalware": 7724,
+        "hagezi_doh_vpn_bypass": 15184,
+        "hagezi_gambling_mini": 77686,
         "hagezi_nosafesearch": 99,
-        "hagezi_nsfw": 316411,
-        "hagezi_pro_plus": 267589,
-        "hagezi_urlshortener": 7479,
+        "hagezi_nsfw": 314434,
+        "hagezi_pro_plus": 252979,
+        "hagezi_urlshortener": 7475,
         "nocoin": 210,
-        "peter_lowe": 610,
-        "phishing_army": 132965,
-        "phishing_filter": 12790,
-        "scamblocklist": 591,
+        "peter_lowe": 607,
+        "phishing_army": 132721,
+        "phishing_filter": 12546,
+        "scamblocklist": 595,
         "shadowwhisperer_dating": 39,
-        "shadowwhisperer_malware": 18324,
+        "shadowwhisperer_malware": 18329,
         "stalkerware": 921,
-        "steven_black_porn": 53730,
-        "ublock_badware": 160,
-        "urlhaus": 2250
+        "steven_black_porn": 53754,
+        "ublock_badware": 164,
+        "urlhaus": 2263
       },
-      "effective_entries": 914783,
-      "duplicate_entries": 64102
+      "effective_entries": 897833,
+      "duplicate_entries": 63737
     },
     "lite": {
       "format": "all generated formats",
@@ -214,17 +214,17 @@
         "nocoin"
       ],
       "source_entries": {
-        "hagezi_normal": 197464,
-        "adguard_popup_hosts": 1007,
+        "hagezi_normal": 198253,
+        "adguard_popup_hosts": 1009,
         "nocoin": 312
       },
       "unique_contribution": {
         "adguard_popup_hosts": 162,
-        "hagezi_normal": 197464,
+        "hagezi_normal": 198253,
         "nocoin": 217
       },
-      "effective_entries": 197807,
-      "duplicate_entries": 940
+      "effective_entries": 198596,
+      "duplicate_entries": 942
     },
     "pro": {
       "format": "all generated formats",
@@ -238,25 +238,25 @@
         "nocoin"
       ],
       "source_entries": {
-        "hagezi_pro_plus": 267589,
-        "phishing_filter": 14767,
-        "urlhaus": 2915,
-        "scamblocklist": 921,
+        "hagezi_pro_plus": 252979,
+        "phishing_filter": 14497,
+        "urlhaus": 2931,
+        "scamblocklist": 923,
         "shadowwhisperer_malware": 27239,
         "dandelion_antimalware": 11541,
         "nocoin": 312
       },
       "unique_contribution": {
-        "dandelion_antimalware": 7721,
-        "hagezi_pro_plus": 267589,
+        "dandelion_antimalware": 7728,
+        "hagezi_pro_plus": 252979,
         "nocoin": 211,
-        "phishing_filter": 12790,
-        "scamblocklist": 591,
-        "shadowwhisperer_malware": 18340,
-        "urlhaus": 2253
+        "phishing_filter": 12546,
+        "scamblocklist": 595,
+        "shadowwhisperer_malware": 18346,
+        "urlhaus": 2266
       },
-      "effective_entries": 309453,
-      "duplicate_entries": 15789
+      "effective_entries": 294630,
+      "duplicate_entries": 15751
     },
     "regional-china": {
       "format": "all generated formats",
@@ -266,17 +266,17 @@
         "awavenue"
       ],
       "source_entries": {
-        "adrules_china": 230013,
+        "adrules_china": 230379,
         "anti_ad_china": 103945,
         "awavenue": 977
       },
       "unique_contribution": {
-        "adrules_china": 230013,
-        "anti_ad_china": 15542,
+        "adrules_china": 230379,
+        "anti_ad_china": 15543,
         "awavenue": 254
       },
-      "effective_entries": 245778,
-      "duplicate_entries": 89126
+      "effective_entries": 246145,
+      "duplicate_entries": 89125
     },
     "regional-indonesia": {
       "format": "all generated formats",
@@ -385,33 +385,33 @@
         "nocoin"
       ],
       "source_entries": {
-        "phishing_filter": 14767,
-        "phishing_army": 148494,
-        "urlhaus": 2915,
-        "hagezi_tif": 871548,
-        "hagezi_badware_hoster": 1375,
+        "phishing_filter": 14497,
+        "phishing_army": 147954,
+        "urlhaus": 2931,
+        "hagezi_tif": 870078,
+        "hagezi_badware_hoster": 1376,
         "shadowwhisperer_malware": 27239,
-        "scamblocklist": 921,
+        "scamblocklist": 923,
         "stalkerware": 929,
         "dandelion_antimalware": 11541,
-        "ublock_badware": 1056,
+        "ublock_badware": 1058,
         "nocoin": 312
       },
       "unique_contribution": {
-        "dandelion_antimalware": 4710,
-        "hagezi_badware_hoster": 563,
-        "hagezi_tif": 812187,
+        "dandelion_antimalware": 4727,
+        "hagezi_badware_hoster": 567,
+        "hagezi_tif": 811829,
         "nocoin": 270,
-        "phishing_army": 137346,
-        "phishing_filter": 14767,
+        "phishing_army": 136924,
+        "phishing_filter": 14497,
         "scamblocklist": 152,
-        "shadowwhisperer_malware": 8392,
+        "shadowwhisperer_malware": 8408,
         "stalkerware": 722,
-        "ublock_badware": 319,
-        "urlhaus": 2907
+        "ublock_badware": 323,
+        "urlhaus": 2923
       },
-      "effective_entries": 982335,
-      "duplicate_entries": 98762
+      "effective_entries": 981342,
+      "duplicate_entries": 97496
     },
     "specialized-abused-tlds": {
       "format": "all generated formats",
@@ -434,15 +434,15 @@
         "steven_black_porn"
       ],
       "source_entries": {
-        "hagezi_nsfw": 317499,
+        "hagezi_nsfw": 315520,
         "steven_black_porn": 76770
       },
       "unique_contribution": {
-        "hagezi_nsfw": 317499,
-        "steven_black_porn": 54253
+        "hagezi_nsfw": 315520,
+        "steven_black_porn": 54275
       },
-      "effective_entries": 371752,
-      "duplicate_entries": 22517
+      "effective_entries": 369795,
+      "duplicate_entries": 22495
     },
     "specialized-dating": {
       "format": "all generated formats",
@@ -464,12 +464,12 @@
         "hagezi_doh_vpn_bypass"
       ],
       "source_entries": {
-        "hagezi_doh_vpn_bypass": 15433
+        "hagezi_doh_vpn_bypass": 15415
       },
       "unique_contribution": {
-        "hagezi_doh_vpn_bypass": 15433
+        "hagezi_doh_vpn_bypass": 15415
       },
-      "effective_entries": 15433,
+      "effective_entries": 15415,
       "duplicate_entries": 0
     },
     "specialized-dyndns": {
@@ -478,12 +478,12 @@
         "hagezi_dyndns"
       ],
       "source_entries": {
-        "hagezi_dyndns": 1890
+        "hagezi_dyndns": 1892
       },
       "unique_contribution": {
-        "hagezi_dyndns": 1890
+        "hagezi_dyndns": 1892
       },
-      "effective_entries": 1890,
+      "effective_entries": 1892,
       "duplicate_entries": 0
     },
     "specialized-gambling": {
@@ -492,12 +492,12 @@
         "hagezi_gambling"
       ],
       "source_entries": {
-        "hagezi_gambling": 739845
+        "hagezi_gambling": 746007
       },
       "unique_contribution": {
-        "hagezi_gambling": 739845
+        "hagezi_gambling": 746007
       },
-      "effective_entries": 739845,
+      "effective_entries": 746007,
       "duplicate_entries": 0
     },
     "specialized-gaming": {
@@ -681,12 +681,12 @@
         "hagezi_anti_piracy"
       ],
       "source_entries": {
-        "hagezi_anti_piracy": 64452
+        "hagezi_anti_piracy": 64563
       },
       "unique_contribution": {
-        "hagezi_anti_piracy": 64452
+        "hagezi_anti_piracy": 64563
       },
-      "effective_entries": 64449,
+      "effective_entries": 64560,
       "duplicate_entries": 0
     },
     "specialized-smart-tv": {
@@ -737,12 +737,12 @@
         "hagezi_urlshortener"
       ],
       "source_entries": {
-        "hagezi_urlshortener": 9346
+        "hagezi_urlshortener": 9339
       },
       "unique_contribution": {
-        "hagezi_urlshortener": 9346
+        "hagezi_urlshortener": 9339
       },
-      "effective_entries": 9346,
+      "effective_entries": 9339,
       "duplicate_entries": 0
     },
     "ultimate": {
@@ -762,35 +762,35 @@
         "nocoin"
       ],
       "source_entries": {
-        "hagezi_ultimate": 293263,
-        "hagezi_tif": 871548,
-        "phishing_filter": 14767,
-        "phishing_army": 148494,
-        "urlhaus": 2915,
-        "scamblocklist": 921,
+        "hagezi_ultimate": 295045,
+        "hagezi_tif": 870078,
+        "phishing_filter": 14497,
+        "phishing_army": 147954,
+        "urlhaus": 2931,
+        "scamblocklist": 923,
         "shadowwhisperer_malware": 27239,
         "stalkerware": 929,
         "dandelion_antimalware": 11541,
-        "ublock_badware": 1056,
-        "hagezi_badware_hoster": 1375,
+        "ublock_badware": 1058,
+        "hagezi_badware_hoster": 1376,
         "nocoin": 312
       },
       "unique_contribution": {
-        "dandelion_antimalware": 4463,
-        "hagezi_badware_hoster": 344,
-        "hagezi_tif": 831150,
-        "hagezi_ultimate": 293263,
+        "dandelion_antimalware": 4483,
+        "hagezi_badware_hoster": 345,
+        "hagezi_tif": 829933,
+        "hagezi_ultimate": 295045,
         "nocoin": 202,
-        "phishing_army": 81706,
-        "phishing_filter": 10468,
+        "phishing_army": 82309,
+        "phishing_filter": 10250,
         "scamblocklist": 143,
-        "shadowwhisperer_malware": 7080,
+        "shadowwhisperer_malware": 7088,
         "stalkerware": 714,
-        "ublock_badware": 161,
-        "urlhaus": 1576
+        "ublock_badware": 165,
+        "urlhaus": 1600
       },
-      "effective_entries": 1231224,
-      "duplicate_entries": 143090
+      "effective_entries": 1232231,
+      "duplicate_entries": 141606
     }
   }
 }

@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-24 10:42 UTC
-! Entries: 9346 domain rules
+! Generated: 2026-12-25 10:50 UTC
+! Entries: 9339 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -714,7 +714,6 @@
 ||anp.su^
 ||answ.xyz^
 ||antiadblockcore.org^
-||antonellapouncedcrewels.com^
 ||anx.io^
 ||any.gs^
 ||anyimage.io^
@@ -1024,7 +1023,6 @@
 ||bigbigwinjiliwin63.online^
 ||bigcc.cc^
 ||bigfi.sh^
-||bigfk.com^
 ||biggo.tw^
 ||bigolink.com^
 ||bigurl.io^
@@ -2188,7 +2186,6 @@
 ||earl.sh^
 ||earn4link.in^
 ||earn4url.com^
-||earnesst.website^
 ||earnestwiles.com^
 ||earnfly.net^
 ||earnpays.com^
@@ -3302,7 +3299,6 @@
 ||ift.tt^
 ||ifwni.com^
 ||ige.li^
-||igit.me^
 ||iherb.co^
 ||ihnpo.com^
 ||ihor.se^
@@ -6510,7 +6506,6 @@
 ||seocantik.link^
 ||seogilak.lol^
 ||seorumahtoto.com^
-||seotoolsaudit.com^
 ||seq.vc^
 ||serpec.ru^
 ||serveracts.net^
@@ -6569,7 +6564,6 @@
 ||shimanonordic.com^
 ||shink.me^
 ||shiny.link^
-||ship.bunnycart.com^
 ||shkurt.al^
 ||shlink-app.ifo.am^
 ||shlink.in^
@@ -7169,7 +7163,6 @@
 ||sniply.me^
 ||sniplytics.com^
 ||snipmojo.com^
-||snipp.dev^
 ||snipqr.com^
 ||snipr.com^
 ||snipurl.com^

@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-24 10:42 UTC
-# Entries: 1890 domain rules
+# Generated: 2026-12-25 10:50 UTC
+# Entries: 1892 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -233,6 +233,7 @@ changeip.biz
 changeip.co
 changeip.co.uk
 changeip.com
+changeip.me
 changeip.name
 changeip.net
 changeip.org
@@ -1198,6 +1199,7 @@ mmafan.biz
 mnode.net
 mobie.in
 moneyhome.biz
+monitorip.com
 monopolepower.com
 moonangel.com
 mooo.com
