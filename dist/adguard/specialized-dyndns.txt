@@ -2,7 +2,7 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-25 10:50 UTC
+! Generated: 2026-12-26 10:21 UTC
 ! Entries: 1892 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
@@ -92,7 +92,6 @@
 ||8005566.net^
 ||8800.org^
 ||8866.org^
-||88zkt.com^
 ||911domain.com^
 ||9966.org^
 ||aa.am^
@@ -126,6 +125,7 @@
 ||aneisa.com^
 ||angelcamddns.com^
 ||anondns.net^
+||antongorbunov.com^
 ||any64.de^
 ||anyitsolution.com^
 ||api64.de^

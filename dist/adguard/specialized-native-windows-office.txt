@@ -2,8 +2,8 @@
 ! dns-blocklists — Windows / Office native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-windows-office
-! Generated: 2026-12-25 10:50 UTC
-! Entries: 401 domain rules
+! Generated: 2026-12-26 10:21 UTC
+! Entries: 399 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -250,7 +250,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
@@ -264,7 +263,6 @@
 ||nexxtv-events.servicebus.windows.net^
 ||noc-visio-telemetry.officeapps.live.com^
 ||o.xbox.com^
-||o365diagtelemetry.trafficmanager.net^
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^

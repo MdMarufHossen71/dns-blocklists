@@ -2,8 +2,8 @@
 ! dns-blocklists — Native trackers (all vendors) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-trackers
-! Generated: 2026-12-25 10:50 UTC
-! Entries: 2478 domain rules
+! Generated: 2026-12-26 10:21 UTC
+! Entries: 2475 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1530,7 +1530,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||media.pre.pandora.xiaomi.com^
 ||metok.sys.miui.com^
@@ -1695,7 +1694,6 @@
 ||nz-rdx2-lgtvsdp-com.aws-prd.net^
 ||o.xbox.com^
 ||o2o.api.xiaomi.com^
-||o365diagtelemetry.trafficmanager.net^
 ||obus-cn.dc.heytapmobi.com^
 ||obus-conf-cn.heytapmobi.com^
 ||obus-conf-fr.heytapmobile.com^
@@ -1773,7 +1771,6 @@
 ||outlookads.live.com^
 ||oversea-nebula-in.heytapmobi.com^
 ||oversea-nebula-sg.heytapmobi.com^
-||p.sec.miui.com^
 ||p.www.xiaomi.com^
 ||pa-ad-lgsmartad-com.aws-prd.net^
 ||pa-info-lgsmartad-com.aws-prd.net^

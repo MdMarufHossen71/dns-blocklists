@@ -2,8 +2,8 @@
 ! dns-blocklists — Xiaomi native trackers (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-native-xiaomi
-! Generated: 2026-12-25 10:50 UTC
-! Entries: 365 domain rules
+! Generated: 2026-12-26 10:21 UTC
+! Entries: 364 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -274,7 +274,6 @@
 ||ota.cdn.pandora.xiaomi.com^
 ||ota.ptqy.gitv.tv^
 ||ottl7-l2.pandora.xiaomi.com^
-||p.sec.miui.com^
 ||p.www.xiaomi.com^
 ||package.box.xiaomi.com^
 ||package.cdn.pandora.xiaomi.com^

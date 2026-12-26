@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-25 10:50 UTC
-! Entries: 9339 domain rules
+! Generated: 2026-12-26 10:21 UTC
+! Entries: 9338 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -79,6 +79,7 @@
 ||13k.nz^
 ||15.tn^
 ||166.lv^
+||1699.one^
 ||173ch1.org^
 ||17mimei.club^
 ||19081.com^
@@ -910,7 +911,6 @@
 ||b1url.com^
 ||b23.ru^
 ||b23.tv^
-||b2g.tech^
 ||b2n.ir^
 ||b2s.io^
 ||b2u.io^
@@ -1670,6 +1670,7 @@
 ||cnn.it^
 ||cnnmon.ie^
 ||cnvrge.co^
+||cnz.ir^
 ||coachingtree.com^
 ||coba.la^
 ||cockroa.ch^
@@ -1704,6 +1705,7 @@
 ||convertcase.org^
 ||converterpanda.com^
 ||convertloom.com^
+||conviva.live^
 ||cookcenter.info^
 ||coop.uk^
 ||coopurl.com^
@@ -4485,7 +4487,6 @@
 ||lnk.tu-bs.de^
 ||lnk.ua^
 ||lnk.vn^
-||lnk2.im^
 ||lnk2.ro^
 ||lnkd.in^
 ||lnkdin.link^
@@ -5818,6 +5819,7 @@
 ||puri.na^
 ||purl.redcross.ca^
 ||purls.eu^
+||pushlimit.org^
 ||putar.link^
 ||putar.win^
 ||puugs.com^
@@ -5988,6 +5990,7 @@
 ||quiturl.com^
 ||quiturl.net^
 ||qulixe.com^
+||qurrl.ink^
 ||qut.to^
 ||qutt.me^
 ||qutt.us^
@@ -6568,7 +6571,6 @@
 ||shlink-app.ifo.am^
 ||shlink.in^
 ||shlink.io^
-||shlinks.site^
 ||shln.io^
 ||shln.me^
 ||shlom.in^
@@ -6816,7 +6818,6 @@
 ||shorts.codes^
 ||shortshare.app^
 ||shortslinks.com^
-||shortslinks.site^
 ||shortstat.com^
 ||shortster.net^
 ||shortswitch.com^
@@ -8073,6 +8074,7 @@
 ||u4r.net^
 ||u4y.ch^
 ||u6e.de^
+||u99.pro^
 ||u9x.wtf^
 ||uabio.me^
 ||uafly.co^
@@ -8149,7 +8151,6 @@
 ||unlockflowurls.com^
 ||unnajd.com^
 ||unp.my.id^
-||unpixly.com^
 ||unsololink.com^
 ||unsp1ash.net^
 ||unspalsh.net^
@@ -8171,7 +8172,6 @@
 ||upld.in^
 ||uplifter.ai^
 ||upmchp.us^
-||upriserz.link^
 ||upstriderlinks.com^
 ||upt.sh^
 ||uptolink1.com^
@@ -9043,7 +9043,6 @@
 ||xoxourl.com^
 ||xozap.com^
 ||xplinks.com^
-||xpol.com.tr^
 ||xpr.li^
 ||xprt.re^
 ||xqr.ai^

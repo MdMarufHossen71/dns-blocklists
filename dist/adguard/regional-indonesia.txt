@@ -2,8 +2,8 @@
 ! dns-blocklists — Indonesia (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-indonesia
-! Generated: 2026-12-25 10:50 UTC
-! Entries: 134 domain rules
+! Generated: 2026-12-26 10:21 UTC
+! Entries: 135 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -136,6 +136,7 @@
 ||serbada.com^
 ||sitti.co.id^
 ||statics1.tceru134gsur.ru^
+||surpassjaypiet.com^
 ||sv.sleeklyyallaer.com^
 ||tadex.id^
 ||teliad.com^
