@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-26 10:21 UTC
-! Entries: 9338 domain rules
+! Generated: 2026-12-27 10:33 UTC
+! Entries: 9368 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -40,6 +40,7 @@
 ||0a.sk^
 ||0a0.uk^
 ||0bs.de^
+||0cn.de^
 ||0i.is^
 ||0ln.eu^
 ||0ln.io^
@@ -101,6 +102,7 @@
 ||1in.me^
 ||1ink.info^
 ||1ir.org^
+||1kb.link^
 ||1kh.de^
 ||1l1.li^
 ||1link.in^
@@ -707,7 +709,6 @@
 ||angl.at^
 ||anh.to^
 ||annabelparr.com^
-||annah.ar^
 ||annoyingnightmareedit.com^
 ||anon.to^
 ||anonme.net^
@@ -993,6 +994,7 @@
 ||beree.io^
 ||bersatu.me^
 ||beshort.io^
+||bet200.win^
 ||betaloop.io^
 ||betaxfree.net^
 ||beteshis.com^
@@ -1565,6 +1567,7 @@
 ||cleanuri.com^
 ||clearstream.io^
 ||cleverlink.pro^
+||cli.co^
 ||cli.fm^
 ||cli.gs^
 ||cli.re^
@@ -1653,7 +1656,6 @@
 ||cme.sh^
 ||cml.lol^
 ||cmmr.me^
-||cmon.co^
 ||cmpct.xyz^
 ||cms.ms^
 ||cms.org.uk^
@@ -1798,6 +1800,7 @@
 ||curlm.in^
 ||curlmin.com^
 ||curryfielddistribution.com^
+||curt.link^
 ||curt.wiz.co^
 ||curts.me^
 ||curturl.net^
@@ -2136,6 +2139,7 @@
 ||dti.io^
 ||dtl.la^
 ||dtsx.io^
+||du-link.in^
 ||duakale.me^
 ||dub.co^
 ||dub.link^
@@ -2146,6 +2150,7 @@
 ||dun.cx^
 ||duopro.io^
 ||durl.in^
+||durl.me^
 ||dus.im^
 ||dv.gd^
 ||dvlr.it^
@@ -2158,7 +2163,6 @@
 ||dwz.mk^
 ||dwz.nz^
 ||dwz.sh^
-||dwz.tax^
 ||dwz3.cn^
 ||dwz88.com^
 ||dwzhila.com^
@@ -2412,7 +2416,6 @@
 ||fa.by^
 ||fa.gd^
 ||facebookid.live^
-||faceboook-app.com^
 ||fal.cn^
 ||fam.ag^
 ||famu.cc^
@@ -2444,6 +2447,7 @@
 ||fbx.nz^
 ||fcacycling.bike^
 ||fce.gg^
+||fdsd.me^
 ||fe.games^
 ||fee.vn^
 ||feji.io^
@@ -2981,6 +2985,7 @@
 ||gourl.onl^
 ||gourl.us^
 ||govhub.me^
+||govote.gop^
 ||gowat.ch^
 ||gowedia.link^
 ||gpaylink.com^
@@ -3041,6 +3046,7 @@
 ||gyntekbusiness.com^
 ||h-ref.com^
 ||h1.nu^
+||h2mhridayff.com^
 ||h3x.ir^
 ||h4g3z1-urlshortener.web.app^
 ||h5bio.com^
@@ -3911,6 +3917,7 @@
 ||lb.cm^
 ||lbtw.tw^
 ||lc-s.co^
+||lc.chat^
 ||lc.cx^
 ||lc.net.br^
 ||lccs.ovh^
@@ -4463,6 +4470,7 @@
 ||lmt.co^
 ||lmt.sh^
 ||lmy.de^
+||ln-k.me^
 ||ln-s.ru^
 ||ln.run^
 ||ln24.ir^
@@ -4549,6 +4557,7 @@
 ||lorem.is^
 ||losangeles.daype.com^
 ||lou.ly^
+||love-url.com^
 ||lovelocals.us^
 ||lovinlit.co^
 ||low-5.com^
@@ -4998,6 +5007,7 @@
 ||mutual-office.com^
 ||muz.so^
 ||mv.my^
+||mv2.me^
 ||mv88.lat^
 ||mvmtwatch.co^
 ||mvs.tools^
@@ -5265,6 +5275,7 @@
 ||ntynak.com^
 ||nuak.org^
 ||nudge.us^
+||nuestro.link^
 ||nukwf.com^
 ||nullib.com^
 ||nullrefer.com^
@@ -5302,6 +5313,7 @@
 ||obank.tw^
 ||obblink.com^
 ||obdr.it^
+||obio.link^
 ||oblino.com^
 ||occ.li^
 ||ock.cn^
@@ -5321,6 +5333,7 @@
 ||og1.in^
 ||ogori.one^
 ||ogqu.top^
+||ogy.de^
 ||oh.pn^
 ||ohmy.link^
 ||ohstitans.org^
@@ -5426,6 +5439,7 @@
 ||opent2.com^
 ||opf.sh^
 ||opkale.me^
+||opli.xyz^
 ||oplink.club^
 ||opn.my^
 ||opr.as^
@@ -5439,6 +5453,7 @@
 ||orb.fyi^
 ||orbe.me^
 ||ore.do^
+||oreil.ly^
 ||oriurl.com^
 ||orll.cc^
 ||orlo.uk^
@@ -5532,6 +5547,7 @@
 ||pastiberkahh.com^
 ||pastidibantu.com^
 ||pastidubai1.com^
+||pastidubai69.com^
 ||pastihoki.top^
 ||pastiionline.com^
 ||pastikfc.com^
@@ -5581,6 +5597,7 @@
 ||penjagaudara.com^
 ||pens.pe^
 ||peoplem.ag^
+||pep.si^
 ||peppy.link^
 ||peprolinbot.es^
 ||pepsi.co^
@@ -5669,6 +5686,7 @@
 ||pltx.org^
 ||plu.sh^
 ||plus.ly^
+||plush.link^
 ||plusking.ir^
 ||plxabay.net^
 ||ply.be^
@@ -5794,6 +5812,7 @@
 ||psys.uk^
 ||ptab.it^
 ||ptcko.com^
+||ptix.at^
 ||ptix.co^
 ||ptm.id^
 ||ptm.ro^
@@ -5831,6 +5850,7 @@
 ||pxl.fm^
 ||pxlcrv.co^
 ||pxlfy.me^
+||pxlme.me^
 ||pxs.cl^
 ||pxu.co^
 ||pxxbet.promo^
@@ -5890,6 +5910,7 @@
 ||qr.ae^
 ||qr.attps.fr^
 ||qr.codes^
+||qr.de^
 ||qr.dev.eg^
 ||qr.digi.tips^
 ||qr.io^
@@ -6187,6 +6208,7 @@
 ||rfx.today^
 ||rgd.app^
 ||rgdyk.com^
+||rgister.net^
 ||rgl.nl^
 ||rh1.eu^
 ||rhlink.com^
@@ -6237,6 +6259,7 @@
 ||rotf.lol^
 ||rounash.com^
 ||routecontent.com^
+||rovid.it^
 ||rows.com^
 ||rozhl.as^
 ||rpd.ink^
@@ -6297,6 +6320,7 @@
 ||s.accupass.com^
 ||s.alkapida.com^
 ||s.apc.org^
+||s.biz.vn^
 ||s.block183.net^
 ||s.bnpb.go.id^
 ||s.bts-ev.de^
@@ -6356,6 +6380,7 @@
 ||s1o.co^
 ||s21.us^
 ||s223.me^
+||s23.us^
 ||s3r.io^
 ||s3vip.tw^
 ||s3w.net^
@@ -6494,7 +6519,6 @@
 ||seif.link^
 ||seiu.co^
 ||sejr.nl^
-||seka.li^
 ||sekb.net^
 ||selalu.me^
 ||selfhostedsecurity.com^
@@ -6519,6 +6543,7 @@
 ||sewei.top^
 ||sexy.jill.survive.from.the.monster^
 ||seylinks.com^
+||sf.direct^
 ||sf3c.tw^
 ||sfca.re^
 ||sfcne.ws^
@@ -6755,6 +6780,7 @@
 ||shortlink.net^
 ||shortlink.one^
 ||shortlink.sbs^
+||shortlink.store^
 ||shortlink.uk^
 ||shortlink1.com^
 ||shortlink88.xyz^
@@ -7047,12 +7073,14 @@
 ||sla.link^
 ||slamfootball.com^
 ||slas.in^
+||slate.me^
 ||slby.ir^
 ||sld.one^
 ||slecastle.com^
 ||slice-url.vercel.app^
 ||slice.partners^
 ||slidesha.re^
+||sliml.ink^
 ||slimlink.com^
 ||slims.us^
 ||slimu.in^
@@ -7564,7 +7592,6 @@
 ||terijoss.com^
 ||tetherlink.us^
 ||texas-lands.org^
-||texas88vvip.org^
 ||texn.cc^
 ||text2reach.lv^
 ||textapproved.com^
@@ -7832,6 +7859,7 @@
 ||tokopedia.link^
 ||toliveal.ie^
 ||toliyos.com^
+||tomasz.top^
 ||tomi-app.com^
 ||tomly.io^
 ||tonancos.com^
@@ -8001,7 +8029,6 @@
 ||turnonthesubtitles.org^
 ||turo.us^
 ||turtl.ink^
-||turtlink.com^
 ||tuskqr.com^
 ||tvdg.io^
 ||tvote.org^
@@ -8036,6 +8063,7 @@
 ||txdl.top^
 ||txeduofficial.com^
 ||txpl.us^
+||txt.gop^
 ||txtpass.com^
 ||txul.cn^
 ||ty.gy^
@@ -8142,6 +8170,7 @@
 ||unim.ma^
 ||unimma.link^
 ||unipapa.co^
+||unisg.link^
 ||united-links.com^
 ||uniurl.net^
 ||univ-stmik.com^
@@ -8150,6 +8179,7 @@
 ||unlink.fr^
 ||unlockflowurls.com^
 ||unnajd.com^
+||uno.pm^
 ||unp.my.id^
 ||unsololink.com^
 ||unsp1ash.net^
@@ -8611,7 +8641,9 @@
 ||vet.so^
 ||vfjiz.com^
 ||vfom.cc^
+||vftr.co^
 ||vgg.gg^
+||vgn.am^
 ||vgn.me^
 ||vgnx.co^
 ||vhs.link^
@@ -8627,7 +8659,6 @@
 ||vid4u.net^
 ||videos.pbi.tools^
 ||videyx.fun^
-||vidmy.fun^
 ||vidzsb.com^
 ||view.helpline-app.com^
 ||view.page^
@@ -8735,6 +8766,7 @@
 ||vvd.bz^
 ||vvd.im^
 ||vvl.fm^
+||vvld.in^
 ||vvnt.co^
 ||vvt.am^
 ||vx.am^
@@ -8950,7 +8982,6 @@
 ||wts3.smhi.se^
 ||wu.cz^
 ||wu.vc^
-||wun.io^
 ||wuniw.com^
 ||wurlie.net^
 ||wurlz.com^
@@ -9086,6 +9117,7 @@
 ||y.ahoo.it^
 ||y.prfd.aero^
 ||y.stadtfabrikanten.org^
+||y0.hu^
 ||y0utu.be^
 ||y2.nz^
 ||y2u.be^
@@ -9121,7 +9153,6 @@
 ||yesb.app^
 ||yex.tt^
 ||yfrog.com^
-||yh6.us^
 ||yh9.page^
 ||yhoo.it^
 ||yhqapp.com^
@@ -9299,7 +9330,6 @@
 ||zlra.co^
 ||zlw.re^
 ||zlwpq.com^
-||zmfcxr.srnky.com^
 ||znip.ee^
 ||znly.in^
 ||znt.bz^
@@ -9316,7 +9346,6 @@
 ||zop.gr^
 ||zopen.to^
 ||zort.me^
-||zorts.me^
 ||zotter.click^
 ||zotter.link^
 ||zovpart.com^
@@ -9357,6 +9386,7 @@
 ||zynexly.com^
 ||zynga.my^
 ||zyp.to^
+||zyva.org^
 ||zywv.us^
 ||zz-tw.co^
 ||zz.gd^

@@ -2,8 +2,8 @@
 # dns-blocklists — DoH / VPN / Tor / proxy bypass (specialized)
 # Format: Domains
 # Profile: specialized-doh-vpn-bypass
-# Generated: 2026-12-26 10:21 UTC
-# Entries: 15400 domain rules
+# Generated: 2026-12-27 10:33 UTC
+# Entries: 15396 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1831,7 +1831,6 @@ aoxvpn666.com
 aoxvpnapp.com
 apache-iv.com
 apamerican.govt.hu
-apexofficial.accesscam.org
 api-e413248b-endpoint.com
 api-flowercloud.com
 api-gogles.com
@@ -1917,7 +1916,6 @@ area51.mywire.org
 area9.uk
 areas.fun
 arenaproxy.xyz
-areyousure.bostoncareercounselor.com
 argovpn.com
 argus1.jcconnell.com
 ariadnevpn.xyz
@@ -2231,7 +2229,6 @@ bebro.live
 bebro.loan
 bebrochka.loan
 beechrowinteriordesign.com
-beenvpn.help
 beepassvpn.com
 beepessupn.com
 beepong.net
@@ -2704,7 +2701,6 @@ bright4good.eco
 brightbanyan.academy
 brightdata-app-production-app-bucket.s3.us-east-1.amazonaws.com
 brightdata.com
-brightfuture.bostoncareercounselor.com
 brightvpn.com
 brightvpn.pro
 bringover.net
@@ -3383,6 +3379,7 @@ ctkangh.cn
 ctyrqg.com
 cube.neubsi.at
 cubixpvp.net
+cuckepiso.de
 cudahysdschoolwork.pages.dev
 cudfhbej.com
 cuisine.run
@@ -4008,7 +4005,6 @@ dd.elashri.net
 dd.hlm.ovh
 dd34.ru
 dd44ru5ogao8vagvww.ru
-ddahmed.hi.bostoncareercounselor.com
 ddd.999369.xyz
 ddd.loukky.com
 dddd.loan
@@ -4056,7 +4052,6 @@ dehb.ru
 delgombe.be
 deli-canzone.com
 demon.azurewebsites.net
-demonzero.space
 demy.name
 den9ve73l4rwc.cloudfront.net
 dendrolatry.karrozzin.cloud-ip.cc
@@ -5271,7 +5266,6 @@ dns2.afastserver.com
 dns2.anuar.me
 dns2.bortus.io
 dns2.cbio.top
-dns2.cybrespace.net
 dns2.digitale-gesellschaft.ch
 dns2.fawz.de
 dns2.feear.se
@@ -5594,6 +5588,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -7116,7 +7111,6 @@ geoguessr.lol
 geom.etryislife.bostoncareercounselor.com
 geometry.islife.bostoncareercounselor.com
 geometrycalculatorhelprvhs.college
-geometryis.life.bostoncareercounselor.com
 geometryislife.bostoncareercounselor.com
 geonix.com
 geonode.com
@@ -7136,7 +7130,6 @@ get-vuze-vpn.com
 get-x-web-link2.com
 get-xmore-link3s.com
 get-xmore-links8.com
-get.bostoncareercounselor.com
 getaccess.world
 getapp.today
 getastr.com
@@ -8210,7 +8203,6 @@ igenuinelyneed.help
 ight.vercel.app
 ignify.co.uk
 iguoniejichang.com
-ihaveadream.bostoncareercounselor.com
 ihcloud.cc
 ihctw.synology.me
 iictwid.com
@@ -8325,6 +8317,7 @@ inter001.pages.dev
 intercalation.karrozzin.cloud-ip.cc
 interdoge.cfd
 interdoge.cfd.cdn.cloudflare.net
+interncloud.info
 internetcloak.com
 internetfilterpayson.duckdns.org
 interssh.com
@@ -9377,6 +9370,7 @@ lime.samonte.ovh
 limevpn.com
 limitlessproxy.com
 limpvpn.com
+linar.monster
 linbei.net
 lindsay.run
 lindung.pp.ua
@@ -9600,6 +9594,7 @@ mamas-garden-market.com
 man.info.north-kazakhstan.su.cdn.cloudflare.net
 manager.iaubpanel.info
 manchaland.clubskunk.com
+mangavpn.com
 mangojiasu.com
 mangom-kangom.info
 mangshe.org
@@ -11213,7 +11208,6 @@ privado.io
 privado.live
 privado.wtf
 privadovpn.com
-privadovpn.lol
 privana.ru
 private-personal.duckdns.org
 privatebard.com
@@ -11298,6 +11292,7 @@ proxsei.com
 proxssl.com
 proxtstar.live
 proxy-123.com
+proxy-best.com
 proxy-bypass.com
 proxy-cheap.com
 proxy-creator-shadow-browser-1.duckdns.org
@@ -11953,6 +11948,7 @@ rock1314.com
 rocketjiasu.net
 rocketube.online
 rocketvpn.net
+rockfordarmy.anallyforced.com
 rockstars.netphoenix.ru
 rockwell.website
 rockwhisper.com
@@ -12036,7 +12032,6 @@ s16-us2.startpage.com
 s17-us2.startpage.com
 s18sef67.com
 s2.d3mik.ru
-s2.eniqx.online
 s2wd5kbq.com
 s3-oregon-1.s3-us-west-2.amazonaws.com
 s4-us2.startpage.com
@@ -12118,7 +12113,6 @@ sapphire.complex.abrdns.com
 sarakou.easterndns.com
 sarawut.ddns.net
 sascha-rabold.de
-satnet.cv
 satori.top
 saturnvpn.com
 sauloapuntes.com
@@ -12630,6 +12624,7 @@ spoc.norton.com
 spoilers.pages.dev
 spoken.fun
 spolb.xyz
+sportp.shop
 sports-vpn.com
 sportsballhub.com
 sportvideo24.ru
@@ -13043,6 +13038,7 @@ test3.adg.siudzinski.net
 test3.net
 test4.adg.siudzinski.net
 testaghome.meshkov.info
+testazad.ir
 testbs.net
 testdomainname.xyz
 testguard.meexx.de
@@ -13070,6 +13066,7 @@ thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
 thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
+the-social-proxy.com
 the.simplecharity.com
 theadblocksg.duckdns.org
 thebestestproxyever.bid
@@ -13233,6 +13230,7 @@ toliyvpnline.online
 tomasvpn.pro
 tommattinglyda.site
 tonvpn.com
+toocoolforschool.donhoo.com
 toolara.net
 toolcio.com
 tools.development.sanluix.org
@@ -13499,7 +13497,6 @@ ukvpns.blogspot.ru
 ukvvbso.cn
 ulta.am
 ultimatepro.us
-ultra.bostoncareercounselor.com
 ultrafastproxy.com
 ultrafastvpn.net
 ultramatheducation.raspberryip.com
@@ -13872,7 +13869,6 @@ vcdqlwt.xyz
 vcohcrme.com
 vcsa.goodfox.com.br
 vcsamadethis.lbry.ru
-vcsaxinter.bostoncareercounselor.com
 vd.i81.ru
 vdkd6nz8qr.s3.amazonaws.com
 vdoqlrzb.com
@@ -14406,6 +14402,7 @@ vpnzaychik.ru
 vpnzebra.com
 vpnzo-application.com
 vpork.com
+vpr.lol
 vprskun.com
 vps-11cf82ff.vps.ovh.ca
 vps-1a.rokian.net
@@ -15182,7 +15179,6 @@ yovbak.com
 yowhatsthe.date
 yowus.html-5.me
 yoyovpn.org
-yozoragames.mills-family.us
 ypork.com
 yrikse.com
 yrk70rea.com
