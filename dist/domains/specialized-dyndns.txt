@@ -2,8 +2,8 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-27 10:33 UTC
-# Entries: 1892 domain rules
+# Generated: 2026-12-28 11:54 UTC
+# Entries: 1894 domain rules
 # Exceptions applied: 42
 # Risk level: medium
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1469,6 +1469,7 @@ port25.biz
 portchecktool.com
 portfwd.com
 portmap.host
+portrelay.com
 possessed.us
 prettyweak.com
 priamaakcia.sk
@@ -1849,6 +1850,7 @@ whyboner.com
 whyi.org
 wicp.net
 wicp.vip
+wificam.org
 wifizone.org
 wikaba.com
 wiki.gd
