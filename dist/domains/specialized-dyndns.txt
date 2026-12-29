@@ -2,7 +2,7 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-28 11:54 UTC
+# Generated: 2026-12-29 11:21 UTC
 # Entries: 1894 domain rules
 # Exceptions applied: 42
 # Risk level: medium
@@ -748,7 +748,6 @@ from-wa.com
 from-wi.com
 from-wv.com
 from-wy.com
-ftp.sh
 ftp1.biz
 ftpaccess.cc
 ftpserver.biz
@@ -1366,6 +1365,7 @@ nsupdate.info
 nufszone.com
 o-r.kr
 ocry.com
+ods.org
 oemdns.com
 office-on-the.net
 oganilirkab.go.id

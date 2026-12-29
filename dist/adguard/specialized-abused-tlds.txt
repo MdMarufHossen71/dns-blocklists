@@ -2,7 +2,7 @@
 ! dns-blocklists — Abused TLDs (AdGuard only) (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-abused-tlds
-! Generated: 2026-12-28 11:54 UTC
+! Generated: 2026-12-29 11:21 UTC
 ! Entries: 0 domain rules
 ! Wildcard suffix rules: 446
 ! Exceptions emitted: 42
@@ -187,7 +187,7 @@
 ||*.locker^
 ||*.lol^$denyallow=adsb.lol|ags.lol|animevietsub.lol|browser.lol|dankmemer.lol|fmhy.lol|guns.lol|hubcloud.lol|io.lol|lemy.lol|library.lol|mainos.lol|nexdrive.lol|nos.lol|noted.lol|objection.lol|omg.lol|paste.lol|proven.lol|sibellavia.lol|slopmop.lol|social.lol|status.lol|techaro.lol|vcloud.lol|weblog.lol|wpp.lol|zagreb.lol
 ||*.london^$denyallow=football.london
-||*.love^
+||*.love^$denyallow=drand.love
 ||*.ltd^$denyallow=digitalize.ltd|homebrew.ltd|picsee.ltd|swizzin.ltd
 ||*.luxe^
 ||*.makeup^$denyallow=bird.makeup
