@@ -2,7 +2,7 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-29 11:21 UTC
+! Generated: 2026-12-30 10:58 UTC
 ! Entries: 1894 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
@@ -1541,6 +1541,7 @@
 ||sannon-stamm.com^
 ||saves-the-whales.com^
 ||scay.net^
+||schrottspiele.de^
 ||scieron.com^
 ||scottlewisonline.com^
 ||scottstreit.com^
@@ -1593,7 +1594,6 @@
 ||serverpit.com^
 ||serverthuis.com^
 ||servesarcasm.com^
-||serveto.me^
 ||serveuser.com^
 ||serveusers.com^
 ||servevent.com^

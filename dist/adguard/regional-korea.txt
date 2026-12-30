@@ -2,8 +2,8 @@
 ! dns-blocklists — Korea (regional)
 ! Format: AdGuard / Adblock
 ! Profile: regional-korea
-! Generated: 2026-12-29 11:21 UTC
-! Entries: 946 domain rules
+! Generated: 2026-12-30 10:58 UTC
+! Entries: 947 domain rules
 ! Exceptions emitted: 43
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -728,6 +728,7 @@
 ||nsmartad.com^
 ||ntkimg.cloud^
 ||nv.veta.naver.com^
+||nva.aagag.com^
 ||nvapi.feeldmc.com^
 ||nw.realssp.co.kr^
 ||oload.cloud^
