@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-30 10:58 UTC
-! Entries: 9349 domain rules
+! Generated: 2026-12-31 11:18 UTC
+! Entries: 9355 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -1137,7 +1137,6 @@
 ||bittyurl.co^
 ||bittyvi.com^
 ||biturl.in^
-||biturl.site^
 ||biturl.top^
 ||bitvn.co^
 ||bitw.in^
@@ -1556,6 +1555,7 @@
 ||cl1.nl^
 ||clarobr.co^
 ||clater.us^
+||clau.de^
 ||clc.am^
 ||clc.to^
 ||clck.ru^
@@ -2784,6 +2784,7 @@
 ||gmwd.us^
 ||gmy.su^
 ||gn.am^
+||gn8r.co^
 ||gnam.me^
 ||gnm.li^
 ||gnosis.link^
@@ -2796,6 +2797,7 @@
 ||go.aim.edu^
 ||go.altomarketing.com^
 ||go.amelia.com^
+||go.amex^
 ||go.amzng.eu^
 ||go.appsscript.info^
 ||go.augsburg.edu^
@@ -2871,6 +2873,7 @@
 ||go.sony.tw^
 ||go.soton.ac.uk^
 ||go.sparkerlink.com^
+||go.sv^
 ||go.swalah.co^
 ||go.sze.hu^
 ||go.thamrin.co.id^
@@ -3040,6 +3043,7 @@
 ||guvxh.com^
 ||gw.ie^
 ||gxvve.com^
+||gyg.me^
 ||gym.sh^
 ||gyntekbusiness.com^
 ||h-ref.com^
@@ -3182,6 +3186,7 @@
 ||hot.info^
 ||hotlinkto.info^
 ||hotm.art^
+||hotm.io^
 ||hotsexymaids.com^
 ||housevaluesplus.com^
 ||housga.me^
@@ -7792,6 +7797,7 @@
 ||tly.getrewardful.com^
 ||tlyurl.com^
 ||tlz.li^
+||tm-link.it^
 ||tmblr.co^
 ||tmearn.net^
 ||tmidao.com^
@@ -8118,6 +8124,7 @@
 ||uhishado.com^
 ||ui-wp.dev^
 ||ui.la^
+||ui.social^
 ||ui8.ru^
 ||uich.cc^
 ||uitly.com^
@@ -9077,7 +9084,6 @@
 ||xtr.bz^
 ||xtre.me^
 ||xub.me^
-||xuc88.club^
 ||xuo.us^
 ||xurl.app^
 ||xurl.at^

@@ -2,7 +2,7 @@
 # dns-blocklists — Dynamic DNS (specialized)
 # Format: Domains
 # Profile: specialized-dyndns
-# Generated: 2026-12-30 10:58 UTC
+# Generated: 2026-12-31 11:18 UTC
 # Entries: 1894 domain rules
 # Exceptions applied: 42
 # Risk level: medium
@@ -70,7 +70,6 @@
 4040.idv.tw
 416nvr.com
 4dq.com
-4khdcamera.com
 4mydomain.com
 4nmn.com
 4pu.com
@@ -748,6 +747,7 @@ from-wa.com
 from-wi.com
 from-wv.com
 from-wy.com
+ftp.sh
 ftp1.biz
 ftpaccess.cc
 ftpserver.biz
