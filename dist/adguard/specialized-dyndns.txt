@@ -2,8 +2,8 @@
 ! dns-blocklists — Dynamic DNS (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-dyndns
-! Generated: 2026-12-31 11:18 UTC
-! Entries: 1894 domain rules
+! Generated: 2027-01-01 11:27 UTC
+! Entries: 1893 domain rules
 ! Exceptions emitted: 42
 ! Risk level: medium
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -602,6 +602,7 @@
 ||epac.to^
 ||epicgamer.org^
 ||epicmilk.com^
+||erke.biz.tr^
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
@@ -1117,7 +1118,6 @@
 ||librarybag.com^
 ||likes-pie.com^
 ||likescandy.com^
-||limit.org.uk^
 ||line.pm^
 ||linkin.tw^
 ||linkpc.net^
@@ -1311,7 +1311,6 @@
 ||netlord.de^
 ||netmask.ca^
 ||networkguru.com^
-||networkoutpost.com^
 ||nevalain.ru^
 ||nflfan.org^
 ||nhlfan.net^

@@ -2,8 +2,8 @@
 ! dns-blocklists — URL shorteners (specialized)
 ! Format: AdGuard / Adblock
 ! Profile: specialized-url-shorteners
-! Generated: 2026-12-31 11:18 UTC
-! Entries: 9355 domain rules
+! Generated: 2027-01-01 11:27 UTC
+! Entries: 9353 domain rules
 ! Exceptions emitted: 42
 ! Risk level: high
 ! Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -365,6 +365,7 @@
 ||8.ly^
 ||8591.tw^
 ||888df.com^
+||88win.link^
 ||89bet69.cc^
 ||89bet69.net^
 ||89q.sk^
@@ -1226,6 +1227,7 @@
 ||bonap.it^
 ||bonsaifreespins.com^
 ||bonsaiyamasignup.com^
+||boob.city^
 ||boofola.link^
 ||bookdjprime.com^
 ||booki.ng^
@@ -2690,6 +2692,7 @@
 ||genie.co.kr^
 ||geniuslink.com^
 ||geniusqr.io^
+||genlink.me^
 ||genvalo.com^
 ||genxlink.com^
 ||genzurl.com^
@@ -4232,7 +4235,6 @@
 ||linkkece.com^
 ||linkkita.me^
 ||linkkl.com^
-||linkko.fikydex.com^
 ||linkkp.com^
 ||linkku-bp.com^
 ||linkku-dn.com^
@@ -4328,7 +4330,6 @@
 ||linksa.me^
 ||linksable.to^
 ||linksbr.com.br^
-||linksc.click^
 ||linkscop.me^
 ||linksdr.com^
 ||linksdude.com^
@@ -5110,7 +5111,6 @@
 ||mzd.tools^
 ||mzl.la^
 ||mzm1.de^
-||n-short.me^
 ||n.opn.tl^
 ||n.pr^
 ||n28.it^
@@ -6135,6 +6135,7 @@
 ||redsto.ne^
 ||redtolnk.com^
 ||redu.it^
+||reduced.to^
 ||reducelnk.com^
 ||reel.io^
 ||reelsdownload.net^
@@ -6588,7 +6589,6 @@
 ||shlink-app.ifo.am^
 ||shlink.in^
 ||shlink.io^
-||shln.io^
 ||shln.me^
 ||shlom.in^
 ||shme.io^
@@ -8353,6 +8353,7 @@
 ||urlchecker.info^
 ||urlco.co^
 ||urlcort.com^
+||urlcover.com^
 ||urlcrop.com^
 ||urlcut.at^
 ||urlcut.ch^
@@ -8371,7 +8372,6 @@
 ||urlflea.com^
 ||urlforyou.com^
 ||urlgeni.us^
-||urlgit.com^
 ||urlgo.fr^
 ||urlhub-rouge.vercel.app^
 ||urlhub.ai^
@@ -8995,7 +8995,6 @@
 ||x10.mx^
 ||x11.pw^
 ||x1a.eu^
-||x2c.eu^
 ||x2l.ir^
 ||x2t.com^
 ||x2y.me^
@@ -9097,7 +9096,6 @@
 ||xxs.pt^
 ||xxxdwz.cc^
 ||xxxdwz.co^
-||xxxdwz.com^
 ||xxxl.ink^
 ||xy.ar^
 ||xzb.cc^
