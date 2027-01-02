@@ -2,8 +2,8 @@
 # dns-blocklists — URL shorteners (specialized)
 # Format: Domains
 # Profile: specialized-url-shorteners
-# Generated: 2027-01-01 11:27 UTC
-# Entries: 9353 domain rules
+# Generated: 2027-01-02 10:39 UTC
+# Entries: 9351 domain rules
 # Exceptions applied: 42
 # Risk level: high
 # Project: https://github.com/MdMarufHossen71/dns-blocklists
@@ -329,7 +329,6 @@
 6b.cz
 6bit.in
 6ct.org
-6du.in
 6g6.eu
 6mm.in
 6nmd.us
@@ -768,7 +767,6 @@ appp.fyi
 appscross.com
 appsfly.co
 appurl.io
-appwhats.in
 apsense.cc
 apticirl.com
 aptsbyusu.com
@@ -1706,7 +1704,6 @@ contra.dance
 convertcase.org
 converterpanda.com
 convertloom.com
-conviva.live
 cookcenter.info
 coop.uk
 coopurl.com
@@ -1805,6 +1802,7 @@ curts.me
 curturl.net
 curty.in
 cus.bio
+customurlshortener.com
 cut-ly.com
 cut.by
 cut.gl
@@ -6640,6 +6638,7 @@ short.mypaste.fun
 short.neos.eu
 short.organicweb.top
 short.ovh
+short.pe
 short.php8developer.com
 short.profi.lv
 short.razinj.com
@@ -7768,7 +7767,6 @@ tiplink.ru
 tisfri.se
 titaniumlinks.com
 titleagentmarketing.com
-titly.pro
 tiy.be
 tj-bet88.store
 tj.wtf
@@ -7922,6 +7920,7 @@ travelmarketingandmedia.com
 travl.rs
 trbs.link
 trck.me
+treelinked.com
 treezy.com.br
 tres.at
 trezurl.ir
@@ -8685,6 +8684,7 @@ virl.me
 visionia.site
 visit.my
 visit.st
+visitame.app
 visitmy.link
 visitmylinks.com
 visitsitenow.com
@@ -9095,8 +9095,6 @@ xvirt.it
 xx.co.nz
 xxlink.me
 xxs.pt
-xxxdwz.cc
-xxxdwz.co
 xxxl.ink
 xy.ar
 xzb.cc

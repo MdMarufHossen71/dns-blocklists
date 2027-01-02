@@ -1,6 +1,6 @@
 # Generated DNS blocklists
 
-Build: `2027-01-01T11:27:31+00:00`
+Build: `2027-01-02T10:39:42+00:00`
 
 These files are generated automatically. Do not edit them by hand.
 Source registry and build tooling live in the main repository:
@@ -13,38 +13,38 @@ Source registry and build tooling live in the main repository:
 
 | Output | Format | Entries | File |
 | --- | --- | ---: | --- |
-| balanced | adguard | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/balanced.txt) |
-| balanced | dnsmasq | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/balanced.txt) |
-| balanced | domains | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/balanced.txt) |
-| balanced | hosts | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/balanced.txt) |
-| balanced | pihole | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/balanced.txt) |
-| balanced | rpz | 258,269 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/balanced.zone) |
-| everything | adguard | 2,282,996 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/everything.txt) |
-| everything | domains | 2,282,398 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/everything.txt) |
-| family | adguard | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/family.txt) |
-| family | dnsmasq | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/family.txt) |
-| family | domains | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/family.txt) |
-| family | hosts | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/family.txt) |
-| family | pihole | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/family.txt) |
-| family | rpz | 919,832 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/family.zone) |
-| lite | adguard | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/lite.txt) |
-| lite | dnsmasq | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/lite.txt) |
-| lite | domains | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/lite.txt) |
-| lite | hosts | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/lite.txt) |
-| lite | pihole | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/lite.txt) |
-| lite | rpz | 198,239 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/lite.zone) |
-| pro | adguard | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/pro.txt) |
-| pro | dnsmasq | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/pro.txt) |
-| pro | domains | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/pro.txt) |
-| pro | hosts | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/pro.txt) |
-| pro | pihole | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/pro.txt) |
-| pro | rpz | 326,960 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/pro.zone) |
-| security | adguard | 1,112,745 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/security.txt) |
-| security | domains | 1,112,745 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/security.txt) |
-| ultimate | adguard | 1,377,834 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/ultimate.txt) |
-| ultimate | domains | 1,377,834 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/ultimate.txt) |
-| regional-china | adguard | 249,789 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/regional-china.txt) |
-| regional-china | domains | 249,753 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/regional-china.txt) |
+| balanced | adguard | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/balanced.txt) |
+| balanced | dnsmasq | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/balanced.txt) |
+| balanced | domains | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/balanced.txt) |
+| balanced | hosts | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/balanced.txt) |
+| balanced | pihole | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/balanced.txt) |
+| balanced | rpz | 255,527 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/balanced.zone) |
+| everything | adguard | 2,277,685 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/everything.txt) |
+| everything | domains | 2,277,087 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/everything.txt) |
+| family | adguard | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/family.txt) |
+| family | dnsmasq | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/family.txt) |
+| family | domains | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/family.txt) |
+| family | hosts | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/family.txt) |
+| family | pihole | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/family.txt) |
+| family | rpz | 920,800 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/family.zone) |
+| lite | adguard | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/lite.txt) |
+| lite | dnsmasq | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/lite.txt) |
+| lite | domains | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/lite.txt) |
+| lite | hosts | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/lite.txt) |
+| lite | pihole | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/lite.txt) |
+| lite | rpz | 197,548 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/lite.zone) |
+| pro | adguard | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/pro.txt) |
+| pro | dnsmasq | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/dnsmasq/pro.txt) |
+| pro | domains | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/pro.txt) |
+| pro | hosts | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/hosts/pro.txt) |
+| pro | pihole | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/pihole/pro.txt) |
+| pro | rpz | 323,404 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/rpz/pro.zone) |
+| security | adguard | 1,108,481 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/security.txt) |
+| security | domains | 1,108,481 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/security.txt) |
+| ultimate | adguard | 1,369,495 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/ultimate.txt) |
+| ultimate | domains | 1,369,495 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/ultimate.txt) |
+| regional-china | adguard | 250,141 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/regional-china.txt) |
+| regional-china | domains | 250,105 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/regional-china.txt) |
 | regional-indonesia | adguard | 135 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/regional-indonesia.txt) |
 | regional-indonesia | domains | 135 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/regional-indonesia.txt) |
 | regional-korea | adguard | 947 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/regional-korea.txt) |
@@ -56,16 +56,16 @@ Source registry and build tooling live in the main repository:
 | regional-vietnam | adguard | 18,600 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/regional-vietnam.txt) |
 | regional-vietnam | domains | 18,600 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/regional-vietnam.txt) |
 | specialized-abused-tlds | adguard | 446 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-abused-tlds.txt) |
-| specialized-adult-nsfw | adguard | 363,929 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-adult-nsfw.txt) |
-| specialized-adult-nsfw | domains | 363,929 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-adult-nsfw.txt) |
+| specialized-adult-nsfw | adguard | 368,191 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-adult-nsfw.txt) |
+| specialized-adult-nsfw | domains | 368,191 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-adult-nsfw.txt) |
 | specialized-dating | adguard | 1,466 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-dating.txt) |
 | specialized-dating | domains | 1,466 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-dating.txt) |
-| specialized-doh-vpn-bypass | adguard | 15,424 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-doh-vpn-bypass.txt) |
-| specialized-doh-vpn-bypass | domains | 15,424 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-doh-vpn-bypass.txt) |
-| specialized-dyndns | adguard | 1,893 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-dyndns.txt) |
-| specialized-dyndns | domains | 1,893 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-dyndns.txt) |
-| specialized-gambling | adguard | 764,363 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-gambling.txt) |
-| specialized-gambling | domains | 764,363 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-gambling.txt) |
+| specialized-doh-vpn-bypass | adguard | 15,426 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-doh-vpn-bypass.txt) |
+| specialized-doh-vpn-bypass | domains | 15,426 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-doh-vpn-bypass.txt) |
+| specialized-dyndns | adguard | 1,862 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-dyndns.txt) |
+| specialized-dyndns | domains | 1,862 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-dyndns.txt) |
+| specialized-gambling | adguard | 765,166 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-gambling.txt) |
+| specialized-gambling | domains | 765,166 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-gambling.txt) |
 | specialized-gaming | adguard | 16 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-gaming.txt) |
 | specialized-gaming | domains | 16 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-gaming.txt) |
 | specialized-native-apple | adguard | 97 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-native-apple.txt) |
@@ -88,16 +88,16 @@ Source registry and build tooling live in the main repository:
 | specialized-native-xiaomi | domains | 373 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-native-xiaomi.txt) |
 | specialized-notifications | adguard | 446 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-notifications.txt) |
 | specialized-notifications | domains | 446 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-notifications.txt) |
-| specialized-piracy | adguard | 66,253 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-piracy.txt) |
-| specialized-piracy | domains | 66,253 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-piracy.txt) |
+| specialized-piracy | adguard | 66,557 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-piracy.txt) |
+| specialized-piracy | domains | 66,557 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-piracy.txt) |
 | specialized-smart-tv | adguard | 139 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-smart-tv.txt) |
 | specialized-smart-tv | domains | 137 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-smart-tv.txt) |
 | specialized-social-google | adguard | 3,147 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-social-google.txt) |
 | specialized-social-google | domains | 3,145 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-social-google.txt) |
 | specialized-tracking | adguard | 134,790 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-tracking.txt) |
 | specialized-tracking | domains | 134,790 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-tracking.txt) |
-| specialized-url-shorteners | adguard | 9,353 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-url-shorteners.txt) |
-| specialized-url-shorteners | domains | 9,353 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-url-shorteners.txt) |
+| specialized-url-shorteners | adguard | 9,351 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/adguard/specialized-url-shorteners.txt) |
+| specialized-url-shorteners | domains | 9,351 | [raw](https://raw.githubusercontent.com/MdMarufHossen71/dns-blocklists/main/dist/domains/specialized-url-shorteners.txt) |
 
 ## Usage
 
